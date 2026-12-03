@@ -452,12 +452,12 @@
     {
       "kind": "nat_truncating_sub",
       "declaration": "MooreGraph57.c15SchurAdmissible",
-      "justification": "Spec lines 232-251: every subtraction is in ℤ. a1x and a1g are cast explicitly ((a1x : ℤ) - 65, 50 - (a1x : ℤ)) and the remaining differences involve the ℤ-valued witnesses c7x, cm8x, c7g, cm8g. No ℕ subtraction occurs. The typing matters: on the admissible a1x = 50 + 75 tx <= 500, (a1x : ℤ) - 65 reaches -15 and 50 - (a1x : ℤ) reaches -450, and both are represented exactly."
+      "justification": "The shipped formalization lines 232-251: every subtraction is in ℤ. a1x and a1g are cast explicitly ((a1x : ℤ) - 65, 50 - (a1x : ℤ)) and the remaining differences involve the ℤ-valued witnesses c7x, cm8x, c7g, cm8g. No ℕ subtraction occurs. The typing matters: on the admissible a1x = 50 + 75 tx <= 500, (a1x : ℤ) - 65 reaches -15 and 50 - (a1x : ℤ) reaches -450, and both are represented exactly."
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "MooreGraph57.cyclicSchurMultsOk",
-      "justification": "Spec lines 504-507: (p : ℤ) - 1 and (q : ℤ) - 1 are cast to ℤ before subtracting, and the multiplicities m0..m3 are ℤ-valued let-bindings over the ℤ traces d0, cx, cy, cg. No ℕ subtraction occurs, so the separate conjuncts 0 <= m_i are real nonnegativity conditions, not truncation artifacts."
+      "justification": "The shipped formalization lines 504-507: (p : ℤ) - 1 and (q : ℤ) - 1 are cast to ℤ before subtracting, and the multiplicities m0..m3 are ℤ-valued let-bindings over the ℤ traces d0, cx, cy, cg. No ℕ subtraction occurs, so the separate conjuncts 0 <= m_i are real nonnegativity conditions, not truncation artifacts."
     },
     {
       "kind": "division_operator",
@@ -472,7 +472,7 @@
     {
       "kind": "nat_truncating_sub",
       "declaration": "MooreGraph57.edgeSchemeP",
-      "justification": "Spec lines 320-326: the declaration has codomain ℤ and contains no binary subtraction. The minus signs are the negative ℤ entries -1, -6, -54 and -8 of the first eigenmatrix, written as integer literals."
+      "justification": "The shipped formalization lines 320-326: the declaration has codomain ℤ and contains no binary subtraction. The minus signs are the negative ℤ entries -1, -6, -54 and -8 of the first eigenmatrix, written as integer literals."
     },
     {
       "kind": "division_operator",
@@ -497,7 +497,7 @@
     {
       "kind": "nat_truncating_sub",
       "declaration": "MooreGraph57.exists_petersen_p3_p5_brauer_counterexamples",
-      "justification": "Spec lines 623 and 628: the subtractions are of matrices in Matrix (Fin 10) (Fin 10) ℚ (2 • adjQ - allOnes and 5 • 1 - 5 • adjQ), and the trace value -1 is the ℚ negation. No ℕ subtraction occurs."
+      "justification": "The shipped formalization lines 623 and 628: the subtractions are of matrices in Matrix (Fin 10) (Fin 10) ℚ (2 • adjQ - allOnes and 5 • 1 - 5 • adjQ), and the trace value -1 is the ℚ negation. No ℕ subtraction occurs."
     },
     {
       "kind": "nat_truncating_sub",
@@ -507,22 +507,22 @@
     {
       "kind": "nat_truncating_sub",
       "declaration": "MooreGraph57.fourCellEdges",
-      "justification": "Spec lines 370-381: t : ℤ and the codomain is ℤ, so 400 - t and 57 * (2450 + t) - 57 * t - 98 * (400 - t) are exact integer differences for every t. No ℕ subtraction occurs."
+      "justification": "The shipped formalization lines 370-381: t : ℤ and the codomain is ℤ, so 400 - t and 57 * (2450 + t) - 57 * t - 98 * (400 - t) are exact integer differences for every t. No ℕ subtraction occurs."
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "MooreGraph57.fourCellPrincipalMinor",
-      "justification": "Spec lines 402-436: M is ℤ-valued, so every 2 x 2, 3 x 3 and 4 x 4 cofactor difference is an exact ℤ subtraction. Negative minors are represented, which the strict PSD failures on t = 344..399 rely on. No ℕ subtraction occurs."
+      "justification": "The shipped formalization lines 402-436: M is ℤ-valued, so every 2 x 2, 3 x 3 and 4 x 4 cofactor difference is an exact ℤ subtraction. Negative minors are represented, which the strict PSD failures on t = 344..399 rely on. No ℕ subtraction occurs."
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "MooreGraph57.fourCellSize",
-      "justification": "Spec lines 360-361: t : ℤ and the codomain is ℤ, so 400 - t is exact for every t. No ℕ subtraction occurs."
+      "justification": "The shipped formalization lines 360-361: t : ℤ and the codomain is ℤ, so 400 - t is exact for every t. No ℕ subtraction occurs."
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "MooreGraph57.frobeniusSchurMultsOk",
-      "justification": "Spec lines 515-517: (p : ℤ) - 1 and (q : ℤ) - 1 are cast to ℤ before subtracting, and mTriv, mLin and mDegQ are ℤ-valued over the ℤ traces d0, cx, cy. No ℕ subtraction occurs, so the conjuncts 0 <= m are real nonnegativity conditions."
+      "justification": "The shipped formalization lines 515-517: (p : ℤ) - 1 and (q : ℤ) - 1 are cast to ℤ before subtracting, and mTriv, mLin and mDegQ are ℤ-valued over the ℤ traces d0, cx, cy. No ℕ subtraction occurs, so the conjuncts 0 <= m are real nonnegativity conditions."
     },
     {
       "kind": "nat_truncating_sub",
@@ -572,7 +572,7 @@
     {
       "kind": "nat_truncating_sub",
       "declaration": "MooreGraph57.moore57_automorphism_order7_49_343",
-      "justification": "Spec line 1013: (a0 x : ℚ) - 2 casts a0 x to ℚ before subtracting, so the trace identity is exact in ℚ. The same conjunction also gives 2 <= a0 x, so even the ℕ value would not truncate. No ℕ subtraction occurs."
+      "justification": "The shipped formalization line 1013: (a0 x : ℚ) - 2 casts a0 x to ℚ before subtracting, so the trace identity is exact in ℚ. The same conjunction also gives 2 <= a0 x, so even the ℕ value would not truncate. No ℕ subtraction occurs."
     },
     {
       "kind": "junk_value_api",
@@ -597,12 +597,12 @@
     {
       "kind": "nat_truncating_sub",
       "declaration": "MooreGraph57.terwilliger_400_primal_barrier_witnesses",
-      "justification": "Spec lines 709-731: each inequality has a (0 : ℚ) left side, or ℚ ascriptions and negative literals that ℕ cannot carry, so every subtraction is in ℚ. The typing is load-bearing: 1 - 6/55 - 392/440 and 1 - 7/55 - 384/440 are exactly 0 in ℚ, so those bounds are tight, and 56 + 56 * 7 - 384 = 64. No ℕ subtraction occurs."
+      "justification": "The shipped formalization lines 709-731: each inequality has a (0 : ℚ) left side, or ℚ ascriptions and negative literals that ℕ cannot carry, so every subtraction is in ℚ. The typing is load-bearing: 1 - 6/55 - 392/440 and 1 - 7/55 - 384/440 are exactly 0 in ℚ, so those bounds are tight, and 56 + 56 * 7 - 384 = 64. No ℕ subtraction occurs."
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "MooreGraph57.vertexSchemeP",
-      "justification": "Spec lines 273-277: the declaration has codomain ℤ and contains no binary subtraction. The minus signs are the negative ℤ entries -1, -55, -7 and -8 of the first eigenmatrix, written as integer literals."
+      "justification": "The shipped formalization lines 273-277: the declaration has codomain ℤ and contains no binary subtraction. The minus signs are the negative ℤ entries -1, -55, -7 and -8 of the first eigenmatrix, written as integer literals."
     }
   ]
 }
