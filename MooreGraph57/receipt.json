@@ -1,6 +1,5 @@
 {
   "status": "PASS",
-  "pure_init_fast_path": false,
   "verify_file": "MooreGraph57/Verify.lean",
   "declarations_verified": 265,
   "axioms_stdout_sha256": "bb2efda73d63cc0658f351c2b1a4de1a83877a152eed1e8b7fe297458852e5c8",
@@ -3063,7 +3062,6 @@
         "statement": "MooreGraph57.edgeSchemePijk 2 2 2 = 2811"
       }
     ],
-    "bridges": [],
     "open_problems": {
       "MooreGraph57.Moore57Nonexistence": {
         "statement": "¬∃ (W : Type) (hF : Fintype W) (H : SimpleGraph W) (hD : DecidableRel H.Adj), MooreGraph57.IsMoore57 H",
