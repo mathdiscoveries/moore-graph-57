@@ -1,0 +1,1524 @@
+@MooreGraph57.IsMooreGraph : {V : Type u_1} → [Fintype V] → (G : SimpleGraph V) → [DecidableRel G.Adj] → ℕ → Prop
+'MooreGraph57.IsMooreGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.IsMoore57 : {V : Type u_1} → [Fintype V] → (G : SimpleGraph V) → [DecidableRel G.Adj] → Prop
+'MooreGraph57.IsMoore57' depends on axioms: [propext, Classical.choice, Quot.sound]
+MooreGraph57.Moore57Nonexistence : Prop
+'MooreGraph57.Moore57Nonexistence' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.edgeSubconstituent : {V : Type u_1} →
+  [Fintype V] → [DecidableEq V] → (G : SimpleGraph V) → [DecidableRel G.Adj] → V → V → Finset V
+'MooreGraph57.edgeSubconstituent' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.card_commonNeighbors_eq_card_filter : ∀ {V : Type u_1} [inst : Fintype V] {G : SimpleGraph V}
+  [inst_1 : DecidableRel G.Adj] (v w : V), Fintype.card ↑(G.commonNeighbors v w) = {u | G.Adj v u ∧ G.Adj w u}.card
+'MooreGraph57.card_commonNeighbors_eq_card_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.IsMooreGraph.triangle_free : ∀ {V : Type u_1} [inst : Fintype V] {G : SimpleGraph V}
+  [inst_1 : DecidableRel G.Adj] {k : ℕ},
+  MooreGraph57.IsMooreGraph G k → ∀ {u v w : V}, G.Adj u v → G.Adj v w → ¬G.Adj u w
+'MooreGraph57.IsMooreGraph.triangle_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.IsMooreGraph.c4_free : ∀ {V : Type u_1} [inst : Fintype V] {G : SimpleGraph V}
+  [inst_1 : DecidableRel G.Adj] {k : ℕ},
+  MooreGraph57.IsMooreGraph G k → ∀ {a b c d : V}, a ≠ c → b ≠ d → G.Adj a b → G.Adj b c → G.Adj c d → ¬G.Adj d a
+'MooreGraph57.IsMooreGraph.c4_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.IsMooreGraph.existsUnique_commonNeighbor : ∀ {V : Type u_1} [inst : Fintype V] {G : SimpleGraph V}
+  [inst_1 : DecidableRel G.Adj] {k : ℕ},
+  MooreGraph57.IsMooreGraph G k → ∀ {v w : V}, v ≠ w → ¬G.Adj v w → ∃! u, G.Adj v u ∧ G.Adj u w
+'MooreGraph57.IsMooreGraph.existsUnique_commonNeighbor' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.IsMooreGraph.card_eq : ∀ {V : Type u_1} [inst : Fintype V] {G : SimpleGraph V}
+  [inst_1 : DecidableRel G.Adj] {k : ℕ} [DecidableEq V], MooreGraph57.IsMooreGraph G k → Fintype.card V = k ^ 2 + 1
+'MooreGraph57.IsMooreGraph.card_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.IsMooreGraph.toIsSRGWith : ∀ {V : Type u_1} [inst : Fintype V] {G : SimpleGraph V}
+  [inst_1 : DecidableRel G.Adj] {k : ℕ} [DecidableEq V], MooreGraph57.IsMooreGraph G k → G.IsSRGWith (k ^ 2 + 1) k 0 1
+'MooreGraph57.IsMooreGraph.toIsSRGWith' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.IsMooreGraph.two_mul_card_edgeFinset : ∀ {V : Type u_1} [inst : Fintype V] {G : SimpleGraph V}
+  [inst_1 : DecidableRel G.Adj] {k : ℕ} [DecidableEq V],
+  MooreGraph57.IsMooreGraph G k → 2 * G.edgeFinset.card = k * (k ^ 2 + 1)
+'MooreGraph57.IsMooreGraph.two_mul_card_edgeFinset' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.IsMoore57.card_eq : ∀ {V : Type u_1} [inst : Fintype V] {G : SimpleGraph V} [inst_1 : DecidableRel G.Adj]
+  [DecidableEq V], MooreGraph57.IsMoore57 G → Fintype.card V = 3250
+'MooreGraph57.IsMoore57.card_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.IsMoore57.card_edgeFinset : ∀ {V : Type u_1} [inst : Fintype V] {G : SimpleGraph V}
+  [inst_1 : DecidableRel G.Adj] [DecidableEq V], MooreGraph57.IsMoore57 G → G.edgeFinset.card = 92625
+'MooreGraph57.IsMoore57.card_edgeFinset' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.IsMoore57.toIsSRGWith : ∀ {V : Type u_1} [inst : Fintype V] {G : SimpleGraph V}
+  [inst_1 : DecidableRel G.Adj] [DecidableEq V], MooreGraph57.IsMoore57 G → G.IsSRGWith 3250 57 0 1
+'MooreGraph57.IsMoore57.toIsSRGWith' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.IsMoore57.exists_nonadj_ne : ∀ {V : Type u_1} [inst : Fintype V] {G : SimpleGraph V}
+  [inst_1 : DecidableRel G.Adj] [DecidableEq V], MooreGraph57.IsMoore57 G → ∃ u w, u ≠ w ∧ ¬G.Adj u w
+'MooreGraph57.IsMoore57.exists_nonadj_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+MooreGraph57.Cycle5 : SimpleGraph (Fin 5)
+'MooreGraph57.Cycle5' depends on axioms: [propext, Quot.sound]
+MooreGraph57.instDecidableRelCycle5 : DecidableRel MooreGraph57.Cycle5.Adj
+'MooreGraph57.instDecidableRelCycle5' depends on axioms: [propext, Quot.sound]
+MooreGraph57.cycle5_isMooreGraph : MooreGraph57.IsMooreGraph MooreGraph57.Cycle5 2
+'MooreGraph57.cycle5_isMooreGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+MooreGraph57.petersenAdjBool : Fin 10 → Fin 10 → Bool
+'MooreGraph57.petersenAdjBool' does not depend on any axioms
+MooreGraph57.Petersen : SimpleGraph (Fin 10)
+'MooreGraph57.Petersen' does not depend on any axioms
+MooreGraph57.instDecidableRelPetersen : DecidableRel MooreGraph57.Petersen.Adj
+'MooreGraph57.instDecidableRelPetersen' does not depend on any axioms
+MooreGraph57.petersen_isMooreGraph : MooreGraph57.IsMooreGraph MooreGraph57.Petersen 3
+'MooreGraph57.petersen_isMooreGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.adjQ : {V : Type u_1} → (G : SimpleGraph V) → [DecidableRel G.Adj] → Matrix V V ℚ
+'MooreGraph57.adjQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+MooreGraph57.allOnes : (V : Type u_1) → Matrix V V ℚ
+'MooreGraph57.allOnes' depends on axioms: [propext, Quot.sound]
+@MooreGraph57.allOnes_apply : ∀ {V : Type u_1} (u v : V), MooreGraph57.allOnes V u v = 1
+'MooreGraph57.allOnes_apply' depends on axioms: [propext, Quot.sound]
+@MooreGraph57.adjQ_isSymm : ∀ {V : Type u_1} (G : SimpleGraph V) [inst : DecidableRel G.Adj],
+  (MooreGraph57.adjQ G).IsSymm
+'MooreGraph57.adjQ_isSymm' depends on axioms: [propext, Classical.choice, Quot.sound]
+MooreGraph57.allOnes_isSymm : ∀ (V : Type u_1), (MooreGraph57.allOnes V).IsSymm
+'MooreGraph57.allOnes_isSymm' depends on axioms: [propext, Quot.sound]
+@MooreGraph57.adjQ_diag : ∀ {V : Type u_1} (G : SimpleGraph V) [inst : DecidableRel G.Adj] (v : V),
+  MooreGraph57.adjQ G v v = 0
+'MooreGraph57.adjQ_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.adjQ_trace : ∀ {V : Type u_1} [inst : Fintype V] (G : SimpleGraph V) [inst_1 : DecidableRel G.Adj],
+  (MooreGraph57.adjQ G).trace = 0
+'MooreGraph57.adjQ_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.allOnes_trace : ∀ {V : Type u_1} [inst : Fintype V], (MooreGraph57.allOnes V).trace = ↑(Fintype.card V)
+'MooreGraph57.allOnes_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.one_trace : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V],
+  Matrix.trace 1 = ↑(Fintype.card V)
+'MooreGraph57.one_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.allOnes_mul_allOnes : ∀ {V : Type u_1} [inst : Fintype V],
+  MooreGraph57.allOnes V * MooreGraph57.allOnes V = ↑(Fintype.card V) • MooreGraph57.allOnes V
+'MooreGraph57.allOnes_mul_allOnes' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.adjQ_mul_allOnes : ∀ {V : Type u_1} [inst : Fintype V] {G : SimpleGraph V} [inst_1 : DecidableRel G.Adj]
+  {k : ℕ}, G.IsRegularOfDegree k → MooreGraph57.adjQ G * MooreGraph57.allOnes V = ↑k • MooreGraph57.allOnes V
+'MooreGraph57.adjQ_mul_allOnes' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.allOnes_mul_adjQ : ∀ {V : Type u_1} [inst : Fintype V] {G : SimpleGraph V} [inst_1 : DecidableRel G.Adj]
+  {k : ℕ}, G.IsRegularOfDegree k → MooreGraph57.allOnes V * MooreGraph57.adjQ G = ↑k • MooreGraph57.allOnes V
+'MooreGraph57.allOnes_mul_adjQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.IsMooreGraph.adjQ_sq : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj] {k : ℕ},
+  MooreGraph57.IsMooreGraph G k →
+    MooreGraph57.adjQ G * MooreGraph57.adjQ G + MooreGraph57.adjQ G - (↑k - 1) • 1 = MooreGraph57.allOnes V
+'MooreGraph57.IsMooreGraph.adjQ_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.IsMoore57.adjQ_sq : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G →
+    MooreGraph57.adjQ G * MooreGraph57.adjQ G + MooreGraph57.adjQ G - 56 • 1 = MooreGraph57.allOnes V
+'MooreGraph57.IsMoore57.adjQ_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.IsMoore57.adjQ_mul_adjQ : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G →
+    MooreGraph57.adjQ G * MooreGraph57.adjQ G = 56 • 1 - MooreGraph57.adjQ G + MooreGraph57.allOnes V
+'MooreGraph57.IsMoore57.adjQ_mul_adjQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.N7 : {V : Type u_1} → [DecidableEq V] → (G : SimpleGraph V) → [DecidableRel G.Adj] → Matrix V V ℚ
+'MooreGraph57.N7' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.Nm8 : {V : Type u_1} → [DecidableEq V] → (G : SimpleGraph V) → [DecidableRel G.Adj] → Matrix V V ℚ
+'MooreGraph57.Nm8' depends on axioms: [propext, Classical.choice, Quot.sound]
+MooreGraph57.E57 : (V : Type u_1) → Matrix V V ℚ
+'MooreGraph57.E57' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.E7 : {V : Type u_1} → [DecidableEq V] → (G : SimpleGraph V) → [DecidableRel G.Adj] → Matrix V V ℚ
+'MooreGraph57.E7' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.Em8 : {V : Type u_1} → [DecidableEq V] → (G : SimpleGraph V) → [DecidableRel G.Adj] → Matrix V V ℚ
+'MooreGraph57.Em8' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.N7_isSymm : ∀ {V : Type u_1} [inst : DecidableEq V] (G : SimpleGraph V) [inst_1 : DecidableRel G.Adj],
+  (MooreGraph57.N7 G).IsSymm
+'MooreGraph57.N7_isSymm' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.Nm8_isSymm : ∀ {V : Type u_1} [inst : DecidableEq V] (G : SimpleGraph V) [inst_1 : DecidableRel G.Adj],
+  (MooreGraph57.Nm8 G).IsSymm
+'MooreGraph57.Nm8_isSymm' depends on axioms: [propext, Classical.choice, Quot.sound]
+MooreGraph57.E57_isSymm : ∀ (V : Type u_1), (MooreGraph57.E57 V).IsSymm
+'MooreGraph57.E57_isSymm' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.E7_isSymm : ∀ {V : Type u_1} [inst : DecidableEq V] (G : SimpleGraph V) [inst_1 : DecidableRel G.Adj],
+  (MooreGraph57.E7 G).IsSymm
+'MooreGraph57.E7_isSymm' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.Em8_isSymm : ∀ {V : Type u_1} [inst : DecidableEq V] (G : SimpleGraph V) [inst_1 : DecidableRel G.Adj],
+  (MooreGraph57.Em8 G).IsSymm
+'MooreGraph57.Em8_isSymm' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.E57_sq : ∀ {V : Type u_1} [inst : Fintype V] [DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj], MooreGraph57.IsMoore57 G → MooreGraph57.E57 V * MooreGraph57.E57 V = MooreGraph57.E57 V
+'MooreGraph57.E57_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.E7_sq : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj], MooreGraph57.IsMoore57 G → MooreGraph57.E7 G * MooreGraph57.E7 G = MooreGraph57.E7 G
+'MooreGraph57.E7_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.Em8_sq : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj], MooreGraph57.IsMoore57 G → MooreGraph57.Em8 G * MooreGraph57.Em8 G = MooreGraph57.Em8 G
+'MooreGraph57.Em8_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.E57_mul_E7 : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj], MooreGraph57.IsMoore57 G → MooreGraph57.E57 V * MooreGraph57.E7 G = 0
+'MooreGraph57.E57_mul_E7' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.E7_mul_E57 : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj], MooreGraph57.IsMoore57 G → MooreGraph57.E7 G * MooreGraph57.E57 V = 0
+'MooreGraph57.E7_mul_E57' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.E57_mul_Em8 : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj], MooreGraph57.IsMoore57 G → MooreGraph57.E57 V * MooreGraph57.Em8 G = 0
+'MooreGraph57.E57_mul_Em8' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.Em8_mul_E57 : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj], MooreGraph57.IsMoore57 G → MooreGraph57.Em8 G * MooreGraph57.E57 V = 0
+'MooreGraph57.Em8_mul_E57' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.E7_mul_Em8 : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj], MooreGraph57.IsMoore57 G → MooreGraph57.E7 G * MooreGraph57.Em8 G = 0
+'MooreGraph57.E7_mul_Em8' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.Em8_mul_E7 : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj], MooreGraph57.IsMoore57 G → MooreGraph57.Em8 G * MooreGraph57.E7 G = 0
+'MooreGraph57.Em8_mul_E7' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.E57_add_E7_add_Em8 : ∀ {V : Type u_1} [inst : DecidableEq V] (G : SimpleGraph V)
+  [inst_1 : DecidableRel G.Adj], MooreGraph57.E57 V + MooreGraph57.E7 G + MooreGraph57.Em8 G = 1
+'MooreGraph57.E57_add_E7_add_Em8' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.adjQ_mul_E57 : ∀ {V : Type u_1} [inst : Fintype V] [DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G → MooreGraph57.adjQ G * MooreGraph57.E57 V = 57 • MooreGraph57.E57 V
+'MooreGraph57.adjQ_mul_E57' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.adjQ_mul_E7 : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G → MooreGraph57.adjQ G * MooreGraph57.E7 G = 7 • MooreGraph57.E7 G
+'MooreGraph57.adjQ_mul_E7' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.adjQ_mul_Em8 : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G → MooreGraph57.adjQ G * MooreGraph57.Em8 G = -8 • MooreGraph57.Em8 G
+'MooreGraph57.adjQ_mul_Em8' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.adjQ_spectral_decomp : ∀ {V : Type u_1} [inst : DecidableEq V] (G : SimpleGraph V)
+  [inst_1 : DecidableRel G.Adj],
+  MooreGraph57.adjQ G = 57 • MooreGraph57.E57 V + 7 • MooreGraph57.E7 G + -8 • MooreGraph57.Em8 G
+'MooreGraph57.adjQ_spectral_decomp' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.trace_E57 : ∀ {V : Type u_1} [inst : Fintype V] [DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj], MooreGraph57.IsMoore57 G → (MooreGraph57.E57 V).trace = 1
+'MooreGraph57.trace_E57' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.trace_E7 : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj], MooreGraph57.IsMoore57 G → (MooreGraph57.E7 G).trace = 1729
+'MooreGraph57.trace_E7' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.trace_Em8 : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj], MooreGraph57.IsMoore57 G → (MooreGraph57.Em8 G).trace = 1520
+'MooreGraph57.trace_Em8' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.IsZpIntegralMat : {V : Type u_1} → ℕ → Matrix V V ℚ → Prop
+'MooreGraph57.IsZpIntegralMat' does not depend on any axioms
+MooreGraph57.denom_factorizations : 750 = 2 * 3 * 5 ^ 3 ∧
+  975 = 3 * 5 ^ 2 * 13 ∧ 3250 = 2 * 5 ^ 3 * 13 ∧ Nat.gcd 750 975 = 75
+'MooreGraph57.denom_factorizations' depends on axioms: [propext]
+@MooreGraph57.E57_nonadj_entry : ∀ {V : Type u_1} (u w : V), MooreGraph57.E57 V u w = 1 / 3250
+'MooreGraph57.E57_nonadj_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.E7_nonadj_entry : ∀ {V : Type u_1} [inst : DecidableEq V] {G : SimpleGraph V}
+  [inst_1 : DecidableRel G.Adj] {u w : V}, u ≠ w → ¬G.Adj u w → MooreGraph57.E7 G u w = -1 / 750
+'MooreGraph57.E7_nonadj_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.Em8_nonadj_entry : ∀ {V : Type u_1} [inst : DecidableEq V] {G : SimpleGraph V}
+  [inst_1 : DecidableRel G.Adj] {u w : V}, u ≠ w → ¬G.Adj u w → MooreGraph57.Em8 G u w = 1 / 975
+'MooreGraph57.Em8_nonadj_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.E7_isZpIntegral_iff : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G →
+    ∀ {p : ℕ}, Nat.Prime p → (MooreGraph57.IsZpIntegralMat p (MooreGraph57.E7 G) ↔ p ≠ 2 ∧ p ≠ 3 ∧ p ≠ 5)
+'MooreGraph57.E7_isZpIntegral_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.Em8_isZpIntegral_iff : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G →
+    ∀ {p : ℕ}, Nat.Prime p → (MooreGraph57.IsZpIntegralMat p (MooreGraph57.Em8 G) ↔ p ≠ 3 ∧ p ≠ 5 ∧ p ≠ 13)
+'MooreGraph57.Em8_isZpIntegral_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.E57_isZpIntegral_iff : ∀ {V : Type u_1} [inst : Fintype V] [DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G →
+    ∀ {p : ℕ}, Nat.Prime p → (MooreGraph57.IsZpIntegralMat p (MooreGraph57.E57 V) ↔ p ≠ 2 ∧ p ≠ 5 ∧ p ≠ 13)
+'MooreGraph57.E57_isZpIntegral_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.zpIntegral_scope_summary : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]
+  {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G →
+    (MooreGraph57.IsZpIntegralMat 7 (MooreGraph57.E7 G) ∧ MooreGraph57.IsZpIntegralMat 7 (MooreGraph57.Em8 G)) ∧
+      (MooreGraph57.IsZpIntegralMat 11 (MooreGraph57.E7 G) ∧ MooreGraph57.IsZpIntegralMat 11 (MooreGraph57.Em8 G)) ∧
+        (MooreGraph57.IsZpIntegralMat 19 (MooreGraph57.E7 G) ∧ MooreGraph57.IsZpIntegralMat 19 (MooreGraph57.Em8 G)) ∧
+          (MooreGraph57.IsZpIntegralMat 13 (MooreGraph57.E7 G) ∧
+              ¬MooreGraph57.IsZpIntegralMat 13 (MooreGraph57.Em8 G)) ∧
+            (¬MooreGraph57.IsZpIntegralMat 2 (MooreGraph57.E7 G) ∧
+                MooreGraph57.IsZpIntegralMat 2 (MooreGraph57.Em8 G)) ∧
+              (¬MooreGraph57.IsZpIntegralMat 3 (MooreGraph57.E7 G) ∧
+                  ¬MooreGraph57.IsZpIntegralMat 3 (MooreGraph57.Em8 G)) ∧
+                ¬MooreGraph57.IsZpIntegralMat 5 (MooreGraph57.E7 G) ∧
+                  ¬MooreGraph57.IsZpIntegralMat 5 (MooreGraph57.Em8 G)
+'MooreGraph57.zpIntegral_scope_summary' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.permMatrix : {V : Type u_1} → [DecidableEq V] → {G : SimpleGraph V} → G ≃g G → Matrix V V ℚ
+'MooreGraph57.permMatrix' depends on axioms: [propext, Quot.sound]
+@MooreGraph57.permMatrix_mul_apply : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V}
+  (g : G ≃g G) (M : Matrix V V ℚ) (u v : V), (MooreGraph57.permMatrix g * M) u v = M (g u) v
+'MooreGraph57.permMatrix_mul_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.trace_permMatrix_mul : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V}
+  (g : G ≃g G) (M : Matrix V V ℚ), (MooreGraph57.permMatrix g * M).trace = ∑ u, M (g u) u
+'MooreGraph57.trace_permMatrix_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+MooreGraph57.petersenE1 : Matrix (Fin 10) (Fin 10) ℚ
+'MooreGraph57.petersenE1' depends on axioms: [propext, Classical.choice, Quot.sound]
+MooreGraph57.petersenEm2 : Matrix (Fin 10) (Fin 10) ℚ
+'MooreGraph57.petersenEm2' depends on axioms: [propext, Classical.choice, Quot.sound]
+MooreGraph57.petersenAut3Fun : Fin 10 → Fin 10
+'MooreGraph57.petersenAut3Fun' depends on axioms: [propext]
+MooreGraph57.petersenAut3Inv : Fin 10 → Fin 10
+'MooreGraph57.petersenAut3Inv' depends on axioms: [propext]
+MooreGraph57.petersenAut3 : MooreGraph57.Petersen ≃g MooreGraph57.Petersen
+'MooreGraph57.petersenAut3' depends on axioms: [propext, Classical.choice, Quot.sound]
+MooreGraph57.petersenAut5Fun : Fin 10 → Fin 10
+'MooreGraph57.petersenAut5Fun' depends on axioms: [propext, Quot.sound]
+MooreGraph57.petersenAut5Inv : Fin 10 → Fin 10
+'MooreGraph57.petersenAut5Inv' depends on axioms: [propext, Quot.sound]
+MooreGraph57.petersenAut5 : MooreGraph57.Petersen ≃g MooreGraph57.Petersen
+'MooreGraph57.petersenAut5' depends on axioms: [propext, Classical.choice, Quot.sound]
+MooreGraph57.petersen_p3_counterexample : ¬MooreGraph57.IsZpIntegralMat 3 MooreGraph57.petersenE1 ∧
+  {v | MooreGraph57.petersenAut3 v = v}.card = 1 ∧
+    {v | MooreGraph57.Petersen.Adj v (MooreGraph57.petersenAut3 v)}.card = 0 ∧
+      (MooreGraph57.permMatrix MooreGraph57.petersenAut3 * MooreGraph57.petersenE1).trace = -1
+'MooreGraph57.petersen_p3_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+MooreGraph57.petersen_p5_counterexample : ¬MooreGraph57.IsZpIntegralMat 5 MooreGraph57.petersenEm2 ∧
+  {v | MooreGraph57.petersenAut5 v = v}.card = 0 ∧
+    {v | MooreGraph57.Petersen.Adj v (MooreGraph57.petersenAut5 v)}.card = 5 ∧
+      (MooreGraph57.permMatrix MooreGraph57.petersenAut5 * MooreGraph57.petersenEm2).trace = -1
+'MooreGraph57.petersen_p5_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.moore57_p13_trace_Em8_eq_neg_one : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]
+  {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G →
+    ∀ (g : G ≃g G),
+      {v | g v = v}.card = 0 →
+        {v | G.Adj v (g v)}.card = 65 → (MooreGraph57.permMatrix g * MooreGraph57.Em8 G).trace = -1
+'MooreGraph57.moore57_p13_trace_Em8_eq_neg_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.symm_idemp_quadForm_eq_sum_sq : ∀ {V : Type u_1} [inst : Fintype V] {E : Matrix V V ℚ},
+  E.IsSymm → E * E = E → ∀ (v : V → ℚ), v ⬝ᵥ E.mulVec v = ∑ x, E.mulVec v x ^ 2
+'MooreGraph57.symm_idemp_quadForm_eq_sum_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.symm_idemp_quadForm_nonneg : ∀ {V : Type u_1} [inst : Fintype V] {E : Matrix V V ℚ},
+  E.IsSymm → E * E = E → ∀ (v : V → ℚ), 0 ≤ v ⬝ᵥ E.mulVec v
+'MooreGraph57.symm_idemp_quadForm_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.symm_idemp_quadForm_eq_zero_iff : ∀ {V : Type u_1} [inst : Fintype V] {E : Matrix V V ℚ},
+  E.IsSymm → E * E = E → ∀ (v : V → ℚ), v ⬝ᵥ E.mulVec v = 0 ↔ E.mulVec v = 0
+'MooreGraph57.symm_idemp_quadForm_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.N7_quadForm_nonneg : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj], MooreGraph57.IsMoore57 G → ∀ (v : V → ℚ), 0 ≤ v ⬝ᵥ (MooreGraph57.N7 G).mulVec v
+'MooreGraph57.N7_quadForm_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.N7_quadForm_eq_zero_iff : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G → ∀ (v : V → ℚ), v ⬝ᵥ (MooreGraph57.N7 G).mulVec v = 0 ↔ (MooreGraph57.N7 G).mulVec v = 0
+'MooreGraph57.N7_quadForm_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.Nm8_quadForm_nonneg : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj], MooreGraph57.IsMoore57 G → ∀ (v : V → ℚ), 0 ≤ v ⬝ᵥ (MooreGraph57.Nm8 G).mulVec v
+'MooreGraph57.Nm8_quadForm_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.Nm8_quadForm_eq_zero_iff : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]
+  {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G → ∀ (v : V → ℚ), v ⬝ᵥ (MooreGraph57.Nm8 G).mulVec v = 0 ↔ (MooreGraph57.Nm8 G).mulVec v = 0
+'MooreGraph57.Nm8_quadForm_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.quadForm_A_add_eight_nonneg : ∀ {V : Type u_1} [inst : Fintype V] [DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G → ∀ (v : V → ℚ), -8 * v ⬝ᵥ v ≤ v ⬝ᵥ (MooreGraph57.adjQ G).mulVec v
+'MooreGraph57.quadForm_A_add_eight_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.indVec : {V : Type u_1} → [DecidableEq V] → Finset V → V → ℚ
+'MooreGraph57.indVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.directedEdgesIn : {V : Type u_1} →
+  [Fintype V] → [DecidableEq V] → (G : SimpleGraph V) → [DecidableRel G.Adj] → Finset V → ℕ
+'MooreGraph57.directedEdgesIn' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.edgesBetween : {V : Type u_1} →
+  [Fintype V] → [DecidableEq V] → (G : SimpleGraph V) → [DecidableRel G.Adj] → Finset V → Finset V → ℕ
+'MooreGraph57.edgesBetween' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.edgesBetween_comm : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V)
+  [inst_2 : DecidableRel G.Adj] (S T : Finset V), MooreGraph57.edgesBetween G S T = MooreGraph57.edgesBetween G T S
+'MooreGraph57.edgesBetween_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.directedEdgesIn_eq_edgesBetween : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]
+  (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj] (S : Finset V),
+  MooreGraph57.directedEdgesIn G S = MooreGraph57.edgesBetween G S S
+'MooreGraph57.directedEdgesIn_eq_edgesBetween' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.directedEdgesIn_eq_two_mul_induce_edges : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]
+  (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj] (S : Finset V),
+  MooreGraph57.directedEdgesIn G S = 2 * (SimpleGraph.induce (↑S) G).edgeFinset.card
+'MooreGraph57.directedEdgesIn_eq_two_mul_induce_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.even_directedEdgesIn : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V)
+  [inst_2 : DecidableRel G.Adj] (S : Finset V), Even (MooreGraph57.directedEdgesIn G S)
+'MooreGraph57.even_directedEdgesIn' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.dotProduct_indVec_self : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (S : Finset V),
+  MooreGraph57.indVec S ⬝ᵥ MooreGraph57.indVec S = ↑S.card
+'MooreGraph57.dotProduct_indVec_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.mulVec_allOnes_indVec : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (S : Finset V)
+  (u : V), (MooreGraph57.allOnes V).mulVec (MooreGraph57.indVec S) u = ↑S.card
+'MooreGraph57.mulVec_allOnes_indVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.dotProduct_indVec_allOnes_indVec : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]
+  (S : Finset V), MooreGraph57.indVec S ⬝ᵥ (MooreGraph57.allOnes V).mulVec (MooreGraph57.indVec S) = ↑S.card ^ 2
+'MooreGraph57.dotProduct_indVec_allOnes_indVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.mulVec_adjQ_indVec : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V)
+  [inst_2 : DecidableRel G.Adj] (S : Finset V) (u : V),
+  (MooreGraph57.adjQ G).mulVec (MooreGraph57.indVec S) u = ↑(G.neighborFinset u ∩ S).card
+'MooreGraph57.mulVec_adjQ_indVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.dotProduct_indVec_adjQ_indVec : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]
+  (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj] (S : Finset V),
+  MooreGraph57.indVec S ⬝ᵥ (MooreGraph57.adjQ G).mulVec (MooreGraph57.indVec S) = ↑(MooreGraph57.directedEdgesIn G S)
+'MooreGraph57.dotProduct_indVec_adjQ_indVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.dotProduct_indVec_adjQ_indVec_two : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]
+  (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj] (S T : Finset V),
+  MooreGraph57.indVec S ⬝ᵥ (MooreGraph57.adjQ G).mulVec (MooreGraph57.indVec T) = ↑(MooreGraph57.edgesBetween G S T)
+'MooreGraph57.dotProduct_indVec_adjQ_indVec_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.N7_quadForm_indVec : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V)
+  [inst_2 : DecidableRel G.Adj] (S : Finset V),
+  MooreGraph57.indVec S ⬝ᵥ (MooreGraph57.N7 G).mulVec (MooreGraph57.indVec S) =
+    400 * ↑S.card + 50 * ↑(MooreGraph57.directedEdgesIn G S) - ↑S.card ^ 2
+'MooreGraph57.N7_quadForm_indVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.Nm8_quadForm_indVec : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V)
+  [inst_2 : DecidableRel G.Adj] (S : Finset V),
+  MooreGraph57.indVec S ⬝ᵥ (MooreGraph57.Nm8 G).mulVec (MooreGraph57.indVec S) =
+    455 * ↑S.card - 65 * ↑(MooreGraph57.directedEdgesIn G S) + ↑S.card ^ 2
+'MooreGraph57.Nm8_quadForm_indVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.E7_subset_ineq_nat : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G → ∀ (S : Finset V), S.card ^ 2 ≤ 400 * S.card + 50 * MooreGraph57.directedEdgesIn G S
+'MooreGraph57.E7_subset_ineq_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.Em8_subset_ineq_nat : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G → ∀ (S : Finset V), 65 * MooreGraph57.directedEdgesIn G S ≤ 455 * S.card + S.card ^ 2
+'MooreGraph57.Em8_subset_ineq_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.IsCoclique : {V : Type u_1} → SimpleGraph V → Finset V → Prop
+'MooreGraph57.IsCoclique' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.IsCoclique.directedEdgesIn_eq_zero : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]
+  {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj] {C : Finset V},
+  MooreGraph57.IsCoclique G C → MooreGraph57.directedEdgesIn G C = 0
+'MooreGraph57.IsCoclique.directedEdgesIn_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.hoffman_coclique_bound : ∀ {V : Type u_1} [inst : Fintype V] [DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj], MooreGraph57.IsMoore57 G → ∀ {C : Finset V}, MooreGraph57.IsCoclique G C → C.card ≤ 400
+'MooreGraph57.hoffman_coclique_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.hoffman_coclique_eq_N7_zero : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]
+  {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G →
+    ∀ {C : Finset V},
+      MooreGraph57.IsCoclique G C → C.card = 400 → (MooreGraph57.N7 G).mulVec (MooreGraph57.indVec C) = 0
+'MooreGraph57.hoffman_coclique_eq_N7_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.hoffman_coclique_eq_deg_eight : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]
+  {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G →
+    ∀ {C : Finset V}, MooreGraph57.IsCoclique G C → C.card = 400 → ∀ {v : V}, v ∉ C → (G.neighborFinset v ∩ C).card = 8
+'MooreGraph57.hoffman_coclique_eq_deg_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.hoffman_coclique_card_eq_400_of_deg_eight : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]
+  {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G →
+    ∀ {C : Finset V}, MooreGraph57.IsCoclique G C → (∀ v ∉ C, (G.neighborFinset v ∩ C).card = 8) → C.card = 400
+'MooreGraph57.hoffman_coclique_card_eq_400_of_deg_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.induced_regular_card_le_linear : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]
+  {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G →
+    ∀ {H : Finset V} {r : ℕ}, (∀ u ∈ H, (G.neighborFinset u ∩ H).card = r) → H.card ≤ 400 + 50 * r
+'MooreGraph57.induced_regular_card_le_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+MooreGraph57.Depth2MatchingSystem : ℕ → Type
+'MooreGraph57.Depth2MatchingSystem' depends on axioms: [Quot.sound]
+@MooreGraph57.Depth2MatchingSystem.off_diag_ne_self : ∀ {q : ℕ} (M : MooreGraph57.Depth2MatchingSystem q) {x z : Fin q},
+  x ≠ z → ∀ (a : Fin q), (M.P x z) a ≠ a
+'MooreGraph57.Depth2MatchingSystem.off_diag_ne_self' depends on axioms: [Quot.sound]
+@MooreGraph57.Depth2MatchingSystem.two_step_image : ∀ {q : ℕ} (M : MooreGraph57.Depth2MatchingSystem q) {x z : Fin q},
+  x ≠ z →
+    ∀ (a : Fin q),
+      Finset.image (fun y => (M.P y z) ((M.P x y) a)) ((Finset.univ.erase x).erase z) =
+        (Finset.univ.erase a).erase ((M.P x z) a)
+'MooreGraph57.Depth2MatchingSystem.two_step_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.IsMooreGraph.exists_depth2MatchingSystem : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]
+  {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj] {k : ℕ},
+  MooreGraph57.IsMooreGraph G k →
+    ∀ (v₀ v₁ : V),
+      G.Adj v₀ v₁ →
+        ∃ eQ eF1 coord M,
+          (∀ (x a : Fin (k - 1)), G.Adj (↑(eQ x)) (coord x a) ∧ G.Adj (coord x a) ↑(eF1 a)) ∧
+            ∀ (x y : Fin (k - 1)), x ≠ y → ∀ (a b : Fin (k - 1)), G.Adj (coord x a) (coord y b) ↔ (M.P x y) a = b
+'MooreGraph57.IsMooreGraph.exists_depth2MatchingSystem' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.IsBalancedPartition : {q : ℕ} → {G : Type u_1} → [Fintype G] → [DecidableEq G] → (Fin q → G) → ℕ → Prop
+'MooreGraph57.IsBalancedPartition' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.InWreathProduct : {q : ℕ} → {G : Type u_1} → [Group G] → (Fin q → G) → Equiv.Perm (Fin q) → Prop
+'MooreGraph57.InWreathProduct' depends on axioms: [Quot.sound]
+@MooreGraph57.no_wreath_matching_of_surj_comm : ∀ {q r : ℕ},
+  3 ≤ q →
+    1 ≤ r →
+      ∀ {G : Type u_1} [inst : Group G] [inst_1 : Fintype G] [inst_2 : DecidableEq G] {A : Type u_2}
+        [inst_3 : CommGroup A] [inst_4 : Fintype A] [DecidableEq A],
+        2 ≤ Fintype.card A →
+          ∀ (π : G →* A),
+            Function.Surjective ⇑π →
+              ∀ (block : Fin q → G),
+                MooreGraph57.IsBalancedPartition block r →
+                  ∀ (M : MooreGraph57.Depth2MatchingSystem q),
+                    (∀ (x y : Fin q), MooreGraph57.InWreathProduct block (M.P x y)) → False
+'MooreGraph57.no_wreath_matching_of_surj_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.exists_surj_nontrivial_comm_of_not_isPerfect : ∀ {G : Type u_1} [inst : Group G] [Fintype G]
+  [inst_2 : Fintype (Abelianization G)], ¬Group.IsPerfect G → 2 ≤ Fintype.card (Abelianization G)
+'MooreGraph57.exists_surj_nontrivial_comm_of_not_isPerfect' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.no_wreath_matching_of_not_isPerfect : ∀ {q r : ℕ},
+  3 ≤ q →
+    1 ≤ r →
+      ∀ {G : Type u_1} [inst : Group G] [inst_1 : Fintype G] [inst_2 : DecidableEq G],
+        ¬Group.IsPerfect G →
+          ∀ (block : Fin q → G),
+            MooreGraph57.IsBalancedPartition block r →
+              ∀ (M : MooreGraph57.Depth2MatchingSystem q),
+                (∀ (x y : Fin q), MooreGraph57.InWreathProduct block (M.P x y)) → False
+'MooreGraph57.no_wreath_matching_of_not_isPerfect' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.no_regular_matching_of_not_isPerfect : ∀ {q : ℕ},
+  3 ≤ q →
+    ∀ {G : Type u_1} [inst : Group G] [Fintype G] [DecidableEq G],
+      ¬Group.IsPerfect G →
+        ∀ (e : Fin q ≃ G) (M : MooreGraph57.Depth2MatchingSystem q),
+          (∀ (x y : Fin q), ∃ g, ∀ (a : Fin q), e ((M.P x y) a) = e a * g) → False
+'MooreGraph57.no_regular_matching_of_not_isPerfect' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.not_isPerfect_of_isSolvable : ∀ {G : Type u_1} [inst : Group G] [Nontrivial G] [Group.IsSolvable G],
+  ¬Group.IsPerfect G
+'MooreGraph57.not_isPerfect_of_isSolvable' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.not_isPerfect_of_prime_pow : ∀ {G : Type u_1} [inst : Group G] [inst_1 : Fintype G] {p e : ℕ},
+  Nat.Prime p → 1 ≤ e → Fintype.card G = p ^ e → ¬Group.IsPerfect G
+'MooreGraph57.not_isPerfect_of_prime_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.not_isPerfect_of_quotient_not_isPerfect : ∀ {G : Type u_1} [inst : Group G] (N : Subgroup G)
+  [inst_1 : N.Normal], ¬Group.IsPerfect (G ⧸ N) → ¬Group.IsPerfect G
+'MooreGraph57.not_isPerfect_of_quotient_not_isPerfect' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.not_isPerfect_of_card_14 : ∀ {G : Type u_1} [inst : Group G] [inst_1 : Fintype G],
+  Fintype.card G = 14 → ¬Group.IsPerfect G
+'MooreGraph57.not_isPerfect_of_card_14' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.not_isPerfect_of_card_28 : ∀ {G : Type u_1} [inst : Group G] [inst_1 : Fintype G],
+  Fintype.card G = 28 → ¬Group.IsPerfect G
+'MooreGraph57.not_isPerfect_of_card_28' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.not_isPerfect_of_card_56 : ∀ {G : Type u_1} [inst : Group G] [inst_1 : Fintype G],
+  Fintype.card G = 56 → ¬Group.IsPerfect G
+'MooreGraph57.not_isPerfect_of_card_56' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.not_isPerfect_of_dvd_56 : ∀ {G : Type u_1} [inst : Group G] [inst_1 : Fintype G],
+  Fintype.card G ∣ 56 → 2 ≤ Fintype.card G → ¬Group.IsPerfect G
+'MooreGraph57.not_isPerfect_of_dvd_56' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.moore57_no_wreath_dvd_56 : ∀ {G : Type u_1} [inst : Group G] [inst_1 : Fintype G]
+  [inst_2 : DecidableEq G],
+  Fintype.card G ∣ 56 →
+    2 ≤ Fintype.card G →
+      ∀ (block : Fin 56 → G),
+        MooreGraph57.IsBalancedPartition block (56 / Fintype.card G) →
+          ∀ (M : MooreGraph57.Depth2MatchingSystem 56),
+            (∀ (x y : Fin 56), MooreGraph57.InWreathProduct block (M.P x y)) → False
+'MooreGraph57.moore57_no_wreath_dvd_56' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.moore57_no_regular_order_56 : ∀ {G : Type u_1} [inst : Group G] [inst_1 : Fintype G] [DecidableEq G],
+  Fintype.card G = 56 →
+    ∀ (e : Fin 56 ≃ G) (M : MooreGraph57.Depth2MatchingSystem 56),
+      (∀ (x y : Fin 56), ∃ g, ∀ (a : Fin 56), e ((M.P x y) a) = e a * g) → False
+'MooreGraph57.moore57_no_regular_order_56' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.no_half_fiber_bipartition : ∀ {q : ℕ},
+  4 ≤ q →
+    Even q →
+      ∀ (B : Finset (Fin q)),
+        B.card = q / 2 →
+          ∀ (M : MooreGraph57.Depth2MatchingSystem q),
+            (∀ (x y : Fin q), (∀ (a : Fin q), (M.P x y) a ∈ B ↔ a ∈ B) ∨ ∀ (a : Fin q), (M.P x y) a ∈ B ↔ a ∉ B) → False
+'MooreGraph57.no_half_fiber_bipartition' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.moore57_no_per_fiber_half_bipartition : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]
+  {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G →
+    ∀ (v₀ : V) (B : ↥(G.neighborFinset v₀) → Finset V),
+      (∀ (u : ↥(G.neighborFinset v₀)), B u ⊆ (G.neighborFinset ↑u).erase v₀) →
+        (∀ (u : ↥(G.neighborFinset v₀)), (B u).card = 28) →
+          (∀ (u w : ↥(G.neighborFinset v₀)),
+              u ≠ w →
+                (∀ x ∈ (G.neighborFinset ↑u).erase v₀,
+                    ∀ y ∈ (G.neighborFinset ↑w).erase v₀, G.Adj x y → (x ∈ B u ↔ y ∈ B w)) ∨
+                  ∀ x ∈ (G.neighborFinset ↑u).erase v₀,
+                    ∀ y ∈ (G.neighborFinset ↑w).erase v₀, G.Adj x y → (x ∈ B u ↔ y ∉ B w)) →
+            False
+'MooreGraph57.moore57_no_per_fiber_half_bipartition' depends on axioms: [propext, Classical.choice, Quot.sound]
+MooreGraph57.nonregular_S3_sign_ambiguity : ∃ σ₁ σ₂,
+  σ₁ 0 = 1 ∧ σ₂ 0 = 1 ∧ Equiv.Perm.sign σ₁ = -1 ∧ Equiv.Perm.sign σ₂ = 1
+'MooreGraph57.nonregular_S3_sign_ambiguity' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.gauge_stabilizer_card : ∀ {q : ℕ} (hq : 2 ≤ q),
+  have z0 := ⟨0, ⋯⟩;
+  have z1 := ⟨1, ⋯⟩;
+  {p |
+        p.1 z0 = z0 ∧ p.1 z1 = z1 ∧ p.2 z0 = z0 ∧ p.2 z1 = z1 ∨
+          p.1 z0 = z1 ∧ p.1 z1 = z0 ∧ p.2 z0 = z1 ∧ p.2 z1 = z0}.card =
+    2 * (q - 2).factorial ^ 2
+'MooreGraph57.gauge_stabilizer_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.isAcyclic_card_edgeFinset_add_one_le : ∀ {W : Type u_1} [inst : Fintype W] [DecidableEq W]
+  (H : SimpleGraph W) [inst_2 : DecidableRel H.Adj],
+  H.IsAcyclic → ∀ [Nonempty W], H.edgeFinset.card + 1 ≤ Fintype.card W
+'MooreGraph57.isAcyclic_card_edgeFinset_add_one_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.induced_forest_card_le_499 : ∀ {V : Type u_1} [inst : Fintype V] [DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G → ∀ {S : Finset V}, (SimpleGraph.induce (↑S) G).IsAcyclic → S.card ≤ 499
+'MooreGraph57.induced_forest_card_le_499' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.induced_bipartite_edges_le : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]
+  {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G →
+    ∀ {X Y : Finset V},
+      Disjoint X Y →
+        MooreGraph57.IsCoclique G X →
+          MooreGraph57.IsCoclique G Y → MooreGraph57.edgesBetween G X Y ≤ 4 * (X.card + Y.card)
+'MooreGraph57.induced_bipartite_edges_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.induced_bipartite_card_le_800 : ∀ {V : Type u_1} [inst : Fintype V] [DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G →
+    ∀ {X Y : Finset V}, MooreGraph57.IsCoclique G X → MooreGraph57.IsCoclique G Y → X.card + Y.card ≤ 800
+'MooreGraph57.induced_bipartite_card_le_800' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.induced_bipartite_pin_800 : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]
+  {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G →
+    ∀ {X Y : Finset V},
+      Disjoint X Y →
+        MooreGraph57.IsCoclique G X →
+          MooreGraph57.IsCoclique G Y →
+            X.card + Y.card = 800 →
+              X.card = 400 ∧
+                Y.card = 400 ∧
+                  MooreGraph57.edgesBetween G X Y = 3200 ∧
+                    (∀ x ∈ X, (G.neighborFinset x ∩ Y).card = 8) ∧ ∀ y ∈ Y, (G.neighborFinset y ∩ X).card = 8
+'MooreGraph57.induced_bipartite_pin_800' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.induced_bipartite_pin_799 : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]
+  {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G →
+    ∀ {X Y : Finset V},
+      Disjoint X Y →
+        MooreGraph57.IsCoclique G X →
+          MooreGraph57.IsCoclique G Y →
+            X.card ≤ Y.card →
+              X.card + Y.card = 799 → X.card = 399 ∧ Y.card = 400 ∧ MooreGraph57.edgesBetween G X Y = 3192
+'MooreGraph57.induced_bipartite_pin_799' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.disjoint_400_cocliques_le_seven : ∀ {V : Type u_1} [inst : Fintype V] [DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G →
+    ∀ {t : ℕ} (C : Fin t → Finset V),
+      (Pairwise fun i j => Disjoint (C i) (C j)) →
+        (∀ (i : Fin t), MooreGraph57.IsCoclique G (C i)) → (∀ (i : Fin t), (C i).card = 400) → t ≤ 7
+'MooreGraph57.disjoint_400_cocliques_le_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.coclique_400_sdiff_deg_eight : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]
+  {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G →
+    ∀ {C₁ C₂ : Finset V},
+      MooreGraph57.IsCoclique G C₁ →
+        MooreGraph57.IsCoclique G C₂ →
+          C₁.card = 400 → C₂.card = 400 → ∀ {x : V}, x ∈ C₁ \ C₂ → (G.neighborFinset x ∩ (C₂ \ C₁)).card = 8
+'MooreGraph57.coclique_400_sdiff_deg_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.coclique_400_inter_le_343 : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]
+  {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G →
+    ∀ {C₁ C₂ : Finset V},
+      MooreGraph57.IsCoclique G C₁ →
+        MooreGraph57.IsCoclique G C₂ → C₁.card = 400 → C₂.card = 400 → C₁ ≠ C₂ → (C₁ ∩ C₂).card ≤ 343
+'MooreGraph57.coclique_400_inter_le_343' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.coclique_343_projective_plane_axioms : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]
+  {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G →
+    ∀ {C₁ C₂ : Finset V},
+      MooreGraph57.IsCoclique G C₁ →
+        MooreGraph57.IsCoclique G C₂ →
+          C₁.card = 400 →
+            C₂.card = 400 →
+              (C₁ ∩ C₂).card = 343 →
+                (C₁ \ C₂).card = 57 ∧
+                  (C₂ \ C₁).card = 57 ∧
+                    (C₁ ∪ C₂)ᶜ.card = 2793 ∧
+                      (∀ x₁ ∈ C₁ \ C₂, ∀ x₂ ∈ C₁ \ C₂, x₁ ≠ x₂ → ∃! y, y ∈ C₂ \ C₁ ∧ G.Adj x₁ y ∧ G.Adj y x₂) ∧
+                        ∀ y₁ ∈ C₂ \ C₁, ∀ y₂ ∈ C₂ \ C₁, y₁ ≠ y₂ → ∃! x, x ∈ C₁ \ C₂ ∧ G.Adj y₁ x ∧ G.Adj x y₂
+'MooreGraph57.coclique_343_projective_plane_axioms' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.coclique_343_equitable_quotient : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]
+  {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G →
+    ∀ {C₁ C₂ : Finset V},
+      MooreGraph57.IsCoclique G C₁ →
+        MooreGraph57.IsCoclique G C₂ →
+          C₁.card = 400 →
+            C₂.card = 400 →
+              (C₁ ∩ C₂).card = 343 →
+                have S := C₁ ∩ C₂;
+                have X := C₁ \ C₂;
+                have Y := C₂ \ C₁;
+                have W := (C₁ ∪ C₂)ᶜ;
+                (∀ s ∈ S,
+                    (G.neighborFinset s ∩ S).card = 0 ∧
+                      (G.neighborFinset s ∩ X).card = 0 ∧
+                        (G.neighborFinset s ∩ Y).card = 0 ∧ (G.neighborFinset s ∩ W).card = 57) ∧
+                  (∀ x ∈ X,
+                      (G.neighborFinset x ∩ S).card = 0 ∧
+                        (G.neighborFinset x ∩ X).card = 0 ∧
+                          (G.neighborFinset x ∩ Y).card = 8 ∧ (G.neighborFinset x ∩ W).card = 49) ∧
+                    (∀ y ∈ Y,
+                        (G.neighborFinset y ∩ S).card = 0 ∧
+                          (G.neighborFinset y ∩ X).card = 8 ∧
+                            (G.neighborFinset y ∩ Y).card = 0 ∧ (G.neighborFinset y ∩ W).card = 49) ∧
+                      ∀ w ∈ W,
+                        (G.neighborFinset w ∩ S).card = 7 ∧
+                          (G.neighborFinset w ∩ X).card = 1 ∧
+                            (G.neighborFinset w ∩ Y).card = 1 ∧ (G.neighborFinset w ∩ W).card = 48
+'MooreGraph57.coclique_343_equitable_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.coclique_343_antiflag_bijection : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]
+  {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G →
+    ∀ {C₁ C₂ : Finset V},
+      MooreGraph57.IsCoclique G C₁ →
+        MooreGraph57.IsCoclique G C₂ →
+          C₁.card = 400 →
+            C₂.card = 400 →
+              (C₁ ∩ C₂).card = 343 →
+                have X := C₁ \ C₂;
+                have Y := C₂ \ C₁;
+                have W := (C₁ ∪ C₂)ᶜ;
+                Nonempty (↥W ≃ { p // ¬G.Adj ↑p.1 ↑p.2 })
+'MooreGraph57.coclique_343_antiflag_bijection' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.induced_regular_degree_sum_and_parity : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]
+  {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G →
+    ∀ {H : Finset V} {r : ℕ},
+      r ≤ 56 → (∀ u ∈ H, (G.neighborFinset u ∩ H).card = r) → H.card * (114 - r) ≤ 185250 ∧ Even (H.card * r)
+'MooreGraph57.induced_regular_degree_sum_and_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+MooreGraph57.nPSD : ℕ → ℕ
+'MooreGraph57.nPSD' does not depend on any axioms
+@MooreGraph57.induced_regular_card_le_nPSD : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]
+  {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G →
+    ∀ {H : Finset V} {r : ℕ}, r ≤ 56 → (∀ u ∈ H, (G.neighborFinset u ∩ H).card = r) → H.card ≤ MooreGraph57.nPSD r
+'MooreGraph57.induced_regular_card_le_nPSD' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.induced_56_regular_card_le_3192 : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]
+  {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G → ∀ {H : Finset V}, (∀ u ∈ H, (G.neighborFinset u ∩ H).card = 56) → H.card ≤ 3192
+'MooreGraph57.induced_56_regular_card_le_3192' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.secondNeighborhood_is_56_regular_3192 : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]
+  {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G →
+    ∀ (v₀ : V),
+      have H := (insert v₀ (G.neighborFinset v₀))ᶜ;
+      H.card = 3192 ∧ ∀ u ∈ H, (G.neighborFinset u ∩ H).card = 56
+'MooreGraph57.secondNeighborhood_is_56_regular_3192' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.induced_56_regular_eq_3192_iff : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]
+  {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G →
+    ∀ {H : Finset V},
+      (∀ u ∈ H, (G.neighborFinset u ∩ H).card = 56) → (H.card = 3192 ↔ ∃ v₀, H = (insert v₀ (G.neighborFinset v₀))ᶜ)
+'MooreGraph57.induced_56_regular_eq_3192_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.chromatic_number_ge_nine : ∀ {V : Type u_1} [inst : Fintype V] [DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G → ∀ {k : ℕ} (c : V → Fin k), (∀ (u v : V), G.Adj u v → c u ≠ c v) → 9 ≤ k
+'MooreGraph57.chromatic_number_ge_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.proper_9_coloring_seven_400_rigidity : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]
+  {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G →
+    ∀ (c : V → Fin 9),
+      (∀ (u v : V), G.Adj u v → c u ≠ c v) →
+        ∀ (I : Finset (Fin 9)),
+          I.card = 7 →
+            (∀ i ∈ I, {v | c v = i}.card = 400) →
+              ∀ {j₁ j₂ : Fin 9},
+                j₁ ∉ I →
+                  j₂ ∉ I →
+                    j₁ ≠ j₂ →
+                      {v | c v = j₁}.card = 225 ∧
+                        {v | c v = j₂}.card = 225 ∧ MooreGraph57.edgesBetween G {v | c v = j₁} {v | c v = j₂} = 225
+'MooreGraph57.proper_9_coloring_seven_400_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.Fix : {V : Type u_1} → [Fintype V] → [DecidableEq V] → {G : SimpleGraph V} → G ≃g G → Finset V
+'MooreGraph57.Fix' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.a0 : {V : Type u_1} → [Fintype V] → [DecidableEq V] → {G : SimpleGraph V} → G ≃g G → ℕ
+'MooreGraph57.a0' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.dispSet : {V : Type u_1} →
+  [Fintype V] → (G : SimpleGraph V) → [DecidableRel G.Adj] → G ≃g G → ℕ → Finset V
+'MooreGraph57.dispSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.a1 : {V : Type u_1} → [Fintype V] → (G : SimpleGraph V) → [DecidableRel G.Adj] → G ≃g G → ℕ
+'MooreGraph57.a1' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.permMat : {V : Type u_1} → [DecidableEq V] → Equiv.Perm V → Matrix V V ℚ
+'MooreGraph57.permMat' depends on axioms: [propext, Quot.sound]
+@MooreGraph57.instFiniteIso : ∀ {V : Type u_1} [Fintype V] {G : SimpleGraph V}, Finite (G ≃g G)
+'MooreGraph57.instFiniteIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.iso_pow_toEquiv : ∀ {V : Type u_1} {G : SimpleGraph V} (g : G ≃g G) (k : ℕ),
+  (g ^ k).toEquiv = g.toEquiv ^ k
+'MooreGraph57.iso_pow_toEquiv' depends on axioms: [propext, Quot.sound]
+@MooreGraph57.permMatrix_eq_permMat : ∀ {V : Type u_1} [inst : DecidableEq V] {G : SimpleGraph V} (g : G ≃g G),
+  MooreGraph57.permMatrix g = MooreGraph57.permMat g.toEquiv
+'MooreGraph57.permMatrix_eq_permMat' depends on axioms: [propext, Quot.sound]
+@MooreGraph57.permMat_one : ∀ {V : Type u_1} [inst : DecidableEq V], MooreGraph57.permMat 1 = 1
+'MooreGraph57.permMat_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.permMatrix_one : ∀ {V : Type u_1} [inst : DecidableEq V] {G : SimpleGraph V},
+  MooreGraph57.permMatrix 1 = 1
+'MooreGraph57.permMatrix_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.permMat_mul : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (σ τ : Equiv.Perm V),
+  MooreGraph57.permMat (σ * τ) = MooreGraph57.permMat τ * MooreGraph57.permMat σ
+'MooreGraph57.permMat_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.permMat_pow : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (σ : Equiv.Perm V) (k : ℕ),
+  MooreGraph57.permMat (σ ^ k) = MooreGraph57.permMat σ ^ k
+'MooreGraph57.permMat_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.permMatrix_pow : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V}
+  (g : G ≃g G) (k : ℕ), MooreGraph57.permMatrix (g ^ k) = MooreGraph57.permMatrix g ^ k
+'MooreGraph57.permMatrix_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.permMatrix_comm_adjQ : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj] (g : G ≃g G),
+  MooreGraph57.permMatrix g * MooreGraph57.adjQ G = MooreGraph57.adjQ G * MooreGraph57.permMatrix g
+'MooreGraph57.permMatrix_comm_adjQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.permMatrix_comm_allOnes : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V}
+  (g : G ≃g G), MooreGraph57.permMatrix g * MooreGraph57.allOnes V = MooreGraph57.allOnes V * MooreGraph57.permMatrix g
+'MooreGraph57.permMatrix_comm_allOnes' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.permMatrix_comm_E57 : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V}
+  (g : G ≃g G), MooreGraph57.permMatrix g * MooreGraph57.E57 V = MooreGraph57.E57 V * MooreGraph57.permMatrix g
+'MooreGraph57.permMatrix_comm_E57' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.permMatrix_comm_E7 : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj] (g : G ≃g G),
+  MooreGraph57.permMatrix g * MooreGraph57.E7 G = MooreGraph57.E7 G * MooreGraph57.permMatrix g
+'MooreGraph57.permMatrix_comm_E7' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.permMatrix_comm_Em8 : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj] (g : G ≃g G),
+  MooreGraph57.permMatrix g * MooreGraph57.Em8 G = MooreGraph57.Em8 G * MooreGraph57.permMatrix g
+'MooreGraph57.permMatrix_comm_Em8' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.trace_perm_E57 : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G → ∀ (g : G ≃g G), (MooreGraph57.permMatrix g * MooreGraph57.E57 V).trace = 1
+'MooreGraph57.trace_perm_E57' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.trace_perm_E7 : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G →
+    ∀ (g : G ≃g G),
+      15 * (MooreGraph57.permMatrix g * MooreGraph57.E7 G).trace =
+        8 * ↑(MooreGraph57.a0 g) + ↑(MooreGraph57.a1 G g) - 65
+'MooreGraph57.trace_perm_E7' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.trace_perm_Em8 : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G →
+    ∀ (g : G ≃g G),
+      15 * (MooreGraph57.permMatrix g * MooreGraph57.Em8 G).trace =
+        7 * ↑(MooreGraph57.a0 g) - ↑(MooreGraph57.a1 G g) + 50
+'MooreGraph57.trace_perm_Em8' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.irred_annihilated_data : ∀ {W : Type u_1} [inst : AddCommGroup W] [inst_1 : Module ℚ W]
+  [FiniteDimensional ℚ W] (T : Module.End ℚ W) {P : Polynomial ℚ},
+  P.Monic →
+    Irreducible P →
+      (Polynomial.aeval T) P = 0 →
+        ∃ m,
+          Module.finrank ℚ W = m * P.natDegree ∧
+            (LinearMap.trace ℚ W) T = ↑m * -P.nextCoeff ∧ LinearMap.det (1 - T) = Polynomial.eval 1 P ^ m
+'MooreGraph57.irred_annihilated_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.coprime_ker_splitting : ∀ {W : Type u_1} [inst : AddCommGroup W] [inst_1 : Module ℚ W]
+  [FiniteDimensional ℚ W] (T : Module.End ℚ W) {P Q : Polynomial ℚ},
+  IsCoprime P Q →
+    (Polynomial.aeval T) (P * Q) = 0 →
+      let WP := LinearMap.ker ((Polynomial.aeval T) P);
+      let WQ := LinearMap.ker ((Polynomial.aeval T) Q);
+      have hP_inv := ⋯;
+      have hQ_inv := ⋯;
+      IsCompl WP WQ ∧
+        Module.finrank ℚ W = Module.finrank ℚ ↥WP + Module.finrank ℚ ↥WQ ∧
+          ∀ (k : ℕ),
+            (LinearMap.trace ℚ W) (T ^ k) =
+              (LinearMap.trace ℚ ↥WP) (LinearMap.restrict T hP_inv ^ k) +
+                (LinearMap.trace ℚ ↥WQ) (LinearMap.restrict T hQ_inv ^ k)
+'MooreGraph57.coprime_ker_splitting' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.finite_order_trace_int : ∀ {W : Type u_1} [inst : AddCommGroup W] [inst_1 : Module ℚ W]
+  [FiniteDimensional ℚ W] (T : Module.End ℚ W) {n : ℕ}, 0 < n → T ^ n = 1 → ∃ z, ↑z = (LinearMap.trace ℚ W) T
+'MooreGraph57.finite_order_trace_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.trace_mul_idemp_eq_trace_restrict : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]
+  {P E : Matrix V V ℚ},
+  E * E = E →
+    ∀ (hcomm : P * E = E * P),
+      let U := (Matrix.toLin' E).range;
+      have hinv := ⋯;
+      (P * E).trace = (LinearMap.trace ℚ ↥U) ((Matrix.toLin' P).restrict hinv)
+'MooreGraph57.trace_mul_idemp_eq_trace_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.trace_perm_E7_Em8_int : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G →
+    ∀ (g : G ≃g G),
+      (∃ z7, ↑z7 = (MooreGraph57.permMatrix g * MooreGraph57.E7 G).trace) ∧
+        (∃ zm8, ↑zm8 = (MooreGraph57.permMatrix g * MooreGraph57.Em8 G).trace) ∧
+          15 ∣ 8 * ↑(MooreGraph57.a0 g) + ↑(MooreGraph57.a1 G g) - 65 ∧
+            15 ∣ 7 * ↑(MooreGraph57.a0 g) - ↑(MooreGraph57.a1 G g) + 50
+'MooreGraph57.trace_perm_E7_Em8_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.prime_order_splitting_data : ∀ {W : Type u_1} [inst : AddCommGroup W] [inst_1 : Module ℚ W]
+  [FiniteDimensional ℚ W] (T : Module.End ℚ W) {p : ℕ} [hp : Fact (Nat.Prime p)],
+  T ^ p = 1 →
+    let W1 := (T - 1).ker;
+    let Wp := (∑ i ∈ Finset.range p, T ^ i).ker;
+    have hWp_inv := ⋯;
+    ∃ m₀ m₁,
+      Module.finrank ℚ ↥W1 = m₀ ∧
+        Module.finrank ℚ ↥Wp = m₁ * (p - 1) ∧
+          (LinearMap.trace ℚ W) T = ↑m₀ - ↑m₁ ∧
+            LinearMap.det (1 - LinearMap.restrict T hWp_inv) = ↑p ^ m₁ ∧
+              ∀ (r : ℕ), ¬p ∣ r → (LinearMap.trace ℚ W) (T ^ r) = ↑m₀ - ↑m₁
+'MooreGraph57.prime_order_splitting_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.order49_sub_trace_pow7_dvd : ∀ {W : Type u_1} [inst : AddCommGroup W] [inst_1 : Module ℚ W]
+  [FiniteDimensional ℚ W] (T : Module.End ℚ W),
+  T ^ 49 = 1 → ∃ c, ↑(Module.finrank ℚ W) - (LinearMap.trace ℚ W) (T ^ 7) = 49 * ↑c
+'MooreGraph57.order49_sub_trace_pow7_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.prime_order_brauer_trace_rank_core : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]
+  (σ : Equiv.Perm V) {p : ℕ} [hp : Fact (Nat.Prime p)],
+  σ ^ p = 1 →
+    ∀ (E : Matrix V V ℚ),
+      E * E = E →
+        (∀ (u v : V), E (σ u) (σ v) = E u v) →
+          ∀ (D : ℕ),
+            0 < D →
+              ¬p ∣ D →
+                ∀ (N : Matrix V V ℤ),
+                  (∀ (u v : V), ↑D * E u v = ↑(N u v)) →
+                    (MooreGraph57.permMat σ * E).trace = ↑(Matrix.of fun u v => ↑(N ↑u ↑v)).rank
+'MooreGraph57.prime_order_brauer_trace_rank_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.prime_order_brauer_trace_rank : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]
+  (σ : Equiv.Perm V) {p : ℕ} [hp : Fact (Nat.Prime p)],
+  σ ^ p = 1 →
+    ∀ (E : Matrix V V ℚ),
+      E * E = E →
+        (∀ (u v : V), E (σ u) (σ v) = E u v) →
+          ∀ (D : ℕ),
+            0 < D →
+              ¬p ∣ D →
+                ∀ (N : Matrix V V ℤ),
+                  (∀ (u v : V), ↑D * E u v = ↑(N u v)) →
+                    (MooreGraph57.permMat σ * E).trace = ↑(Matrix.of fun u v => ↑(N ↑u ↑v)).rank
+'MooreGraph57.prime_order_brauer_trace_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.IsGeodesicallyClosed : {V : Type u_1} → SimpleGraph V → Finset V → Prop
+'MooreGraph57.IsGeodesicallyClosed' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.fixSet_isGeodesicallyClosed : ∀ {V : Type u_1} [inst : Fintype V] {G : SimpleGraph V}
+  [inst_1 : DecidableRel G.Adj] {k : ℕ},
+  MooreGraph57.IsMooreGraph G k →
+    ∀ (S : Set (G ≃g G)) [inst_2 : DecidablePred fun v => ∀ g ∈ S, g v = v],
+      MooreGraph57.IsGeodesicallyClosed G {v | ∀ g ∈ S, g v = v}
+'MooreGraph57.fixSet_isGeodesicallyClosed' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.fix_isGeodesicallyClosed : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]
+  {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj] {k : ℕ},
+  MooreGraph57.IsMooreGraph G k → ∀ (g : G ≃g G), MooreGraph57.IsGeodesicallyClosed G (MooreGraph57.Fix g)
+'MooreGraph57.fix_isGeodesicallyClosed' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.geodesicallyClosed_minDeg_ge_two_isMoore : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]
+  {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj] {k : ℕ},
+  MooreGraph57.IsMooreGraph G k →
+    ∀ {F : Finset V},
+      F.Nonempty →
+        MooreGraph57.IsGeodesicallyClosed G F →
+          (∀ u ∈ F, 2 ≤ (G.neighborFinset u ∩ F).card) →
+            ∃ d, 2 ≤ d ∧ MooreGraph57.IsMooreGraph (SimpleGraph.induce (↑F) G) d
+'MooreGraph57.geodesicallyClosed_minDeg_ge_two_isMoore' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.hoffman_singleton_degree : ∀ {V : Type u_1} [inst : Fintype V] {H : SimpleGraph V}
+  [inst_1 : DecidableRel H.Adj] {d : ℕ}, MooreGraph57.IsMooreGraph H d → 2 ≤ d → d = 2 ∨ d = 3 ∨ d = 7 ∨ d = 57
+'MooreGraph57.hoffman_singleton_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.geodesicallyClosed_classification : ∀ {V : Type u_1} [inst : Fintype V] [DecidableEq V]
+  {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G →
+    ∀ {F : Finset V},
+      F.Nonempty →
+        MooreGraph57.IsGeodesicallyClosed G F →
+          F.card = 1 ∨
+            (∃ c ∈ F, 2 ≤ F.card ∧ ∀ u ∈ F, u ≠ c → G.Adj c u) ∨ F.card = 5 ∨ F.card = 10 ∨ F.card = 50 ∨ F.card = 3250
+'MooreGraph57.geodesicallyClosed_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.neighborhood_faithful : ∀ {V : Type u_1} [inst : Fintype V] [DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G → ∀ (h : G ≃g G) (v₀ : V), h v₀ = v₀ → (∀ u ∈ G.neighborFinset v₀, h u = u) → h = 1
+'MooreGraph57.neighborhood_faithful' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.order7_fix_is_star : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G →
+    ∀ (x : G ≃g G),
+      orderOf x = 7 →
+        MooreGraph57.a0 x % 7 = 2 ∧
+          ∃ c ∈ MooreGraph57.Fix x,
+            2 ≤ MooreGraph57.a0 x ∧ MooreGraph57.a0 x ≤ 58 ∧ ∀ u ∈ MooreGraph57.Fix x, u ≠ c → G.Adj c u
+'MooreGraph57.order7_fix_is_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.order7_spectral_traces : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G →
+    ∀ (x : G ≃g G),
+      orderOf x = 7 →
+        (MooreGraph57.permMatrix x * MooreGraph57.Em8 G).trace = 1 ∧
+          (MooreGraph57.permMatrix x * MooreGraph57.E7 G).trace = ↑(MooreGraph57.a0 x) - 2 ∧
+            MooreGraph57.a1 G x = 7 * MooreGraph57.a0 x + 35
+'MooreGraph57.order7_spectral_traces' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.no_order_49_aut : ∀ {V : Type u_1} [inst : Fintype V] [DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj], MooreGraph57.IsMoore57 G → ∀ (g : G ≃g G), orderOf g ≠ 49
+'MooreGraph57.no_order_49_aut' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.order_49_subgroup_fix_card_two : ∀ {V : Type u_1} [inst : Fintype V] [DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G → ∀ (E : Subgroup (G ≃g G)), Nat.card ↥E = 49 → {v | ∀ g ∈ E, g v = v}.card = 2
+'MooreGraph57.order_49_subgroup_fix_card_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.no_subgroup_card_343 : ∀ {V : Type u_1} [inst : Fintype V] [DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj], MooreGraph57.IsMoore57 G → ∀ (P : Subgroup (G ≃g G)), Nat.card ↥P ≠ 343
+'MooreGraph57.no_subgroup_card_343' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.not_343_dvd_card_aut : ∀ {V : Type u_1} [inst : Fintype V] [DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj], MooreGraph57.IsMoore57 G → ¬343 ∣ Nat.card (G ≃g G)
+'MooreGraph57.not_343_dvd_card_aut' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.dispSet_two_regular : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj] {d : ℕ},
+  MooreGraph57.IsMooreGraph G d →
+    ∀ (g : G ≃g G) (k : ℕ),
+      (∀ u ∈ MooreGraph57.dispSet G g k, (g ^ (2 * k)) u ≠ u) →
+        ∀ u ∈ MooreGraph57.dispSet G g k, (G.neighborFinset u ∩ MooreGraph57.dispSet G g k).card = 2
+'MooreGraph57.dispSet_two_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.odd_order_a1_le_500 : ∀ {V : Type u_1} [inst : Fintype V] [DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj], MooreGraph57.IsMoore57 G → ∀ (g : G ≃g G), Odd (orderOf g) → MooreGraph57.a1 G g ≤ 500
+'MooreGraph57.odd_order_a1_le_500' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.p5_a1_500_equitability : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G →
+    ∀ (g : G ≃g G),
+      orderOf g = 5 →
+        MooreGraph57.a0 g = 0 →
+          MooreGraph57.a1 G g = 500 →
+            have S₁ := MooreGraph57.dispSet G g 1;
+            have S₂ := MooreGraph57.dispSet G g 2;
+            have R := (S₁ ∪ S₂)ᶜ;
+            Disjoint S₁ S₂ ∧
+              S₁.card = 500 ∧
+                S₂.card = 500 ∧
+                  R.card = 2250 ∧
+                    MooreGraph57.edgesBetween G S₁ S₂ = 5000 ∧
+                      (∀ u ∈ S₁,
+                          (G.neighborFinset u ∩ S₁).card = 2 ∧
+                            (G.neighborFinset u ∩ S₂).card = 10 ∧ (G.neighborFinset u ∩ R).card = 45) ∧
+                        (∀ u ∈ S₂,
+                            (G.neighborFinset u ∩ S₁).card = 10 ∧
+                              (G.neighborFinset u ∩ S₂).card = 2 ∧ (G.neighborFinset u ∩ R).card = 45) ∧
+                          ∀ u ∈ R,
+                            (G.neighborFinset u ∩ S₁).card = 10 ∧
+                              (G.neighborFinset u ∩ S₂).card = 10 ∧ (G.neighborFinset u ∩ R).card = 37
+'MooreGraph57.p5_a1_500_equitability' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.frobenius_fix_disjoint_dispSet : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]
+  {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj] {d : ℕ},
+  MooreGraph57.IsMooreGraph G d →
+    ∀ (x y : G ≃g G) {p r : ℕ},
+      x ^ p = 1 →
+        y * x * y⁻¹ = x ^ r →
+          (∃ a b c, (r ^ a + r ^ b) % p = r ^ c % p ∨ (r ^ a + r ^ b + r ^ c) % p = 0) →
+            ∀ (k : ℕ), Disjoint (MooreGraph57.Fix y) (MooreGraph57.dispSet G x k)
+'MooreGraph57.frobenius_fix_disjoint_dispSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.frobenius_all_four_disjoint : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]
+  {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj] {d : ℕ},
+  MooreGraph57.IsMooreGraph G d →
+    ∀ (x y : G ≃g G) {p r : ℕ},
+      p = 7 ∧ (r % 7 = 2 ∨ r % 7 = 4) ∨
+          p = 13 ∧ (r % 13 = 3 ∨ r % 13 = 9) ∨
+            p = 19 ∧ (r % 19 = 7 ∨ r % 19 = 11) ∨ p = 11 ∧ (r % 11 = 3 ∨ r % 11 = 4 ∨ r % 11 = 5 ∨ r % 11 = 9) →
+        x ^ p = 1 → y * x * y⁻¹ = x ^ r → ∀ (k : ℕ), Disjoint (MooreGraph57.Fix y) (MooreGraph57.dispSet G x k)
+'MooreGraph57.frobenius_all_four_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.IsSymmDerangementFamily : {q : ℕ} → (Fin q → Fin q → Equiv.Perm (Fin q)) → Prop
+'MooreGraph57.IsSymmDerangementFamily' depends on axioms: [Quot.sound]
+@MooreGraph57.gaugeAct : {q : ℕ} →
+  Equiv.Perm (Fin q) → Equiv.Perm (Fin q) → (Fin q → Fin q → Equiv.Perm (Fin q)) → Fin q → Fin q → Equiv.Perm (Fin q)
+'MooreGraph57.gaugeAct' depends on axioms: [Quot.sound]
+MooreGraph57.c15SchurAdmissible : ℕ → ℕ → Prop
+'MooreGraph57.c15SchurAdmissible' does not depend on any axioms
+@MooreGraph57.edgeSubconstituent_card_and_regular : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]
+  {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G →
+    ∀ {u v : V},
+      G.Adj u v →
+        (MooreGraph57.edgeSubconstituent G u v).card = 3136 ∧
+          ∀ w ∈ MooreGraph57.edgeSubconstituent G u v,
+            (G.neighborFinset w ∩ MooreGraph57.edgeSubconstituent G u v).card = 55
+'MooreGraph57.edgeSubconstituent_card_and_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.coclique_edge_subconstituent_le_398 : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]
+  {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G →
+    ∀ {u v : V},
+      G.Adj u v →
+        ∀ {C : Finset V}, MooreGraph57.IsCoclique G C → C ⊆ MooreGraph57.edgeSubconstituent G u v → C.card ≤ 398
+'MooreGraph57.coclique_edge_subconstituent_le_398' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.coclique_secondNeighborhood_le_399 : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]
+  {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G →
+    ∀ (v₀ : V) {C : Finset V}, MooreGraph57.IsCoclique G C → C ⊆ (insert v₀ (G.neighborFinset v₀))ᶜ → C.card ≤ 399
+'MooreGraph57.coclique_secondNeighborhood_le_399' depends on axioms: [propext, Classical.choice, Quot.sound]
+MooreGraph57.edge_subconstituent_delsarte_farkas : ∀ (a₂ a₃ : ℚ),
+  1 + a₂ + a₃ = 3584 / 9 - 385 * (1 - a₂ / 495 - a₃ / 55) - 110 / 9 * (1 - a₂ / 55 + 27 * a₃ / 55) ∧
+    1 + 385 + 55 / 9 + 55 / 9 = 3584 / 9 ∧
+      0 ≤ 1 + -6 / 2970 * 385 + -1 / 55 * (55 / 9) + -1 / 55 * (55 / 9) ∧
+        0 ≤ 1 + -54 / 2970 * 385 + 55 / 55 * (55 / 9) + -1 / 55 * (55 / 9) ∧
+          0 ≤ 1 + 9 / 2970 * 385 + -1 / 55 * (55 / 9) + -1 / 55 * (55 / 9)
+'MooreGraph57.edge_subconstituent_delsarte_farkas' depends on axioms: [propext, Classical.choice, Quot.sound]
+MooreGraph57.edge_subconstituent_krein_exact_values : 1 + 0 + 385 + 55 / 9 + 55 / 9 = 3584 / 9 ∧
+  1 + -6 / 2970 * 385 + -1 / 55 * (55 / 9) + -1 / 55 * (55 / 9) = 0 ∧
+    1 + -54 / 2970 * 385 + 55 / 55 * (55 / 9) + -1 / 55 * (55 / 9) = 0 ∧
+      1 + -54 / 2970 * 385 + -1 / 55 * (55 / 9) + 55 / 55 * (55 / 9) = 0 ∧
+        1 + 9 / 2970 * 385 + -1 / 55 * (55 / 9) + -1 / 55 * (55 / 9) = 35 / 18
+'MooreGraph57.edge_subconstituent_krein_exact_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.terwilliger_bordered_psd_trace_le_400 : ∀ {V : Type u_1} [inst : Fintype V] [DecidableEq V]
+  {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G →
+    ∀ (X : Matrix V V ℚ),
+      (∀ (w : V → ℚ), 0 ≤ w ⬝ᵥ X.mulVec w) →
+        (∀ (u v : V), G.Adj u v → X u v = 0) → X.trace ^ 2 ≤ ∑ u, ∑ v, X u v → X.trace ≤ 400
+'MooreGraph57.terwilliger_bordered_psd_trace_le_400' depends on axioms: [propext, Classical.choice, Quot.sound]
+MooreGraph57.terwilliger_400_primal_barrier_witnesses : (1 + 0 + 399 = 400 ∧
+    (∀ (w : Fin 4 → ℚ), 0 ≤ (w 0 + w 1 + 399 * w 3) ^ 2) ∧
+      0 ≤ 399 / 3192 * (1 - 6 / 55 - 392 / 440) ∧ 0 ≤ 399 / 3192 * (1 - 6 / 55 + 392 / 385)) ∧
+  (0 + 8 + 392 = 400 ∧
+      (∀ (w : Fin 4 → ℚ), 0 ≤ (w 0 + 8 * w 2 + 392 * w 3) ^ 2) ∧
+        (∀ (z : Fin 2 → ℚ),
+            0 ≤ 7 / 57 * z 0 * z 0 + 2 * (-56 / 57) * z 0 * z 1 + 392 / 3192 * (56 + 56 * 7 - 384) * z 1 * z 1) ∧
+          0 ≤ 392 / 3192 * (1 - 7 / 55 - 384 / 440) ∧ 0 ≤ 392 / 3192 * (1 - 7 / 55 + 384 / 385)) ∧
+    (1 + 0 + 0 + 7 + 392 = 400 ∧
+        (∀ (w : Fin 6 → ℚ), 0 ≤ (w 0 + w 1 + 7 * w 4 + 392 * w 5) ^ 2) ∧
+          (∀ (z : Fin 2 → ℚ), 0 ≤ 49 / 8 * (z 0 - 8 * z 1) ^ 2) ∧
+            0 ≤ 1 + -6 / 2970 * 378 + -1 / 55 * 6 + -1 / 55 * 7 ∧
+              0 ≤ 1 + -54 / 2970 * 378 + 55 / 55 * 6 + -1 / 55 * 7 ∧
+                0 ≤ 1 + -54 / 2970 * 378 + -1 / 55 * 6 + 55 / 55 * 7 ∧
+                  0 ≤ 1 + 9 / 2970 * 378 + -1 / 55 * 6 + -1 / 55 * 7) ∧
+      0 + 0 + 8 + 8 + 384 = 400 ∧
+        (∀ (w : Fin 6 → ℚ), 0 ≤ (w 0 + 8 * w 3 + 8 * w 4 + 384 * w 5) ^ 2) ∧
+          (∀ (z : Fin 2 → ℚ), 0 ≤ 48 / 7 * (z 0 - 8 * z 1) ^ 2) ∧
+            0 ≤ 1 + -6 / 2970 * 369 + -1 / 55 * 7 + -1 / 55 * 7 ∧
+              0 ≤ 1 + -54 / 2970 * 369 + 55 / 55 * 7 + -1 / 55 * 7 ∧
+                0 ≤ 1 + -54 / 2970 * 369 + -1 / 55 * 7 + 55 / 55 * 7 ∧
+                  0 ≤ 1 + 9 / 2970 * 369 + -1 / 55 * 7 + -1 / 55 * 7
+'MooreGraph57.terwilliger_400_primal_barrier_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.edge_disjoint_400_coclique_48x48_rigidity : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]
+  {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G →
+    ∀ {u v : V},
+      G.Adj u v →
+        ∀ {C : Finset V},
+          MooreGraph57.IsCoclique G C →
+            C.card = 400 →
+              u ∉ C →
+                v ∉ C →
+                  have Fu := (G.neighborFinset u).erase v;
+                  have Fv := (G.neighborFinset v).erase u;
+                  have R := MooreGraph57.edgeSubconstituent G u v;
+                  (C ∩ Fu).card = 8 ∧
+                    (C ∩ Fv).card = 8 ∧
+                      (C ∩ R).card = 384 ∧
+                        (Fu \ C).card = 48 ∧
+                          (Fv \ C).card = 48 ∧
+                            (∀ x ∈ Fu \ C, (G.neighborFinset x ∩ (C ∩ R)).card = 8) ∧
+                              (∀ x ∈ Fu ∩ C, (G.neighborFinset x ∩ (C ∩ R)).card = 0) ∧
+                                (∀ y ∈ Fv \ C, (G.neighborFinset y ∩ (C ∩ R)).card = 8) ∧
+                                  ∀ y ∈ Fv ∩ C, (G.neighborFinset y ∩ (C ∩ R)).card = 0
+'MooreGraph57.edge_disjoint_400_coclique_48x48_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.order3_fix_card_10_a1_0 : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G → ∀ (y : G ≃g G), orderOf y = 3 → MooreGraph57.a0 y = 10 ∧ MooreGraph57.a1 G y = 0
+'MooreGraph57.order3_fix_card_10_a1_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.order5_fix_card_cases : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G →
+    ∀ (x : G ≃g G), orderOf x = 5 → MooreGraph57.a0 x = 0 ∨ MooreGraph57.a0 x = 5 ∨ MooreGraph57.a0 x = 50
+'MooreGraph57.order5_fix_card_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.c15_fixed_point_collapse : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]
+  {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G →
+    ∀ (x y : G ≃g G),
+      orderOf x = 5 →
+        orderOf y = 3 →
+          x * y = y * x →
+            MooreGraph57.a0 x = 0 ∧
+              MooreGraph57.a0 y = 10 ∧
+                MooreGraph57.a0 (x * y) = 0 ∧
+                  orderOf (x * y) = 15 ∧ MooreGraph57.a1 G x ≤ 500 ∧ MooreGraph57.a1 G (x * y) ≤ 500
+'MooreGraph57.c15_fixed_point_collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.no_commuting_order3_and_order25 : ∀ {V : Type u_1} [inst : Fintype V] [DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G →
+    ∀ (y : G ≃g G), orderOf y = 3 → ∀ (P : Subgroup (G ≃g G)), Nat.card ↥P = 25 → (∀ g ∈ P, g * y = y * g) → False
+'MooreGraph57.no_commuting_order3_and_order25' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.no_commuting_order5_and_order13 : ∀ {V : Type u_1} [inst : Fintype V] [DecidableEq V] {G : SimpleGraph V}
+  [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G → ∀ (x z : G ≃g G), orderOf x = 5 → orderOf z = 13 → x * z = z * x → False
+'MooreGraph57.no_commuting_order5_and_order13' depends on axioms: [propext, Classical.choice, Quot.sound]
+MooreGraph57.c15_e7_cut_24_to_17 : ∃ S24 S17,
+  S24.card = 24 ∧
+    S17.card = 17 ∧
+      (∀ (p : ℕ × ℕ), MooreGraph57.c15SchurAdmissible p.1 p.2 ↔ p ∈ S24) ∧
+        ∀ (p : ℕ × ℕ), MooreGraph57.c15SchurAdmissible p.1 p.2 ∧ p.2 ≤ 500 ↔ p ∈ S17
+'MooreGraph57.c15_e7_cut_24_to_17' depends on axioms: [propext, Classical.choice, Quot.sound]
+MooreGraph57.exists_petersen_p3_p5_brauer_counterexamples : ∃ G hD,
+  MooreGraph57.IsMooreGraph G 3 ∧
+    (∃ g3,
+        have E1 := (1 / 6) • (4 • 1 + 2 • MooreGraph57.adjQ G - MooreGraph57.allOnes (Fin 10));
+        orderOf g3 = 3 ∧
+          E1 * E1 = E1 ∧
+            ¬MooreGraph57.IsZpIntegralMat 3 E1 ∧
+              MooreGraph57.a0 g3 = 1 ∧ MooreGraph57.a1 G g3 = 0 ∧ (MooreGraph57.permMatrix g3 * E1).trace = -1) ∧
+      ∃ g5,
+        have Em2 := (1 / 15) • (5 • 1 - 5 • MooreGraph57.adjQ G + MooreGraph57.allOnes (Fin 10));
+        orderOf g5 = 5 ∧
+          Em2 * Em2 = Em2 ∧
+            ¬MooreGraph57.IsZpIntegralMat 5 Em2 ∧
+              MooreGraph57.a0 g5 = 0 ∧ MooreGraph57.a1 G g5 = 5 ∧ (MooreGraph57.permMatrix g5 * Em2).trace = -1
+'MooreGraph57.exists_petersen_p3_p5_brauer_counterexamples' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.proper_9_coloring_seven_400_full_rigidity : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]
+  {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G →
+    ∀ (c : V → Fin 9),
+      (∀ (u v : V), G.Adj u v → c u ≠ c v) →
+        ∀ (I : Finset (Fin 9)),
+          I.card = 7 →
+            (∀ i ∈ I, {v | c v = i}.card = 400) →
+              ∀ {j₁ j₂ : Fin 9},
+                j₁ ∉ I →
+                  j₂ ∉ I →
+                    j₁ ≠ j₂ →
+                      have C₁ := {v | c v = j₁};
+                      have C₂ := {v | c v = j₂};
+                      C₁.card = 225 ∧
+                        C₂.card = 225 ∧
+                          MooreGraph57.edgesBetween G C₁ C₂ = 225 ∧
+                            (∀ u ∈ C₁, (G.neighborFinset u ∩ C₂).card = 1) ∧
+                              ∀ w ∈ C₂, (G.neighborFinset w ∩ C₁).card = 1
+'MooreGraph57.proper_9_coloring_seven_400_full_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.gauge_action_stabilizer_exact : ∀ {q : ℕ},
+  4 ≤ q →
+    ∀ (z0 z1 : Fin q),
+      z0 ≠ z1 →
+        (∀ (π τ : Equiv.Perm (Fin q)) (P : Fin q → Fin q → Equiv.Perm (Fin q)),
+            MooreGraph57.IsSymmDerangementFamily P →
+              MooreGraph57.IsSymmDerangementFamily (MooreGraph57.gaugeAct π τ P)) ∧
+          (∀ (π τ : Equiv.Perm (Fin q)),
+              (∀ (P : Fin q → Fin q → Equiv.Perm (Fin q)),
+                  MooreGraph57.IsSymmDerangementFamily P →
+                    (P z0 z1) z0 = z1 → (MooreGraph57.gaugeAct π τ P z0 z1) z0 = z1) ↔
+                π z0 = z0 ∧ π z1 = z1 ∧ τ z0 = z0 ∧ τ z1 = z1 ∨ π z0 = z1 ∧ π z1 = z0 ∧ τ z0 = z1 ∧ τ z1 = z0) ∧
+            {p |
+                  p.1 z0 = z0 ∧ p.1 z1 = z1 ∧ p.2 z0 = z0 ∧ p.2 z1 = z1 ∨
+                    p.1 z0 = z1 ∧ p.1 z1 = z0 ∧ p.2 z0 = z1 ∧ p.2 z1 = z0}.card =
+              2 * (q - 2).factorial ^ 2
+'MooreGraph57.gauge_action_stabilizer_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.exists_depth2MatchingSystem_of_isMooreGraph : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]
+  {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj] {k : ℕ},
+  MooreGraph57.IsMooreGraph G k →
+    ∀ (v₀ v₁ : V),
+      G.Adj v₀ v₁ →
+        ∃ eQ eF1 coord M,
+          (∀ (x a : Fin (k - 1)), G.Adj (↑(eQ x)) (coord x a) ∧ G.Adj (coord x a) ↑(eF1 a)) ∧
+            ∀ (x y : Fin (k - 1)), x ≠ y → ∀ (a b : Fin (k - 1)), G.Adj (coord x a) (coord y b) ↔ (M.P x y) a = b
+'MooreGraph57.exists_depth2MatchingSystem_of_isMooreGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.no_wreath_matching_exists_of_not_isPerfect : ∀ {q r : ℕ},
+  3 ≤ q →
+    1 ≤ r →
+      ∀ {G : Type u_1} [inst : Group G] [inst_1 : Fintype G] [inst_2 : DecidableEq G],
+        ¬Group.IsPerfect G →
+          ∀ (block : Fin q → G),
+            MooreGraph57.IsBalancedPartition block r →
+              ¬∃ M, ∀ (x y : Fin q), MooreGraph57.InWreathProduct block (M.P x y)
+'MooreGraph57.no_wreath_matching_exists_of_not_isPerfect' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.moore57_no_wreath_exists_dvd_56 : ∀ {G : Type u_1} [inst : Group G] [inst_1 : Fintype G]
+  [inst_2 : DecidableEq G],
+  Fintype.card G ∣ 56 →
+    2 ≤ Fintype.card G →
+      ∀ (block : Fin 56 → G),
+        MooreGraph57.IsBalancedPartition block (56 / Fintype.card G) →
+          ¬∃ M, ∀ (x y : Fin 56), MooreGraph57.InWreathProduct block (M.P x y)
+'MooreGraph57.moore57_no_wreath_exists_dvd_56' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.no_half_fiber_bipartition_exists : ∀ {q : ℕ},
+  4 ≤ q →
+    Even q →
+      ∀ (B : Finset (Fin q)),
+        B.card = q / 2 →
+          ¬∃ M, ∀ (x y : Fin q), (∀ (a : Fin q), (M.P x y) a ∈ B ↔ a ∈ B) ∨ ∀ (a : Fin q), (M.P x y) a ∈ B ↔ a ∉ B
+'MooreGraph57.no_half_fiber_bipartition_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.moore57_no_per_fiber_half_bipartition_exists : ∀ {V : Type u_1} [inst : Fintype V]
+  [inst_1 : DecidableEq V] {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G →
+    ∀ (v₀ : V),
+      ¬∃ B,
+          (∀ (u : ↥(G.neighborFinset v₀)), B u ⊆ (G.neighborFinset ↑u).erase v₀) ∧
+            (∀ (u : ↥(G.neighborFinset v₀)), (B u).card = 28) ∧
+              ∀ (u w : ↥(G.neighborFinset v₀)),
+                u ≠ w →
+                  (∀ x ∈ (G.neighborFinset ↑u).erase v₀,
+                      ∀ y ∈ (G.neighborFinset ↑w).erase v₀, G.Adj x y → (x ∈ B u ↔ y ∈ B w)) ∨
+                    ∀ x ∈ (G.neighborFinset ↑u).erase v₀,
+                      ∀ y ∈ (G.neighborFinset ↑w).erase v₀, G.Adj x y → (x ∈ B u ↔ y ∉ B w)
+'MooreGraph57.moore57_no_per_fiber_half_bipartition_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.moore57_spectral_and_hoffman_rigidity : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]
+  {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G →
+    Fintype.card V = 3250 ∧
+      G.edgeFinset.card = 92625 ∧
+        MooreGraph57.E57 V + MooreGraph57.E7 G + MooreGraph57.Em8 G = 1 ∧
+          (MooreGraph57.E57 V).trace = 1 ∧
+            (MooreGraph57.E7 G).trace = 1729 ∧
+              (MooreGraph57.Em8 G).trace = 1520 ∧
+                ((MooreGraph57.IsZpIntegralMat 7 (MooreGraph57.E7 G) ∧
+                      MooreGraph57.IsZpIntegralMat 7 (MooreGraph57.Em8 G)) ∧
+                    (MooreGraph57.IsZpIntegralMat 11 (MooreGraph57.E7 G) ∧
+                        MooreGraph57.IsZpIntegralMat 11 (MooreGraph57.Em8 G)) ∧
+                      (MooreGraph57.IsZpIntegralMat 19 (MooreGraph57.E7 G) ∧
+                          MooreGraph57.IsZpIntegralMat 19 (MooreGraph57.Em8 G)) ∧
+                        (MooreGraph57.IsZpIntegralMat 13 (MooreGraph57.E7 G) ∧
+                            ¬MooreGraph57.IsZpIntegralMat 13 (MooreGraph57.Em8 G)) ∧
+                          (¬MooreGraph57.IsZpIntegralMat 2 (MooreGraph57.E7 G) ∧
+                              MooreGraph57.IsZpIntegralMat 2 (MooreGraph57.Em8 G)) ∧
+                            (¬MooreGraph57.IsZpIntegralMat 3 (MooreGraph57.E7 G) ∧
+                                ¬MooreGraph57.IsZpIntegralMat 3 (MooreGraph57.Em8 G)) ∧
+                              ¬MooreGraph57.IsZpIntegralMat 5 (MooreGraph57.E7 G) ∧
+                                ¬MooreGraph57.IsZpIntegralMat 5 (MooreGraph57.Em8 G)) ∧
+                  (∀ (g : G ≃g G),
+                      MooreGraph57.a0 g = 0 →
+                        MooreGraph57.a1 G g = 65 → (MooreGraph57.permMatrix g * MooreGraph57.Em8 G).trace = -1) ∧
+                    (∀ (C : Finset V), MooreGraph57.IsCoclique G C → C.card ≤ 400) ∧
+                      (∀ (C : Finset V),
+                          MooreGraph57.IsCoclique G C → C.card = 400 → ∀ v ∉ C, (G.neighborFinset v ∩ C).card = 8) ∧
+                        ∀ (C : Finset V),
+                          MooreGraph57.IsCoclique G C → (∀ v ∉ C, (G.neighborFinset v ∩ C).card = 8) → C.card = 400
+'MooreGraph57.moore57_spectral_and_hoffman_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.moore57_automorphism_order7_49_343 : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]
+  {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G →
+    (∀ (h : G ≃g G) (v₀ : V), h v₀ = v₀ → (∀ u ∈ G.neighborFinset v₀, h u = u) → h = 1) ∧
+      (∀ (x : G ≃g G),
+          orderOf x = 7 →
+            MooreGraph57.a0 x % 7 = 2 ∧
+              (∃ c ∈ MooreGraph57.Fix x,
+                  2 ≤ MooreGraph57.a0 x ∧ MooreGraph57.a0 x ≤ 58 ∧ ∀ u ∈ MooreGraph57.Fix x, u ≠ c → G.Adj c u) ∧
+                (MooreGraph57.permMatrix x * MooreGraph57.Em8 G).trace = 1 ∧
+                  (MooreGraph57.permMatrix x * MooreGraph57.E7 G).trace = ↑(MooreGraph57.a0 x) - 2 ∧
+                    MooreGraph57.a1 G x = 7 * MooreGraph57.a0 x + 35) ∧
+        (∀ (g : G ≃g G), orderOf g ≠ 49) ∧
+          (∀ (E : Subgroup (G ≃g G)), Nat.card ↥E = 49 → {v | ∀ g ∈ E, g v = v}.card = 2) ∧
+            (∀ (P : Subgroup (G ≃g G)), Nat.card ↥P ≠ 343) ∧ ¬343 ∣ Nat.card (G ≃g G)
+'MooreGraph57.moore57_automorphism_order7_49_343' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.moore57_odd_order_and_p5_equitability : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]
+  {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G →
+    (∀ (g : G ≃g G), Odd (orderOf g) → MooreGraph57.a1 G g ≤ 500) ∧
+      ∀ (g : G ≃g G),
+        orderOf g = 5 →
+          MooreGraph57.a0 g = 0 →
+            MooreGraph57.a1 G g = 500 →
+              have S₁ := MooreGraph57.dispSet G g 1;
+              have S₂ := MooreGraph57.dispSet G g 2;
+              have R := (S₁ ∪ S₂)ᶜ;
+              Disjoint S₁ S₂ ∧
+                S₁.card = 500 ∧
+                  S₂.card = 500 ∧
+                    R.card = 2250 ∧
+                      MooreGraph57.edgesBetween G S₁ S₂ = 5000 ∧
+                        (∀ u ∈ S₁,
+                            (G.neighborFinset u ∩ S₁).card = 2 ∧
+                              (G.neighborFinset u ∩ S₂).card = 10 ∧ (G.neighborFinset u ∩ R).card = 45) ∧
+                          (∀ u ∈ S₂,
+                              (G.neighborFinset u ∩ S₁).card = 10 ∧
+                                (G.neighborFinset u ∩ S₂).card = 2 ∧ (G.neighborFinset u ∩ R).card = 45) ∧
+                            ∀ u ∈ R,
+                              (G.neighborFinset u ∩ S₁).card = 10 ∧
+                                (G.neighborFinset u ∩ S₂).card = 10 ∧ (G.neighborFinset u ∩ R).card = 37
+'MooreGraph57.moore57_odd_order_and_p5_equitability' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.moore57_c15_c65_automorphism_obstructions : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]
+  {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G →
+    (∀ (y : G ≃g G), orderOf y = 3 → MooreGraph57.a0 y = 10 ∧ MooreGraph57.a1 G y = 0) ∧
+      (∀ (x : G ≃g G), orderOf x = 5 → MooreGraph57.a0 x = 0 ∨ MooreGraph57.a0 x = 5 ∨ MooreGraph57.a0 x = 50) ∧
+        (∀ (x y : G ≃g G),
+            orderOf x = 5 →
+              orderOf y = 3 →
+                x * y = y * x →
+                  MooreGraph57.a0 x = 0 ∧
+                    MooreGraph57.a0 y = 10 ∧
+                      MooreGraph57.a0 (x * y) = 0 ∧
+                        orderOf (x * y) = 15 ∧ MooreGraph57.a1 G x ≤ 500 ∧ MooreGraph57.a1 G (x * y) ≤ 500) ∧
+          (¬∃ y P, orderOf y = 3 ∧ Nat.card ↥P = 25 ∧ ∀ g ∈ P, g * y = y * g) ∧
+            ¬∃ x z, orderOf x = 5 ∧ orderOf z = 13 ∧ x * z = z * x
+'MooreGraph57.moore57_c15_c65_automorphism_obstructions' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.moore57_edge_disjoint_400_coclique_rigidity : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]
+  {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G →
+    (∀ (u v : V),
+        G.Adj u v →
+          (MooreGraph57.edgeSubconstituent G u v).card = 3136 ∧
+            ∀ w ∈ MooreGraph57.edgeSubconstituent G u v,
+              (G.neighborFinset w ∩ MooreGraph57.edgeSubconstituent G u v).card = 55) ∧
+      ∀ (u v : V) (C : Finset V),
+        G.Adj u v →
+          MooreGraph57.IsCoclique G C →
+            C.card = 400 →
+              u ∉ C →
+                v ∉ C →
+                  have Fu := (G.neighborFinset u).erase v;
+                  have Fv := (G.neighborFinset v).erase u;
+                  have R := MooreGraph57.edgeSubconstituent G u v;
+                  (C ∩ Fu).card = 8 ∧
+                    (C ∩ Fv).card = 8 ∧
+                      (C ∩ R).card = 384 ∧
+                        (Fu \ C).card = 48 ∧
+                          (Fv \ C).card = 48 ∧
+                            (∀ x ∈ Fu \ C, (G.neighborFinset x ∩ (C ∩ R)).card = 8) ∧
+                              (∀ x ∈ Fu ∩ C, (G.neighborFinset x ∩ (C ∩ R)).card = 0) ∧
+                                (∀ y ∈ Fv \ C, (G.neighborFinset y ∩ (C ∩ R)).card = 8) ∧
+                                  ∀ y ∈ Fv ∩ C, (G.neighborFinset y ∩ (C ∩ R)).card = 0
+'MooreGraph57.moore57_edge_disjoint_400_coclique_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.moore57_subgraph_and_packing_bounds : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]
+  {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G →
+    (∀ (S : Finset V), (SimpleGraph.induce (↑S) G).IsAcyclic → S.card ≤ 499) ∧
+      (∀ (X Y : Finset V), MooreGraph57.IsCoclique G X → MooreGraph57.IsCoclique G Y → X.card + Y.card ≤ 800) ∧
+        (∀ (X Y : Finset V),
+            Disjoint X Y →
+              MooreGraph57.IsCoclique G X →
+                MooreGraph57.IsCoclique G Y →
+                  X.card + Y.card = 800 →
+                    X.card = 400 ∧
+                      Y.card = 400 ∧
+                        MooreGraph57.edgesBetween G X Y = 3200 ∧
+                          (∀ x ∈ X, (G.neighborFinset x ∩ Y).card = 8) ∧ ∀ y ∈ Y, (G.neighborFinset y ∩ X).card = 8) ∧
+          (∀ (X Y : Finset V),
+              Disjoint X Y →
+                MooreGraph57.IsCoclique G X →
+                  MooreGraph57.IsCoclique G Y →
+                    X.card ≤ Y.card →
+                      X.card + Y.card = 799 → X.card = 399 ∧ Y.card = 400 ∧ MooreGraph57.edgesBetween G X Y = 3192) ∧
+            ∀ (t : ℕ) (C : Fin t → Finset V),
+              (Pairwise fun i j => Disjoint (C i) (C j)) →
+                (∀ (i : Fin t), MooreGraph57.IsCoclique G (C i)) → (∀ (i : Fin t), (C i).card = 400) → t ≤ 7
+'MooreGraph57.moore57_subgraph_and_packing_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.moore57_coclique_343_rigidity : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]
+  {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G →
+    (∀ (C₁ C₂ : Finset V),
+        MooreGraph57.IsCoclique G C₁ →
+          MooreGraph57.IsCoclique G C₂ → C₁.card = 400 → C₂.card = 400 → C₁ ≠ C₂ → (C₁ ∩ C₂).card ≤ 343) ∧
+      ∀ (C₁ C₂ : Finset V),
+        MooreGraph57.IsCoclique G C₁ →
+          MooreGraph57.IsCoclique G C₂ →
+            C₁.card = 400 →
+              C₂.card = 400 →
+                (C₁ ∩ C₂).card = 343 →
+                  have S := C₁ ∩ C₂;
+                  have X := C₁ \ C₂;
+                  have Y := C₂ \ C₁;
+                  have W := (C₁ ∪ C₂)ᶜ;
+                  X.card = 57 ∧
+                    Y.card = 57 ∧
+                      W.card = 2793 ∧
+                        (∀ x₁ ∈ X, ∀ x₂ ∈ X, x₁ ≠ x₂ → ∃! y, y ∈ Y ∧ G.Adj x₁ y ∧ G.Adj y x₂) ∧
+                          (∀ y₁ ∈ Y, ∀ y₂ ∈ Y, y₁ ≠ y₂ → ∃! x, x ∈ X ∧ G.Adj y₁ x ∧ G.Adj x y₂) ∧
+                            (∀ s ∈ S,
+                                (G.neighborFinset s ∩ S).card = 0 ∧
+                                  (G.neighborFinset s ∩ X).card = 0 ∧
+                                    (G.neighborFinset s ∩ Y).card = 0 ∧ (G.neighborFinset s ∩ W).card = 57) ∧
+                              (∀ x ∈ X,
+                                  (G.neighborFinset x ∩ S).card = 0 ∧
+                                    (G.neighborFinset x ∩ X).card = 0 ∧
+                                      (G.neighborFinset x ∩ Y).card = 8 ∧ (G.neighborFinset x ∩ W).card = 49) ∧
+                                (∀ y ∈ Y,
+                                    (G.neighborFinset y ∩ S).card = 0 ∧
+                                      (G.neighborFinset y ∩ X).card = 8 ∧
+                                        (G.neighborFinset y ∩ Y).card = 0 ∧ (G.neighborFinset y ∩ W).card = 49) ∧
+                                  (∀ w ∈ W,
+                                      (G.neighborFinset w ∩ S).card = 7 ∧
+                                        (G.neighborFinset w ∩ X).card = 1 ∧
+                                          (G.neighborFinset w ∩ Y).card = 1 ∧ (G.neighborFinset w ∩ W).card = 48) ∧
+                                    Nonempty (↥W ≃ { p // ¬G.Adj ↑p.1 ↑p.2 })
+'MooreGraph57.moore57_coclique_343_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MooreGraph57.moore57_regular_and_coloring_rigidity : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]
+  {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj],
+  MooreGraph57.IsMoore57 G →
+    (∀ (H : Finset V), ∀ r ≤ 56, (∀ u ∈ H, (G.neighborFinset u ∩ H).card = r) → H.card ≤ MooreGraph57.nPSD r) ∧
+      (∀ (H : Finset V),
+          (∀ u ∈ H, (G.neighborFinset u ∩ H).card = 56) →
+            H.card ≤ 3192 ∧ (H.card = 3192 ↔ ∃ v₀, H = (insert v₀ (G.neighborFinset v₀))ᶜ)) ∧
+        (∀ (v₀ : V),
+            have H := (insert v₀ (G.neighborFinset v₀))ᶜ;
+            H.card = 3192 ∧ ∀ u ∈ H, (G.neighborFinset u ∩ H).card = 56) ∧
+          (∀ (X Y : Finset V),
+              Disjoint X Y →
+                MooreGraph57.IsCoclique G X →
+                  MooreGraph57.IsCoclique G Y → MooreGraph57.edgesBetween G X Y ≤ 4 * (X.card + Y.card)) ∧
+            (∀ (k : ℕ) (c : V → Fin k), (∀ (u v : V), G.Adj u v → c u ≠ c v) → 9 ≤ k) ∧
+              ∀ (c : V → Fin 9),
+                (∀ (u v : V), G.Adj u v → c u ≠ c v) →
+                  ∀ (I : Finset (Fin 9)),
+                    I.card = 7 →
+                      (∀ i ∈ I, {v | c v = i}.card = 400) →
+                        ∀ (j₁ j₂ : Fin 9),
+                          j₁ ∉ I →
+                            j₂ ∉ I →
+                              j₁ ≠ j₂ →
+                                have C₁ := {v | c v = j₁};
+                                have C₂ := {v | c v = j₂};
+                                C₁.card = 225 ∧
+                                  C₂.card = 225 ∧
+                                    MooreGraph57.edgesBetween G C₁ C₂ = 225 ∧
+                                      (∀ u ∈ C₁, (G.neighborFinset u ∩ C₂).card = 1) ∧
+                                        ∀ w ∈ C₂, (G.neighborFinset w ∩ C₁).card = 1
+'MooreGraph57.moore57_regular_and_coloring_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+MooreGraph57.vertexSchemeVal : Fin 4 → ℤ
+'MooreGraph57.vertexSchemeVal' does not depend on any axioms
+MooreGraph57.vertexSchemeMult : Fin 4 → ℤ
+'MooreGraph57.vertexSchemeMult' does not depend on any axioms
+MooreGraph57.vertexSchemeP : Fin 4 → Fin 4 → ℤ
+'MooreGraph57.vertexSchemeP' does not depend on any axioms
+MooreGraph57.vertexSchemePijk : Fin 4 → Fin 4 → Fin 4 → ℤ
+'MooreGraph57.vertexSchemePijk' does not depend on any axioms
+MooreGraph57.edgeSchemeVal : Fin 5 → ℤ
+'MooreGraph57.edgeSchemeVal' does not depend on any axioms
+MooreGraph57.edgeSchemeMult : Fin 5 → ℤ
+'MooreGraph57.edgeSchemeMult' does not depend on any axioms
+MooreGraph57.edgeSchemeP : Fin 5 → Fin 5 → ℤ
+'MooreGraph57.edgeSchemeP' does not depend on any axioms
+MooreGraph57.edgeSchemePijk : Fin 5 → Fin 5 → Fin 5 → ℤ
+'MooreGraph57.edgeSchemePijk' does not depend on any axioms
+MooreGraph57.vertexSubconstituent_scheme_structure_identities : ∑ t, MooreGraph57.vertexSchemeVal t = 3192 ∧
+  ∑ h, MooreGraph57.vertexSchemeMult h = 3192 ∧
+    (∀ (i j t : Fin 4),
+        0 ≤ MooreGraph57.vertexSchemePijk i j t ∧
+          MooreGraph57.vertexSchemePijk i j t = MooreGraph57.vertexSchemePijk j i t ∧
+            ∑ h,
+                MooreGraph57.vertexSchemeMult h * MooreGraph57.vertexSchemeP h i * MooreGraph57.vertexSchemeP h j *
+                  MooreGraph57.vertexSchemeP h t =
+              3192 * MooreGraph57.vertexSchemeVal t * MooreGraph57.vertexSchemePijk i j t) ∧
+      (∀ (h i j : Fin 4),
+          MooreGraph57.vertexSchemeP h i * MooreGraph57.vertexSchemeP h j =
+            ∑ t, MooreGraph57.vertexSchemePijk i j t * MooreGraph57.vertexSchemeP h t) ∧
+        ∀ (i j : Fin 4),
+          ∑ t, MooreGraph57.vertexSchemePijk i j t * MooreGraph57.vertexSchemeVal t =
+            MooreGraph57.vertexSchemeVal i * MooreGraph57.vertexSchemeVal j
+'MooreGraph57.vertexSubconstituent_scheme_structure_identities' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+MooreGraph57.edgeSubconstituent_scheme_structure_identities : ∑ t, MooreGraph57.edgeSchemeVal t = 3136 ∧
+  ∑ h, MooreGraph57.edgeSchemeMult h = 3136 ∧
+    (∀ (i j t : Fin 5),
+        0 ≤ MooreGraph57.edgeSchemePijk i j t ∧
+          MooreGraph57.edgeSchemePijk i j t = MooreGraph57.edgeSchemePijk j i t ∧
+            ∑ h,
+                MooreGraph57.edgeSchemeMult h * MooreGraph57.edgeSchemeP h i * MooreGraph57.edgeSchemeP h j *
+                  MooreGraph57.edgeSchemeP h t =
+              3136 * MooreGraph57.edgeSchemeVal t * MooreGraph57.edgeSchemePijk i j t) ∧
+      (∀ (h i j : Fin 5),
+          MooreGraph57.edgeSchemeP h i * MooreGraph57.edgeSchemeP h j =
+            ∑ t, MooreGraph57.edgeSchemePijk i j t * MooreGraph57.edgeSchemeP h t) ∧
+        ∀ (i j : Fin 5),
+          ∑ t, MooreGraph57.edgeSchemePijk i j t * MooreGraph57.edgeSchemeVal t =
+            MooreGraph57.edgeSchemeVal i * MooreGraph57.edgeSchemeVal j
+'MooreGraph57.edgeSubconstituent_scheme_structure_identities' depends on axioms: [propext, Classical.choice, Quot.sound]
+MooreGraph57.fourCellSize : ℤ → Fin 4 → ℤ
+'MooreGraph57.fourCellSize' does not depend on any axioms
+MooreGraph57.fourCellEdges : ℤ → Fin 4 → Fin 4 → ℤ
+'MooreGraph57.fourCellEdges' does not depend on any axioms
+MooreGraph57.fourCellGram : ℤ → ℤ → ℤ → ℤ → Fin 4 → Fin 4 → ℤ
+'MooreGraph57.fourCellGram' does not depend on any axioms
+MooreGraph57.fourCellPrincipalMinor : (Fin 4 → Fin 4 → ℤ) → Fin 15 → ℤ
+'MooreGraph57.fourCellPrincipalMinor' depends on axioms: [propext]
+MooreGraph57.four_cell_rational_psd_scan_0_to_343 : (∀ (t : ℤ),
+    ∑ i, MooreGraph57.fourCellSize t i = 3250 ∧
+      (∀ (i j : Fin 4), MooreGraph57.fourCellEdges t i j = MooreGraph57.fourCellEdges t j i) ∧
+        (∀ (i : Fin 4), ∑ j, MooreGraph57.fourCellEdges t i j = 57 * MooreGraph57.fourCellSize t i) ∧
+          (∀ (i j : Fin 4), MooreGraph57.fourCellGram t 400 50 (-1) i j = MooreGraph57.fourCellGram t 400 50 (-1) j i) ∧
+            (∀ (i j : Fin 4),
+                MooreGraph57.fourCellGram t 455 (-65) 1 i j = MooreGraph57.fourCellGram t 455 (-65) 1 j i) ∧
+              (∀ (i : Fin 4), ∑ j, MooreGraph57.fourCellGram t 400 50 (-1) i j = 0) ∧
+                ∀ (i : Fin 4), ∑ j, MooreGraph57.fourCellGram t 455 (-65) 1 i j = 0) ∧
+  (∀ (t : Fin 344) (k : Fin 15),
+      0 ≤ MooreGraph57.fourCellPrincipalMinor (MooreGraph57.fourCellGram (↑↑t) 400 50 (-1)) k ∧
+        0 ≤ MooreGraph57.fourCellPrincipalMinor (MooreGraph57.fourCellGram (↑↑t) 455 (-65) 1) k) ∧
+    (∀ (t : Fin 344) (x : Fin 4 → ℚ),
+        0 ≤ ∑ i, ∑ j, x i * ↑(MooreGraph57.fourCellGram (↑↑t) 400 50 (-1) i j) * x j ∧
+          0 ≤ ∑ i, ∑ j, x i * ↑(MooreGraph57.fourCellGram (↑↑t) 455 (-65) 1 i j) * x j) ∧
+      ∀ (t : ℤ),
+        344 ≤ t →
+          t ≤ 399 →
+            MooreGraph57.fourCellPrincipalMinor (MooreGraph57.fourCellGram t 455 (-65) 1) 6 < 0 ∧
+              ∃ x, ∑ i, ∑ j, x i * ↑(MooreGraph57.fourCellGram t 455 (-65) 1 i j) * x j < 0
+'MooreGraph57.four_cell_rational_psd_scan_0_to_343' depends on axioms: [propext, Classical.choice, Quot.sound]
+MooreGraph57.moore57PrimeProfile : ℕ → ℕ → ℕ → ℕ → Prop
+'MooreGraph57.moore57PrimeProfile' does not depend on any axioms
+MooreGraph57.fixedSubgraphCompat : ℕ → ℕ → ℕ → ℕ → ℕ → Prop
+'MooreGraph57.fixedSubgraphCompat' does not depend on any axioms
+MooreGraph57.cyclicSchurMultsOk : ℕ → ℕ → ℤ → ℤ → ℤ → ℤ → Prop
+'MooreGraph57.cyclicSchurMultsOk' does not depend on any axioms
+MooreGraph57.frobeniusSchurMultsOk : ℕ → ℕ → ℤ → ℤ → ℤ → Prop
+'MooreGraph57.frobeniusSchurMultsOk' does not depend on any axioms
+MooreGraph57.cyclicSemiprimeAdmissible : ℕ → ℕ → ℕ × ℕ × ℕ → ℕ × ℕ × ℕ → ℕ × ℕ × ℕ → Prop
+'MooreGraph57.cyclicSemiprimeAdmissible' does not depend on any axioms
+MooreGraph57.frobeniusSemiprimeAdmissible : ℕ → ℕ → ℕ × ℕ × ℕ → ℕ × ℕ × ℕ → Prop
+'MooreGraph57.frobeniusSemiprimeAdmissible' does not depend on any axioms
+MooreGraph57.semiprime_19_displacement_census : (∀ (p q : ℕ) (px py pg : ℕ × ℕ × ℕ),
+    MooreGraph57.cyclicSemiprimeAdmissible p q px py pg → p = 5 ∧ q = 3 ∨ p = 7 ∧ q = 5 ∨ p = 11 ∧ q = 5) ∧
+  (∃ S15_24 S15_17,
+      S15_24.card = 24 ∧
+        S15_17.card = 17 ∧
+          (∀ (t : (ℕ × ℕ × ℕ) × (ℕ × ℕ × ℕ) × ℕ × ℕ × ℕ),
+              MooreGraph57.cyclicSemiprimeAdmissible 5 3 t.1 t.2.1 t.2.2 ↔ t ∈ S15_24) ∧
+            ∀ (t : (ℕ × ℕ × ℕ) × (ℕ × ℕ × ℕ) × ℕ × ℕ × ℕ),
+              MooreGraph57.cyclicSemiprimeAdmissible 5 3 t.1 t.2.1 t.2.2 ∧ t.2.2.2.1 ≤ 500 ↔ t ∈ S15_17) ∧
+    (∀ (px py pg : ℕ × ℕ × ℕ),
+        MooreGraph57.cyclicSemiprimeAdmissible 7 5 px py pg ↔
+          px = (16, 147, 15) ∧ py = (50, 175, 175) ∧ pg = (1, 42, 0)) ∧
+      (∀ (px py pg : ℕ × ℕ × ℕ),
+          MooreGraph57.cyclicSemiprimeAdmissible 11 5 px py pg ↔ px = (5, 55, 5) ∧ py = (5, 385, 5) ∧ pg = (5, 55, 5)) ∧
+        (∀ (p q : ℕ) (px py : ℕ × ℕ × ℕ),
+            MooreGraph57.frobeniusSemiprimeAdmissible p q px py →
+              p = 7 ∧ q = 3 ∨ p = 13 ∧ q = 3 ∨ p = 11 ∧ q = 5 ∨ p = 19 ∧ q = 3) ∧
+          (∃ SF21,
+              SF21.card = 6 ∧
+                ∀ (t : (ℕ × ℕ × ℕ) × ℕ × ℕ × ℕ), MooreGraph57.frobeniusSemiprimeAdmissible 7 3 t.1 t.2 ↔ t ∈ SF21) ∧
+            (∀ (px py : ℕ × ℕ × ℕ),
+                MooreGraph57.frobeniusSemiprimeAdmissible 13 3 px py ↔ px = (0, 65, 0) ∧ py = (10, 0, 15)) ∧
+              (∃ SF55,
+                  SF55.card = 19 ∧
+                    ∀ (t : (ℕ × ℕ × ℕ) × ℕ × ℕ × ℕ),
+                      MooreGraph57.frobeniusSemiprimeAdmissible 11 5 t.1 t.2 ↔ t ∈ SF55) ∧
+                ∀ (px py : ℕ × ℕ × ℕ),
+                  MooreGraph57.frobeniusSemiprimeAdmissible 19 3 px py ↔ px = (1, 57, 0) ∧ py = (10, 0, 15)
+'MooreGraph57.semiprime_19_displacement_census' depends on axioms: [propext, Classical.choice, Quot.sound]

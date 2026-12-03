@@ -1,0 +1,247 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Structural, Spectral, Imprimitivity, and Automorphism Obstructions for a Moore Graph of Degree 57"
+  description: >-
+    Let Gamma be a hypothetical diameter-2 Moore graph of degree 57, srg(3250, 57, 0, 1),
+    whose existence remains open (Hoffman and Singleton, 1960). This Lean 4 + Mathlib package
+    proves 33 compared theorems (21 unconditional; 12 for any Gamma, if one exists).
+    Unconditionally, it proves Hoffman-Singleton's theorem, depth-2 matching extraction,
+    pure-Z prime-order Brauer trace-rank, Petersen p = 3, 5 counterexamples, displacement-set
+    2-regularity, Frobenius F_21/F_39/F_55/F_57 disjointness, the 3584/9 edge-subconstituent
+    Delsarte Farkas certificate with exact Krein values (0, 0, 35/18), rational objective-400
+    block-PSD/Krein checks (without moment-matrix assembly), C_15 E_7 cut (24 to 17),
+    non-perfect wreath/half-fiber obstructions across all 28 nontrivial groups dividing 56,
+    2((q-2)!)^2 gauge stabilizer, all 64 vertex- and 125 edge-scheme structure-constant
+    identities, the 0..343 4-cell rational PSD scan (10,320 minors; fails 344..399), and the
+    19-semiprime census (15 cyclic: 12 eliminated, C_15 24 to 17, C_35/C_55 unique; 4
+    Frobenius: 6, 1, 19, 1). For any Gamma, it proves 343 nmid |Aut(Gamma)|, C_15/C_65/C_3 x P_25
+    obstructions, odd-order a_1 <= 500, alpha(R_uv) <= 398, bordered-PSD trace <= 400, 48x48
+    subgrid, forest/bipartite/packing, 343-intersection, n_max(56) = 3192, and 9-coloring rigidity.
+    https://mathdiscoveries.org/results/moore-graph-57
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.CO", "math.GR"]
+  msc2020: ["05E30", "05C35", "05C25"]
+
+sources:
+  - title: "Structural, Spectral, Imprimitivity, and Automorphism Obstructions for a Moore Graph of Degree 57"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/moore-graph-57"
+    type: paper
+    location: "https://mathdiscoveries.org/results/moore-graph-57"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "The companion paper and research reports. This Lean 4 + Mathlib package formalizes 33 compared theorems (33/35 = 94.3% exact: 21 unconditional — 11 binder-bearing with non-vacuity witnesses and 10 closed — including exact Krein evaluations (0, 0, 35/18), all 189 structure-constant equations [64 vertex, 125 edge], 189 eigenmatrix homomorphism equations, 41 valency-sum equations, all 10,320 principal minors and full quadratic-form PSD of the 0..343 4-cell compressed spectral matrices with strict failure on 344..399, and the complete 19-semiprime displacement census across all 15 cyclic C_{pq} and 4 non-abelian Frobenius F_{pq} over {3, 5, 7, 11, 13, 19}; plus 12 for any degree-57 Moore graph, if one exists — equivalently, conditional on the negation of Moore57Nonexistence) inside the pure Lean 4 kernel, while documenting the two remaining genuine irreducible literature barriers (E1 prime-power Brauer quotients, E2 Pierce-Hall PG(2, 7) uniqueness; zero compute-scale barriers remain after retiring E3) and open hardening debt in MooreGraph57/BARRIERS.md. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "On Moore graphs with diameters 2 and 3"
+    authors:
+      - "Alan J. Hoffman"
+      - "Robert R. Singleton"
+    id: "doi:10.1147/rd.45.0497"
+    type: paper
+    location: "IBM J. Res. Dev. 4(5) (1960), 497-504"
+    relationship: independently-proves
+    author_endorsement: not-contacted
+    note: "Proves that every diameter-2 Moore graph of degree d >= 2 has d in {2, 3, 7, 57} and leaves d = 57 open; independently proved in Lean via hoffman_singleton_degree."
+  - title: "No involutions in the missing Moore graph"
+    authors:
+      - "Yuta Ishida"
+    id: "https://arxiv.org/abs/2606.29183"
+    type: paper
+    location: "arXiv:2606.29183v2 (2026)"
+    relationship: independently-proves
+    author_endorsement: not-contacted
+    note: "Establishes the prime-order Brauer trace-rank identity for strongly regular graphs and applies it to odd-order automorphisms of a degree-57 Moore graph; the prime-order trace-rank identity and order-7 spectral traces are independently proved via pure-Z lattices in Lean."
+  - title: "Interlacing eigenvalues and graphs"
+    authors:
+      - "Willem H. Haemers"
+    id: "Haemers1995-LAA-226-593"
+    type: paper
+    location: "Linear Algebra Appl. 226-228 (1995), 593-616"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Classical eigenvalue interlacing and Hoffman-Delsarte coclique bounds referenced in the spectral and subgraph rigidity analysis."
+  - title: "On the automorphism group of the Aschbacher graph"
+    authors:
+      - "Aleksandr A. Makhnev"
+      - "Dmitrii V. Paduchikh"
+    id: "https://www.mathnet.ru/eng/timm232"
+    type: paper
+    location: "Proc. Steklov Inst. Math. 267, Suppl. 1 (2009), S149-S163; zbMATH 5621460"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Classical automorphism-order analysis of a degree-57 Moore graph."
+  - title: "Search for properties of the missing Moore graph"
+    authors:
+      - "Martin Mačaj"
+      - "Jozef Širáň"
+    id: "https://zbmath.org/5689452"
+    type: paper
+    location: "Linear Algebra Appl. 432(9) (2010), 2381-2398; zbMATH 5689452"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Establishes the classical upper bound |Aut(Gamma)| <= 375 for odd-order automorphism groups."
+  - title: "A survey on the missing Moore graph"
+    authors:
+      - "Cristina Dalfó"
+    id: "https://zbmath.org/7060500"
+    type: paper
+    location: "Linear Algebra Appl. 569 (2019), 1-14; zbMATH 7060500"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Surveys distance-regularity, 400-cocliques, and structural properties of a degree-57 Moore graph."
+  - title: "Existence of a Moore graph of degree 57 is still open"
+    authors:
+      - "Vance Faber"
+      - "John Keegan"
+    id: "https://arxiv.org/abs/2210.09577"
+    type: paper
+    location: "arXiv:2210.09577v6 (2022)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Confirms that the existence of a degree-57 Moore graph remains open."
+  - title: "The Moore Graph of Diameter 2 and Degree 57 via Cyclic Derangements"
+    authors:
+      - "Derek H. Smith"
+      - "Roberto Montemanni"
+    id: "doi:10.3390/axioms15050332"
+    type: paper
+    location: "Axioms 15(5) (2026), 332"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Rules out cyclic C_56 derangement constructions for depth-2 cross-branch matchings; generalized in this package to all non-perfect wreath products S_r wr G and all 28 nontrivial groups of order m >= 2 dividing 56."
+  - title: "Less is Moore"
+    authors:
+      - "Paul Stankovski Wagner"
+    id: "https://arxiv.org/abs/2610.04815"
+    type: paper
+    location: "arXiv:2610.04815v1 (2026)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Develops radius-2 cross-fiber matching CSP search and symmetry reduction; motivates the exact post-F_1-normalization gauge stabilizer 2((q-2)!)^2 proved here."
+  - title: "The impossibility of Fano's configuration in a projective plane with eight points per line"
+    authors:
+      - "W. A. Pierce"
+    id: "doi:10.1090/S0002-9939-1953-0058985-2"
+    type: paper
+    location: "Proc. Amer. Math. Soc. 4(6) (1953), 908-912"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Classical exclusion of Fano subplanes in projective planes of order 7, cited as part of the Pierce-Hall uniqueness barrier (E2) for PG(2, 7)."
+  - title: "Uniqueness of the Projective Plane with 57 Points"
+    authors:
+      - "Marshall Hall"
+    id: "doi:10.2307/2031829"
+    type: paper
+    location: "Proc. Amer. Math. Soc. 4(6) (1953), 912-916"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Classical uniqueness of the projective plane PG(2, 7) of order 7, cited as part of the Pierce-Hall uniqueness barrier (E2)."
+
+related_formalizations: []
+
+status:
+  scope: "Lean 4 + Mathlib formalization (zero sorry, zero native_decide, standard axioms only) exposing 33 compared theorems across 265 public declarations (33/35 = 94.3% exact): 21 unconditional theorems (11 binder-bearing with separate non-vacuity witnesses and 10 closed, including exact Krein evaluations (0, 0, 35/18), all 64 vertex- and 125 edge-subconstituent structure-constant identities, the 0..343 4-cell rational PSD scan covering all 10,320 principal minors, and the complete 19-semiprime displacement census across all 15 cyclic C_{pq} and 4 non-abelian Frobenius F_{pq} over {3, 5, 7, 11, 13, 19}) and 12 theorems for any degree-57 Moore graph, if one exists (equivalently, conditional on the negation of the registered open problem MooreGraph57.Moore57Nonexistence, Hoffman and Singleton, 1960), each carrying a kernel-checked L <-> not Moore57Nonexistence receipt in MooreGraph57/Sanity.lean. Only two genuine irreducible literature barriers (E1, E2; zero compute-scale barriers) and open hardening debt remain outside Lean and are documented in MooreGraph57/BARRIERS.md."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems"
+      tool_setup: "AI systems."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "cloud and local machines"
+      prompting_notes: "Goal-directed mathematical discovery and Lean 4 formalization."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "Two genuine irreducible literature barriers (zero compute-scale barriers; former E3 retired into pure-kernel Lean 4 via four_cell_rational_psd_scan_0_to_343 and semiprime_19_displacement_census) plus open hardening debt lie outside the pure Lean 4 kernel and are recorded in MooreGraph57/BARRIERS.md: (1) existence/nonexistence of a degree-57 Moore graph (Moore57Nonexistence) is a registered open problem, so the 12 theorems hypothesized on IsMoore57 G hold for any degree-57 Moore graph, if one exists (equivalently, conditional on the negation of Moore57Nonexistence), with L <-> not Moore57Nonexistence receipts in MooreGraph57/Sanity.lean; (2) E1 general prime-power p^k (k >= 2) Brauer-quotient lattice theorem relies on Krull-Schmidt for Z_p P-lattices not yet in Mathlib (the prime-order p case is proved in pure-Z Lean 4); (3) E2 isomorphism of the order-7 projective plane at |C_1 cap C_2| = 343 to PG(2, 7) relies on classical uniqueness of Pierce (1953) and Hall (1953-1954) not yet in Mathlib (all incidence axioms, Q_343 equitability, and the 2793 anti-flag bijection are proved in Lean 4); and (4) open hardening debt covers assembling the checked block-PSD/Krein witnesses in terwilliger_400_primal_barrier_witnesses into a full feasible rooted moment matrix, deriving the subconstituent eigenmatrices, 4-cell quotient entries, p in {11, 13, 19} Ishida prime profiles, and general C_{pq}/F_{pq} character-orthogonality identities from graph incidence on IsMoore57 G, and small finite auxiliary Python certificates (p = 7 8-cell intervals, C_7 x C_7 profiles, fixed 2-cell/9-cell checks, 50-vertex Hoffman-Singleton p = 5 witness, and Sidon/Petersen census). Each of the 33 compared theorems matches its stated scope."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI review systems"
+  notes: "Checked via MooreGraph57/Verify.lean (zero sorry, zero native_decide, standard axioms only across 265 public declarations) and packaged with standalone Challenge.lean, Solution.lean, and comparator.json for Palomar Comparator verification (not yet submitted to Palomar). No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "MooreGraph57"
+  theorems:
+    - name: "hoffman_singleton_degree"
+      informal: "Hoffman-Singleton degree theorem (1960): every finite diameter-2 Moore graph of degree d >= 2 has d in {2, 3, 7, 57}."
+    - name: "exists_depth2MatchingSystem_of_isMooreGraph"
+      informal: "Depth-2 matching extraction: every finite graph satisfying IsMooreGraph G k (including K_2 at k = 1 with Fin 0, and every diameter-2 Moore graph for k >= 2) rooted at an edge admits a Depth2MatchingSystem (k - 1)."
+    - name: "denom_factorizations"
+      informal: "Exact prime factorizations of the degree-57 spectral denominators 750, 975, 3250 and gcd(750, 975) = 75."
+    - name: "exists_petersen_p3_p5_brauer_counterexamples"
+      informal: "Petersen graph (degree-3 Moore graph on Fin 10) witnesses at p = 3 (on E_1) and p = 5 (on E_-2) where Z_p-integrality fails and tr(P_g E) = -1 < 0."
+    - name: "prime_order_brauer_trace_rank"
+      informal: "Pure-Z prime-order Brauer trace-rank theorem: for any prime p, permutation sigma on finite V with sigma^p = 1, rational idempotent E (E^2 = E) commuting with sigma, positive integer D with p nmid D, and integer matrix N with D E = N, tr(P_sigma E) equals the F_p-rank of N restricted to Fix(sigma)."
+    - name: "dispSet_two_regular"
+      informal: "C_4-isolation: in any finite graph satisfying IsMooreGraph G d (including K_1, K_2 for d < 2, and diameter-2 Moore graphs for d >= 2), a displacement set dispSet G g k avoiding fixed points of g^(2k) is strictly 2-regular."
+    - name: "frobenius_all_four_disjoint"
+      informal: "In any finite graph satisfying IsMooreGraph G d (including K_1, K_2 for d < 2, and diameter-2 Moore graphs for d >= 2), for every Frobenius relation x^p = 1 and y x y^-1 = x^r with (p, q) in {(7, 3), (13, 3), (19, 3), (11, 5)} and r of order q mod p, Fix y is disjoint from every dispSet G x k."
+    - name: "edge_subconstituent_delsarte_farkas"
+      informal: "Exact rational 3584/9 Farkas identity and Krein-nonnegative primal attainment for the 4-class Delsarte LP on R_uv."
+    - name: "edge_subconstituent_krein_exact_values"
+      informal: "Exact rational Krein evaluations (0, 0, symmetric 0, and 35/18) together with the five-coordinate primal sum 1 + 0 + 385 + 55/9 + 55/9 = 3584/9 for the R_uv 4-class Delsarte LP primal vector."
+    - name: "terwilliger_400_primal_barrier_witnesses"
+      informal: "Exact rational objective-400 sums, selected block-PSD quadratic-form inequalities, and scalar Krein nonnegativity checks across both vertex-rooted T(v_0) cases and both edge-rooted T(e) branches (without assembling a full feasible rooted moment matrix)."
+    - name: "c15_e7_cut_24_to_17"
+      informal: "Exact C_15 E_7 spectral cut: 24 displacement pairs satisfy c15SchurAdmissible, and imposing a_1(15) <= 500 leaves exactly 17."
+    - name: "no_wreath_matching_exists_of_not_isPerfect"
+      informal: "Universal non-perfect wreath-product obstruction: for q >= 3, r >= 1, non-perfect finite G, and balanced block partition, no Depth2MatchingSystem q lies in S_r wr G."
+    - name: "not_isPerfect_of_dvd_56"
+      informal: "Every finite group G of order dividing 56 with |G| >= 2 is not perfect."
+    - name: "moore57_no_wreath_exists_dvd_56"
+      informal: "Elimination of all 28 nontrivial regular block groups of order m >= 2 dividing 56: no Depth2MatchingSystem 56 lies in S_(56/|G|) wr G."
+    - name: "no_half_fiber_bipartition_exists"
+      informal: "Group-free half-fiber imprimitivity no-go: for even q >= 4 and |B| = q/2, no Depth2MatchingSystem q preserves {B, B^c}."
+    - name: "nonregular_S3_sign_ambiguity"
+      informal: "Two permutations in S_3 both map 0 to 1 with opposite signs -1 and +1, witnessing the non-regular quotient barrier."
+    - name: "gauge_action_stabilizer_exact"
+      informal: "Exact post-F_1-normalization S_q x S_q gauge action invariance, anchor-stabilizer equivalence for q >= 4, and exact order 2((q-2)!)^2."
+    - name: "vertexSubconstituent_scheme_structure_identities"
+      informal: "All 64 denominator-cleared structure-constant identities, 64 eigenmatrix homomorphisms, 16 valency sums, symmetry, nonnegativity, and order 3192 sums for the supplied 3-class vertex subconstituent arrays."
+    - name: "edgeSubconstituent_scheme_structure_identities"
+      informal: "All 125 denominator-cleared structure-constant identities, 125 eigenmatrix homomorphisms, 25 valency sums, symmetry, nonnegativity, and order 3136 sums for the supplied 4-class edge subconstituent arrays."
+    - name: "four_cell_rational_psd_scan_0_to_343"
+      informal: "Four-cell compressed spectral numerator scan on (S, X, Y, W) of sizes (t, 400 - t, 400 - t, 2450 + t): row sums and symmetry, nonnegativity of all 10,320 principal minors (344 x 2 x 15) and full rational quadratic-form PSD on 0 <= t <= 343, and strict negativity of the {0, 3} minor and quadratic form of M_-8(t) for 344 <= t <= 399."
+    - name: "semiprime_19_displacement_census"
+      informal: "Complete 19-semiprime displacement-profile census over odd primes {3, 5, 7, 11, 13, 19}: across all 15 cyclic semiprimes C_{pq}, 12 are eliminated with 0 survivors, C_15 has 24 profiles before a_1(g) <= 500 and 17 after, C_35 collapses uniquely to ((16, 147, 15), (50, 175, 175), (1, 42, 0)), and C_55 collapses uniquely to ((5, 55, 5), (5, 385, 5), (5, 55, 5)); across all 4 non-abelian Frobenius semiprimes F_{pq} = C_p rtimes C_q, exact survivor counts are F_21: 6, F_39: 1 (unique), F_55: 19, and F_57: 1 (unique)."
+    - name: "moore57_spectral_and_hoffman_rigidity"
+      informal: "For IsMoore57 G: |V| = 3250, |E| = 92625, spectral idempotent algebra and traces (1, 1729, 1520), Z_p-integrality scope, negative trace -1 at (a_0, a_1) = (0, 65), and Hoffman coclique bound <= 400 with degree-8 equality."
+    - name: "moore57_automorphism_order7_49_343"
+      informal: "For IsMoore57 G: neighborhood faithfulness, order-7 star-fixing and Brauer traces, computer-free C_49 elimination, order-49 subgroup reduction to |Fix(E)| = 2, and 343 nmid |Aut(G)|."
+    - name: "moore57_odd_order_and_p5_equitability"
+      informal: "For IsMoore57 G: every odd-order automorphism satisfies a_1(g) <= 500, and order-5 with a_0 = 0, a_1 = 500 forces strict equitability [[2,10,45],[10,2,45],[10,10,37]]."
+    - name: "moore57_c15_c65_automorphism_obstructions"
+      informal: "For IsMoore57 G: order-3 pinning (a_0 = 10, a_1 = 0), order-5 trichotomy (a_0 in {0, 5, 50}), C_15 fixed-point collapse (0, 10, 0) with a_1 <= 500, no commuting C_3 and order-25 subgroup, and no C_65."
+    - name: "coclique_edge_subconstituent_le_398"
+      informal: "For every edge u ~ v in IsMoore57 G, every coclique C in R_uv satisfies |C| <= 398."
+    - name: "coclique_secondNeighborhood_le_399"
+      informal: "For every vertex v_0 in IsMoore57 G, every coclique C in Gamma_2(v_0) satisfies |C| <= 399."
+    - name: "terwilliger_bordered_psd_trace_le_400"
+      informal: "For IsMoore57 G, every rational PSD matrix X vanishing on edges with (tr X)^2 <= sum X_uv satisfies tr X <= 400."
+    - name: "moore57_edge_disjoint_400_coclique_rigidity"
+      informal: "For every edge u ~ v in IsMoore57 G, R_uv is 55-regular of size 3136, and any 400-coclique disjoint from {u, v} meets (F_u, F_v, R_uv) in (8, 8, 384) and gives the 8-regular 48x48 subgrid incidence counts on (F_u \\ C, F_v \\ C)."
+    - name: "moore57_subgraph_and_packing_bounds"
+      informal: "For IsMoore57 G: induced forest <= 499, induced bipartite <= 800 pinned at 800 and 799, and at most 7 pairwise disjoint 400-cocliques."
+    - name: "moore57_coclique_343_rigidity"
+      informal: "For IsMoore57 G: distinct 400-cocliques intersect in <= 343 vertices, and equality forces order-7 projective-plane axioms on (X, Y), Q_343 equitability, and a 2793 anti-flag bijection."
+    - name: "moore57_regular_and_coloring_rigidity"
+      informal: "For IsMoore57 G: induced r-regular (r <= 56) <= nPSD r, exact n_max(56) = 3192 uniquely at Gamma_2(v_0), bipartite average degree <= 8, chi(G) >= 9, and any proper 9-coloring with seven 400-cocliques forces the remaining two color classes to be 225 and 225 joined by a 1-regular perfect matching."
+    - name: "moore57_no_per_fiber_half_bipartition_exists"
+      informal: "For every vertex v_0 in IsMoore57 G, no per-fiber (28, 28) bipartition of the 57 depth-2 fibers is preserved by all cross-fiber matchings."

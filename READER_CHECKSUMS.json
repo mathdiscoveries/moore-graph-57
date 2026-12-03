@@ -1,0 +1,30 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files prior to reader export. Each entry maps a modified reader file to its source digest and exact shipped bytes.",
+  "files": [
+    {
+      "path": "MooreGraph57/fidelity.json",
+      "source_sha256": "fc43ce5087759283acc204d1ef5bc4c10ca5ba487c7e597b56db58f749aa9c00",
+      "source_lines": 661,
+      "reader_sha256": "98c58b6329e899c1aa130e19f293666d1ad3d8d90ccf87b8ee0cfc04e956e11c",
+      "reader_lines": 646,
+      "summary": "12 internal workflow fields removed"
+    },
+    {
+      "path": "MooreGraph57/receipt.json",
+      "source_sha256": "c56d5d8509d4f7d0f47a4aed6c281d3badda6165aea40dffc7a0b011c185c79f",
+      "source_lines": 4993,
+      "reader_sha256": "f1ca29e42bd6a385f9352f4e643c592e15da1c5121c9d13508c52e9131fe925f",
+      "reader_lines": 4980,
+      "summary": "10 internal workflow fields removed"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "340741369bff22de9ab028660ca4efec6040230cdf33203b789ed0ac0f19f5d7",
+      "source_lines": 67,
+      "reader_sha256": "a5db7d9ebaeb30a8aa9635f3d6c1402e0e34c13933ae88fbd4327f5a79ae3109",
+      "reader_lines": 69,
+      "summary": "reader checksum note added"
+    }
+  ]
+}

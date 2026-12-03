@@ -1,0 +1,886 @@
+{
+  "definitions": [
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "P",
+              "type": "Fin q → Fin q → Equiv.Perm (Fin q)"
+            },
+            {
+              "binder": "explicit",
+              "name": "diag",
+              "type": "∀ (x : Fin q), P x x = 1"
+            },
+            {
+              "binder": "explicit",
+              "name": "inv",
+              "type": "∀ (x y : Fin q), P y x = (P x y)⁻¹"
+            },
+            {
+              "binder": "explicit",
+              "name": "row_bij",
+              "type": "∀ (x a : Fin q), Function.Bijective fun (y : Fin q) => (P x y) a",
+              "type_typed": "∀ (x a : Fin q), Function.Bijective fun (y : Fin q) => (P x y : Fin q → Fin q) a"
+            },
+            {
+              "binder": "explicit",
+              "name": "two_step_ne_self",
+              "type": "∀ {x y z : Fin q}, x ≠ z → y ≠ x → y ≠ z → ∀ (a : Fin q), (P y z) ((P x y) a) ≠ a",
+              "type_typed": "∀ {x y z : Fin q}, x ≠ z → y ≠ x → y ≠ z → ∀ (a : Fin q), (P y z : Fin q → Fin q) ((P x y : Fin q → Fin q) a) ≠ a"
+            },
+            {
+              "binder": "explicit",
+              "name": "two_step_ne_direct",
+              "type": "∀ {x y z : Fin q}, x ≠ z → y ≠ x → y ≠ z → ∀ (a : Fin q), (P y z) ((P x y) a) ≠ (P x z) a",
+              "type_typed": "∀ {x y z : Fin q}, x ≠ z → y ≠ x → y ≠ z → ∀ (a : Fin q), (P y z : Fin q → Fin q) ((P x y : Fin q → Fin q) a) ≠ (P x z : Fin q → Fin q) a"
+            },
+            {
+              "binder": "explicit",
+              "name": "two_step_inj",
+              "type": "∀ {x z : Fin q}, x ≠ z → ∀ (a : Fin q) {y₁ y₂ : Fin q}, y₁ ≠ x → y₁ ≠ z → y₂ ≠ x → y₂ ≠ z → (P y₁ z) ((P x y₁) a) = (P y₂ z) ((P x y₂) a) → y₁ = y₂",
+              "type_typed": "∀ {x z : Fin q}, x ≠ z → ∀ (a : Fin q) {y₁ y₂ : Fin q}, y₁ ≠ x → y₁ ≠ z → y₂ ≠ x → y₂ ≠ z → (P y₁ z : Fin q → Fin q) ((P x y₁ : Fin q → Fin q) a) = (P y₂ z : Fin q → Fin q) ((P x y₂ : Fin q → Fin q) a) → y₁ = y₂"
+            }
+          ],
+          "name": "MooreGraph57.Depth2MatchingSystem.mk",
+          "type": "{q : ℕ} →\n  (P : Fin q → Fin q → Equiv.Perm (Fin q)) →\n    (∀ (x : Fin q), P x x = 1) →\n      (∀ (x y : Fin q), P y x = (P x y)⁻¹) →\n        (∀ (x a : Fin q), Function.Bijective fun (y : Fin q) => (P x y) a) →\n          (∀ {x y z : Fin q}, x ≠ z → y ≠ x → y ≠ z → ∀ (a : Fin q), (P y z) ((P x y) a) ≠ a) →\n            (∀ {x y z : Fin q}, x ≠ z → y ≠ x → y ≠ z → ∀ (a : Fin q), (P y z) ((P x y) a) ≠ (P x z) a) →\n              (∀ {x z : Fin q},\n                  x ≠ z →\n                    ∀ (a : Fin q) {y₁ y₂ : Fin q},\n                      y₁ ≠ x → y₁ ≠ z → y₂ ≠ x → y₂ ≠ z → (P y₁ z) ((P x y₁) a) = (P y₂ z) ((P x y₂) a) → y₁ = y₂) →\n                MooreGraph57.Depth2MatchingSystem q"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "P",
+          "projection": "MooreGraph57.Depth2MatchingSystem.P",
+          "type": "Fin q → Fin q → Equiv.Perm (Fin q)"
+        },
+        {
+          "binder": "explicit",
+          "name": "diag",
+          "projection": "MooreGraph57.Depth2MatchingSystem.diag",
+          "type": "∀ (x : Fin q), P x x = 1"
+        },
+        {
+          "binder": "explicit",
+          "name": "inv",
+          "projection": "MooreGraph57.Depth2MatchingSystem.inv",
+          "type": "∀ (x y : Fin q), P y x = (P x y)⁻¹"
+        },
+        {
+          "binder": "explicit",
+          "name": "row_bij",
+          "projection": "MooreGraph57.Depth2MatchingSystem.row_bij",
+          "type": "∀ (x a : Fin q), Function.Bijective fun (y : Fin q) => (P x y) a",
+          "type_typed": "∀ (x a : Fin q), Function.Bijective fun (y : Fin q) => (P x y : Fin q → Fin q) a"
+        },
+        {
+          "binder": "explicit",
+          "name": "two_step_ne_self",
+          "projection": "MooreGraph57.Depth2MatchingSystem.two_step_ne_self",
+          "type": "∀ {x y z : Fin q}, x ≠ z → y ≠ x → y ≠ z → ∀ (a : Fin q), (P y z) ((P x y) a) ≠ a",
+          "type_typed": "∀ {x y z : Fin q}, x ≠ z → y ≠ x → y ≠ z → ∀ (a : Fin q), (P y z : Fin q → Fin q) ((P x y : Fin q → Fin q) a) ≠ a"
+        },
+        {
+          "binder": "explicit",
+          "name": "two_step_ne_direct",
+          "projection": "MooreGraph57.Depth2MatchingSystem.two_step_ne_direct",
+          "type": "∀ {x y z : Fin q}, x ≠ z → y ≠ x → y ≠ z → ∀ (a : Fin q), (P y z) ((P x y) a) ≠ (P x z) a",
+          "type_typed": "∀ {x y z : Fin q}, x ≠ z → y ≠ x → y ≠ z → ∀ (a : Fin q), (P y z : Fin q → Fin q) ((P x y : Fin q → Fin q) a) ≠ (P x z : Fin q → Fin q) a"
+        },
+        {
+          "binder": "explicit",
+          "name": "two_step_inj",
+          "projection": "MooreGraph57.Depth2MatchingSystem.two_step_inj",
+          "type": "∀ {x z : Fin q}, x ≠ z → ∀ (a : Fin q) {y₁ y₂ : Fin q}, y₁ ≠ x → y₁ ≠ z → y₂ ≠ x → y₂ ≠ z → (P y₁ z) ((P x y₁) a) = (P y₂ z) ((P x y₂) a) → y₁ = y₂",
+          "type_typed": "∀ {x z : Fin q}, x ≠ z → ∀ (a : Fin q) {y₁ y₂ : Fin q}, y₁ ≠ x → y₁ ≠ z → y₂ ≠ x → y₂ ≠ z → (P y₁ z : Fin q → Fin q) ((P x y₁ : Fin q → Fin q) a) = (P y₂ z : Fin q → Fin q) ((P x y₂ : Fin q → Fin q) a) → y₁ = y₂"
+        }
+      ],
+      "kind": "structure",
+      "name": "MooreGraph57.Depth2MatchingSystem",
+      "type": "ℕ → Type"
+    },
+    {
+      "kind": "def",
+      "name": "MooreGraph57.E57",
+      "type": "(V : Type u_1) → Matrix V V ℚ",
+      "value": "fun (V : Type u_1) => (1 / 3250) • MooreGraph57.allOnes V"
+    },
+    {
+      "kind": "def",
+      "name": "MooreGraph57.E7",
+      "type": "{V : Type u_1} → [DecidableEq V] → (G : SimpleGraph V) → [DecidableRel G.Adj] → Matrix V V ℚ",
+      "value": "fun {V : Type u_1} [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj] => (1 / 750) • MooreGraph57.N7 G"
+    },
+    {
+      "kind": "def",
+      "name": "MooreGraph57.Em8",
+      "type": "{V : Type u_1} → [DecidableEq V] → (G : SimpleGraph V) → [DecidableRel G.Adj] → Matrix V V ℚ",
+      "value": "fun {V : Type u_1} [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj] => (1 / 975) • MooreGraph57.Nm8 G"
+    },
+    {
+      "kind": "def",
+      "name": "MooreGraph57.Fix",
+      "type": "{V : Type u_1} → [Fintype V] → [DecidableEq V] → {G : SimpleGraph V} → G ≃g G → Finset V",
+      "value": "fun {V : Type u_1} [Fintype V] [DecidableEq V] {G : SimpleGraph V} (g : G ≃g G) => {v : V | g v = v}",
+      "value_typed": "fun {V : Type u_1} [Fintype V] [DecidableEq V] {G : SimpleGraph V} (g : G ≃g G) => {v : V | (g : V → V) v = v}"
+    },
+    {
+      "kind": "def",
+      "name": "MooreGraph57.InWreathProduct",
+      "type": "{q : ℕ} → {G : Type u_1} → [Group G] → (Fin q → G) → Equiv.Perm (Fin q) → Prop",
+      "value": "fun {q : ℕ} {G : Type u_1} [Group G] (block : Fin q → G) (σ : Equiv.Perm (Fin q)) =>\n  ∃ (g : G), ∀ (a : Fin q), block (σ a) = block a * g",
+      "value_typed": "fun {q : ℕ} {G : Type u_1} [Group G] (block : Fin q → G) (σ : Equiv.Perm (Fin q)) =>\n  ∃ (g : G), ∀ (a : Fin q), block ((σ : Fin q → Fin q) a) = block a * g"
+    },
+    {
+      "kind": "def",
+      "name": "MooreGraph57.IsBalancedPartition",
+      "type": "{q : ℕ} → {G : Type u_1} → [Fintype G] → [DecidableEq G] → (Fin q → G) → ℕ → Prop",
+      "value": "fun {q : ℕ} {G : Type u_1} [Fintype G] [DecidableEq G] (block : Fin q → G) (r : ℕ) =>\n  ∀ (h : G), {a : Fin q | block a = h}.card = r"
+    },
+    {
+      "kind": "def",
+      "name": "MooreGraph57.IsCoclique",
+      "type": "{V : Type u_1} → SimpleGraph V → Finset V → Prop",
+      "value": "fun {V : Type u_1} (G : SimpleGraph V) (C : Finset V) => ∀ u ∈ C, ∀ v ∈ C, ¬G.Adj u v"
+    },
+    {
+      "kind": "def",
+      "name": "MooreGraph57.IsMoore57",
+      "type": "{V : Type u_1} → [Fintype V] → (G : SimpleGraph V) → [DecidableRel G.Adj] → Prop",
+      "value": "fun {V : Type u_1} [Fintype V] (G : SimpleGraph V) [DecidableRel G.Adj] => MooreGraph57.IsMooreGraph G 57"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "nonempty",
+              "type": "Nonempty V"
+            },
+            {
+              "binder": "explicit",
+              "name": "regular",
+              "type": "G.IsRegularOfDegree k"
+            },
+            {
+              "binder": "explicit",
+              "name": "of_adj",
+              "type": "∀ (v w : V), G.Adj v w → Fintype.card ↑(G.commonNeighbors v w) = 0",
+              "type_typed": "∀ (v w : V), G.Adj v w → Fintype.card (↑(G.commonNeighbors v w) : Type u_1) = 0"
+            },
+            {
+              "binder": "explicit",
+              "name": "of_not_adj",
+              "type": "Pairwise fun (v w : V) => ¬G.Adj v w → Fintype.card ↑(G.commonNeighbors v w) = 1",
+              "type_typed": "Pairwise fun (v w : V) => ¬G.Adj v w → Fintype.card (↑(G.commonNeighbors v w) : Type u_1) = 1"
+            }
+          ],
+          "name": "MooreGraph57.IsMooreGraph.mk",
+          "type": "∀ {V : Type u_1} [inst : Fintype V] {G : SimpleGraph V} [inst_1 : DecidableRel G.Adj] {k : ℕ},\n  Nonempty V →\n    G.IsRegularOfDegree k →\n      (∀ (v w : V), G.Adj v w → Fintype.card ↑(G.commonNeighbors v w) = 0) →\n        (Pairwise fun (v w : V) => ¬G.Adj v w → Fintype.card ↑(G.commonNeighbors v w) = 1) →\n          MooreGraph57.IsMooreGraph G k"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "nonempty",
+          "projection": "MooreGraph57.IsMooreGraph.nonempty",
+          "type": "Nonempty V"
+        },
+        {
+          "binder": "explicit",
+          "name": "regular",
+          "projection": "MooreGraph57.IsMooreGraph.regular",
+          "type": "G.IsRegularOfDegree k"
+        },
+        {
+          "binder": "explicit",
+          "name": "of_adj",
+          "projection": "MooreGraph57.IsMooreGraph.of_adj",
+          "type": "∀ (v w : V), G.Adj v w → Fintype.card ↑(G.commonNeighbors v w) = 0",
+          "type_typed": "∀ (v w : V), G.Adj v w → Fintype.card (↑(G.commonNeighbors v w) : Type u_1) = 0"
+        },
+        {
+          "binder": "explicit",
+          "name": "of_not_adj",
+          "projection": "MooreGraph57.IsMooreGraph.of_not_adj",
+          "type": "Pairwise fun (v w : V) => ¬G.Adj v w → Fintype.card ↑(G.commonNeighbors v w) = 1",
+          "type_typed": "Pairwise fun (v w : V) => ¬G.Adj v w → Fintype.card (↑(G.commonNeighbors v w) : Type u_1) = 1"
+        }
+      ],
+      "kind": "structure",
+      "name": "MooreGraph57.IsMooreGraph",
+      "type": "{V : Type u_1} → [Fintype V] → (G : SimpleGraph V) → [DecidableRel G.Adj] → ℕ → Prop"
+    },
+    {
+      "kind": "def",
+      "name": "MooreGraph57.IsSymmDerangementFamily",
+      "type": "{q : ℕ} → (Fin q → Fin q → Equiv.Perm (Fin q)) → Prop",
+      "value": "fun {q : ℕ} (P : Fin q → Fin q → Equiv.Perm (Fin q)) =>\n  (∀ (x : Fin q), P x x = 1) ∧\n    (∀ (x y : Fin q), P y x = (P x y)⁻¹) ∧ ∀ (x y : Fin q), x ≠ y → ∀ (a : Fin q), (P x y) a ≠ a",
+      "value_typed": "fun {q : ℕ} (P : Fin q → Fin q → Equiv.Perm (Fin q)) =>\n  (∀ (x : Fin q), P x x = 1) ∧\n    (∀ (x y : Fin q), P y x = (P x y)⁻¹) ∧ ∀ (x y : Fin q), x ≠ y → ∀ (a : Fin q), (P x y : Fin q → Fin q) a ≠ a"
+    },
+    {
+      "kind": "def",
+      "name": "MooreGraph57.IsZpIntegralMat",
+      "type": "{V : Type u_1} → ℕ → Matrix V V ℚ → Prop",
+      "value": "fun {V : Type u_1} (p : ℕ) (M : Matrix V V ℚ) => ∀ (u w : V), ¬p ∣ (M u w).den"
+    },
+    {
+      "kind": "def",
+      "name": "MooreGraph57.Moore57Nonexistence",
+      "type": "Prop",
+      "value": "¬∃ (W : Type) (hF : Fintype W) (H : SimpleGraph W) (hD : DecidableRel H.Adj), MooreGraph57.IsMoore57 H"
+    },
+    {
+      "kind": "def",
+      "name": "MooreGraph57.N7",
+      "type": "{V : Type u_1} → [DecidableEq V] → (G : SimpleGraph V) → [DecidableRel G.Adj] → Matrix V V ℚ",
+      "value": "fun {V : Type u_1} [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj] =>\n  400 • 1 + 50 • MooreGraph57.adjQ G - MooreGraph57.allOnes V"
+    },
+    {
+      "kind": "def",
+      "name": "MooreGraph57.Nm8",
+      "type": "{V : Type u_1} → [DecidableEq V] → (G : SimpleGraph V) → [DecidableRel G.Adj] → Matrix V V ℚ",
+      "value": "fun {V : Type u_1} [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj] =>\n  455 • 1 - 65 • MooreGraph57.adjQ G + MooreGraph57.allOnes V"
+    },
+    {
+      "kind": "def",
+      "name": "MooreGraph57.a0",
+      "type": "{V : Type u_1} → [Fintype V] → [DecidableEq V] → {G : SimpleGraph V} → G ≃g G → ℕ",
+      "value": "fun {V : Type u_1} [Fintype V] [DecidableEq V] {G : SimpleGraph V} (g : G ≃g G) => (MooreGraph57.Fix g).card"
+    },
+    {
+      "kind": "def",
+      "name": "MooreGraph57.a1",
+      "type": "{V : Type u_1} → [Fintype V] → (G : SimpleGraph V) → [DecidableRel G.Adj] → G ≃g G → ℕ",
+      "value": "fun {V : Type u_1} [Fintype V] (G : SimpleGraph V) [DecidableRel G.Adj] (g : G ≃g G) =>\n  (MooreGraph57.dispSet G g 1).card"
+    },
+    {
+      "kind": "def",
+      "name": "MooreGraph57.adjQ",
+      "type": "{V : Type u_1} → (G : SimpleGraph V) → [DecidableRel G.Adj] → Matrix V V ℚ",
+      "value": "fun {V : Type u_1} (G : SimpleGraph V) [DecidableRel G.Adj] => SimpleGraph.adjMatrix ℚ G"
+    },
+    {
+      "kind": "def",
+      "name": "MooreGraph57.allOnes",
+      "type": "(V : Type u_1) → Matrix V V ℚ",
+      "value": "fun (V : Type u_1) => Matrix.of fun (x x_1 : V) => 1",
+      "value_typed": "fun (V : Type u_1) => (Matrix.of : (V → V → ℚ) → Matrix V V ℚ) fun (x x_1 : V) => 1"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "kind": "def",
+      "name": "MooreGraph57.c15SchurAdmissible",
+      "type": "ℕ → ℕ → Prop",
+      "value": "fun (a1x a1g : ℕ) =>\n  a1x ≤ 500 ∧\n    ∃ (tx : ℕ),\n      a1x = 50 + 75 * tx ∧\n        ∃ (c7x : ℤ) (cm8x : ℤ) (c7g : ℤ) (cm8g : ℤ),\n          15 * c7x = ↑a1x - 65 ∧\n            15 * cm8x = 50 - ↑a1x ∧\n              15 * c7g = ↑a1g - 65 ∧\n                15 * cm8g = 50 - ↑a1g ∧\n                  15 ∣ 1729 + 4 * c7x + 2 * 1 + 8 * c7g ∧\n                    0 ≤ 1729 + 4 * c7x + 2 * 1 + 8 * c7g ∧\n                      15 ∣ 1729 - c7x + 2 * 1 - 2 * c7g ∧\n                        0 ≤ 1729 - c7x + 2 * 1 - 2 * c7g ∧\n                          15 ∣ 1729 + 4 * c7x - 1 - 4 * c7g ∧\n                            0 ≤ 1729 + 4 * c7x - 1 - 4 * c7g ∧\n                              15 ∣ 1729 - c7x - 1 + c7g ∧\n                                0 ≤ 1729 - c7x - 1 + c7g ∧\n                                  15 ∣ 1520 + 4 * cm8x + 2 * 8 + 8 * cm8g ∧\n                                    0 ≤ 1520 + 4 * cm8x + 2 * 8 + 8 * cm8g ∧\n                                      15 ∣ 1520 - cm8x + 2 * 8 - 2 * cm8g ∧\n                                        0 ≤ 1520 - cm8x + 2 * 8 - 2 * cm8g ∧\n                                          15 ∣ 1520 + 4 * cm8x - 8 - 4 * cm8g ∧\n                                            0 ≤ 1520 + 4 * cm8x - 8 - 4 * cm8g ∧\n                                              15 ∣ 1520 - cm8x - 8 + cm8g ∧\n                                                0 ≤ 1520 - cm8x - 8 + cm8g ∧\n                                                  ∃ (kx : ℕ) (kg : ℕ),\n                                                    a1x = 5 + 15 * kx ∧ a1g = 5 + 15 * kg ∧ 4 * kg + 2 * kx ≤ 216",
+      "value_typed": "fun (a1x a1g : ℕ) =>\n  a1x ≤ 500 ∧\n    ∃ (tx : ℕ),\n      a1x = 50 + 75 * tx ∧\n        ∃ (c7x : ℤ) (cm8x : ℤ) (c7g : ℤ) (cm8g : ℤ),\n          15 * c7x = (↑a1x : ℤ) - 65 ∧\n            15 * cm8x = 50 - (↑a1x : ℤ) ∧\n              15 * c7g = (↑a1g : ℤ) - 65 ∧\n                15 * cm8g = 50 - (↑a1g : ℤ) ∧\n                  15 ∣ 1729 + 4 * c7x + 2 * 1 + 8 * c7g ∧\n                    0 ≤ 1729 + 4 * c7x + 2 * 1 + 8 * c7g ∧\n                      15 ∣ 1729 - c7x + 2 * 1 - 2 * c7g ∧\n                        0 ≤ 1729 - c7x + 2 * 1 - 2 * c7g ∧\n                          15 ∣ 1729 + 4 * c7x - 1 - 4 * c7g ∧\n                            0 ≤ 1729 + 4 * c7x - 1 - 4 * c7g ∧\n                              15 ∣ 1729 - c7x - 1 + c7g ∧\n                                0 ≤ 1729 - c7x - 1 + c7g ∧\n                                  15 ∣ 1520 + 4 * cm8x + 2 * 8 + 8 * cm8g ∧\n                                    0 ≤ 1520 + 4 * cm8x + 2 * 8 + 8 * cm8g ∧\n                                      15 ∣ 1520 - cm8x + 2 * 8 - 2 * cm8g ∧\n                                        0 ≤ 1520 - cm8x + 2 * 8 - 2 * cm8g ∧\n                                          15 ∣ 1520 + 4 * cm8x - 8 - 4 * cm8g ∧\n                                            0 ≤ 1520 + 4 * cm8x - 8 - 4 * cm8g ∧\n                                              15 ∣ 1520 - cm8x - 8 + cm8g ∧\n                                                0 ≤ 1520 - cm8x - 8 + cm8g ∧\n                                                  ∃ (kx : ℕ) (kg : ℕ),\n                                                    a1x = 5 + 15 * kx ∧ a1g = 5 + 15 * kg ∧ 4 * kg + 2 * kx ≤ 216"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "kind": "def",
+      "name": "MooreGraph57.cyclicSchurMultsOk",
+      "type": "ℕ → ℕ → ℤ → ℤ → ℤ → ℤ → Prop",
+      "value": "fun (p q : ℕ) (d0 cx cy cg : ℤ) =>\n  have n := ↑p * ↑q;\n  have m0 := d0 + (↑p - 1) * cx + (↑q - 1) * cy + (↑p - 1) * (↑q - 1) * cg;\n  have m1 := d0 - cx + (↑q - 1) * cy - (↑q - 1) * cg;\n  have m2 := d0 + (↑p - 1) * cx - cy - (↑p - 1) * cg;\n  have m3 := d0 - cx - cy + cg;\n  (0 ≤ m0 ∧ n ∣ m0) ∧ (0 ≤ m1 ∧ n ∣ m1) ∧ (0 ≤ m2 ∧ n ∣ m2) ∧ 0 ≤ m3 ∧ n ∣ m3",
+      "value_typed": "fun (p q : ℕ) (d0 cx cy cg : ℤ) =>\n  have n := (↑p : ℤ) * (↑q : ℤ);\n  have m0 := d0 + ((↑p : ℤ) - 1) * cx + ((↑q : ℤ) - 1) * cy + ((↑p : ℤ) - 1) * ((↑q : ℤ) - 1) * cg;\n  have m1 := d0 - cx + ((↑q : ℤ) - 1) * cy - ((↑q : ℤ) - 1) * cg;\n  have m2 := d0 + ((↑p : ℤ) - 1) * cx - cy - ((↑p : ℤ) - 1) * cg;\n  have m3 := d0 - cx - cy + cg;\n  (0 ≤ m0 ∧ n ∣ m0) ∧ (0 ≤ m1 ∧ n ∣ m1) ∧ (0 ≤ m2 ∧ n ∣ m2) ∧ 0 ≤ m3 ∧ n ∣ m3"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "kind": "def",
+      "name": "MooreGraph57.cyclicSemiprimeAdmissible",
+      "type": "ℕ → ℕ → ℕ × ℕ × ℕ → ℕ × ℕ × ℕ → ℕ × ℕ × ℕ → Prop",
+      "value": "fun (p q : ℕ) (px py pg : ℕ × ℕ × ℕ) =>\n  q < p ∧\n    MooreGraph57.moore57PrimeProfile p px.1 px.2.1 px.2.2 ∧\n      MooreGraph57.moore57PrimeProfile q py.1 py.2.1 py.2.2 ∧\n        MooreGraph57.fixedSubgraphCompat q px.1 px.2.2 pg.1 pg.2.2 ∧\n          MooreGraph57.fixedSubgraphCompat p py.1 py.2.2 pg.1 pg.2.2 ∧\n            (∃ (c7x : ℤ) (cm8x : ℤ) (c7y : ℤ) (cm8y : ℤ) (c7g : ℤ) (cm8g : ℤ),\n                15 * c7x = 8 * ↑px.1 + ↑px.2.1 - 65 ∧\n                  15 * cm8x = 7 * ↑px.1 - ↑px.2.1 + 50 ∧\n                    15 * c7y = 8 * ↑py.1 + ↑py.2.1 - 65 ∧\n                      15 * cm8y = 7 * ↑py.1 - ↑py.2.1 + 50 ∧\n                        15 * c7g = 8 * ↑pg.1 + ↑pg.2.1 - 65 ∧\n                          15 * cm8g = 7 * ↑pg.1 - ↑pg.2.1 + 50 ∧\n                            MooreGraph57.cyclicSchurMultsOk p q 3250 ↑px.1 ↑py.1 ↑pg.1 ∧\n                              MooreGraph57.cyclicSchurMultsOk p q 92625 ↑px.2.2 ↑py.2.2 ↑pg.2.2 ∧\n                                MooreGraph57.cyclicSchurMultsOk p q 1729 c7x c7y c7g ∧\n                                  MooreGraph57.cyclicSchurMultsOk p q 1520 cm8x cm8y cm8g) ∧\n              ∃ (a1x_nf : ℕ) (a1x2_nf : ℕ) (a1y_nf : ℕ) (a1y2_nf : ℕ) (kx : ℕ) (ky : ℕ) (kg : ℕ) (kg2 : ℕ) (freeOrbs :\n                ℕ),\n                (py.1 = pg.1 ∧ a1x_nf = 0 ∧ a1x2_nf = 0 ∨\n                    py.1 = 10 ∧ py.2.2 = 15 ∧ pg.1 = 0 ∧ p = 5 ∧ a1x_nf = 5 ∧ a1x2_nf = 5 ∨\n                      py.1 = 50 ∧ py.2.2 = 175 ∧ pg.1 = 1 ∧ p = 7 ∧ a1x_nf = 7 ∧ a1x2_nf = 7) ∧\n                  (px.1 = pg.1 ∧ a1y_nf = 0 ∧ a1y2_nf = 0 ∨\n                      px.2.2 + 1 = px.1 ∧ pg.1 = 1 ∧ a1y_nf = 0 ∧ a1y2_nf = 0 ∨\n                        px.1 = 5 ∧\n                          px.2.2 = 5 ∧ pg.1 = 0 ∧ q = 5 ∧ (a1y_nf = 5 ∧ a1y2_nf = 0 ∨ a1y_nf = 0 ∧ a1y2_nf = 5)) ∧\n                    3250 + pg.1 = px.1 + py.1 + p * q * freeOrbs ∧\n                      px.2.1 = a1x_nf + p * q * kx ∧\n                        py.2.1 = a1y_nf + p * q * ky ∧\n                          pg.2.1 = a1x_nf + a1y_nf + p * q * kg ∧\n                            pg.2.1 = a1x2_nf + a1y2_nf + p * q * kg2 ∧\n                              (p - 1) * (q - 1) / 2 * kg + (p - 1) / 2 * kx + (q - 1) / 2 * ky ≤ freeOrbs",
+      "value_typed": "fun (p q : ℕ) (px py pg : ℕ × ℕ × ℕ) =>\n  q < p ∧\n    MooreGraph57.moore57PrimeProfile p px.1 px.2.1 px.2.2 ∧\n      MooreGraph57.moore57PrimeProfile q py.1 py.2.1 py.2.2 ∧\n        MooreGraph57.fixedSubgraphCompat q px.1 px.2.2 pg.1 pg.2.2 ∧\n          MooreGraph57.fixedSubgraphCompat p py.1 py.2.2 pg.1 pg.2.2 ∧\n            (∃ (c7x : ℤ) (cm8x : ℤ) (c7y : ℤ) (cm8y : ℤ) (c7g : ℤ) (cm8g : ℤ),\n                15 * c7x = 8 * (↑px.1 : ℤ) + (↑px.2.1 : ℤ) - 65 ∧\n                  15 * cm8x = 7 * (↑px.1 : ℤ) - (↑px.2.1 : ℤ) + 50 ∧\n                    15 * c7y = 8 * (↑py.1 : ℤ) + (↑py.2.1 : ℤ) - 65 ∧\n                      15 * cm8y = 7 * (↑py.1 : ℤ) - (↑py.2.1 : ℤ) + 50 ∧\n                        15 * c7g = 8 * (↑pg.1 : ℤ) + (↑pg.2.1 : ℤ) - 65 ∧\n                          15 * cm8g = 7 * (↑pg.1 : ℤ) - (↑pg.2.1 : ℤ) + 50 ∧\n                            MooreGraph57.cyclicSchurMultsOk p q 3250 (↑px.1 : ℤ) (↑py.1 : ℤ) (↑pg.1 : ℤ) ∧\n                              MooreGraph57.cyclicSchurMultsOk p q 92625 (↑px.2.2 : ℤ) (↑py.2.2 : ℤ) (↑pg.2.2 : ℤ) ∧\n                                MooreGraph57.cyclicSchurMultsOk p q 1729 c7x c7y c7g ∧\n                                  MooreGraph57.cyclicSchurMultsOk p q 1520 cm8x cm8y cm8g) ∧\n              ∃ (a1x_nf : ℕ) (a1x2_nf : ℕ) (a1y_nf : ℕ) (a1y2_nf : ℕ) (kx : ℕ) (ky : ℕ) (kg : ℕ) (kg2 : ℕ) (freeOrbs :\n                ℕ),\n                (py.1 = pg.1 ∧ a1x_nf = 0 ∧ a1x2_nf = 0 ∨\n                    py.1 = 10 ∧ py.2.2 = 15 ∧ pg.1 = 0 ∧ p = 5 ∧ a1x_nf = 5 ∧ a1x2_nf = 5 ∨\n                      py.1 = 50 ∧ py.2.2 = 175 ∧ pg.1 = 1 ∧ p = 7 ∧ a1x_nf = 7 ∧ a1x2_nf = 7) ∧\n                  (px.1 = pg.1 ∧ a1y_nf = 0 ∧ a1y2_nf = 0 ∨\n                      px.2.2 + 1 = px.1 ∧ pg.1 = 1 ∧ a1y_nf = 0 ∧ a1y2_nf = 0 ∨\n                        px.1 = 5 ∧\n                          px.2.2 = 5 ∧ pg.1 = 0 ∧ q = 5 ∧ (a1y_nf = 5 ∧ a1y2_nf = 0 ∨ a1y_nf = 0 ∧ a1y2_nf = 5)) ∧\n                    3250 + pg.1 = px.1 + py.1 + p * q * freeOrbs ∧\n                      px.2.1 = a1x_nf + p * q * kx ∧\n                        py.2.1 = a1y_nf + p * q * ky ∧\n                          pg.2.1 = a1x_nf + a1y_nf + p * q * kg ∧\n                            pg.2.1 = a1x2_nf + a1y2_nf + p * q * kg2 ∧\n                              (p - 1) * (q - 1) / 2 * kg + (p - 1) / 2 * kx + (q - 1) / 2 * ky ≤ freeOrbs"
+    },
+    {
+      "kind": "def",
+      "name": "MooreGraph57.dispSet",
+      "type": "{V : Type u_1} → [Fintype V] → (G : SimpleGraph V) → [DecidableRel G.Adj] → G ≃g G → ℕ → Finset V",
+      "value": "fun {V : Type u_1} [Fintype V] (G : SimpleGraph V) [DecidableRel G.Adj] (g : G ≃g G) (k : ℕ) =>\n  {v : V | G.Adj v ((g ^ k) v)}",
+      "value_typed": "fun {V : Type u_1} [Fintype V] (G : SimpleGraph V) [DecidableRel G.Adj] (g : G ≃g G) (k : ℕ) =>\n  {v : V | G.Adj v ((g ^ k : V → V) v)}"
+    },
+    {
+      "kind": "def",
+      "name": "MooreGraph57.edgeSchemeMult",
+      "type": "Fin 5 → ℤ",
+      "value": "fun (h : Fin 5) => if ↑h = 0 then 1 else if ↑h = 1 then 1617 else if ↑h = 2 then 55 else if ↑h = 3 then 55 else 1408",
+      "value_typed": "fun (h : Fin 5) =>\n  if (↑h : ℕ) = 0 then 1\n  else if (↑h : ℕ) = 1 then 1617 else if (↑h : ℕ) = 2 then 55 else if (↑h : ℕ) = 3 then 55 else 1408"
+    },
+    {
+      "kind": "def",
+      "name": "MooreGraph57.edgeSchemeP",
+      "type": "Fin 5 → Fin 5 → ℤ",
+      "value": "fun (h i : Fin 5) =>\n  if ↑h = 0 then if ↑i = 0 then 1 else if ↑i = 1 then 55 else if ↑i = 2 then 2970 else if ↑i = 3 then 55 else 55\n  else\n    if ↑h = 1 then if ↑i = 0 then 1 else if ↑i = 1 then 7 else if ↑i = 2 then -6 else if ↑i = 3 then -1 else -1\n    else\n      if ↑h = 2 then if ↑i = 0 then 1 else if ↑i = 1 then -1 else if ↑i = 2 then -54 else if ↑i = 3 then 55 else -1\n      else\n        if ↑h = 3 then if ↑i = 0 then 1 else if ↑i = 1 then -1 else if ↑i = 2 then -54 else if ↑i = 3 then -1 else 55\n        else if ↑i = 0 then 1 else if ↑i = 1 then -8 else if ↑i = 2 then 9 else if ↑i = 3 then -1 else -1",
+      "value_typed": "fun (h i : Fin 5) =>\n  if (↑h : ℕ) = 0 then\n    if (↑i : ℕ) = 0 then 1\n    else if (↑i : ℕ) = 1 then 55 else if (↑i : ℕ) = 2 then 2970 else if (↑i : ℕ) = 3 then 55 else 55\n  else\n    if (↑h : ℕ) = 1 then\n      if (↑i : ℕ) = 0 then 1\n      else if (↑i : ℕ) = 1 then 7 else if (↑i : ℕ) = 2 then -6 else if (↑i : ℕ) = 3 then -1 else -1\n    else\n      if (↑h : ℕ) = 2 then\n        if (↑i : ℕ) = 0 then 1\n        else if (↑i : ℕ) = 1 then -1 else if (↑i : ℕ) = 2 then -54 else if (↑i : ℕ) = 3 then 55 else -1\n      else\n        if (↑h : ℕ) = 3 then\n          if (↑i : ℕ) = 0 then 1\n          else if (↑i : ℕ) = 1 then -1 else if (↑i : ℕ) = 2 then -54 else if (↑i : ℕ) = 3 then -1 else 55\n        else\n          if (↑i : ℕ) = 0 then 1\n          else if (↑i : ℕ) = 1 then -8 else if (↑i : ℕ) = 2 then 9 else if (↑i : ℕ) = 3 then -1 else -1"
+    },
+    {
+      "kind": "def",
+      "name": "MooreGraph57.edgeSchemePijk",
+      "type": "Fin 5 → Fin 5 → Fin 5 → ℤ",
+      "value": "fun (i j t : Fin 5) =>\n  if ↑i = 0 then if ↑t = ↑j then 1 else 0\n  else\n    if ↑j = 0 then if ↑t = ↑i then 1 else 0\n    else\n      if ↑i = 1 then\n        if ↑j = 1 then if ↑t = 0 then 55 else if ↑t = 2 then 1 else 0\n        else\n          if ↑j = 2 then if ↑t = 0 then 0 else if ↑t = 2 then 52 else 54\n          else\n            if ↑j = 3 then if ↑t = 2 then 1 else if ↑t = 4 then 1 else 0\n            else if ↑t = 2 then 1 else if ↑t = 3 then 1 else 0\n      else\n        if ↑i = 2 then\n          if ↑j = 1 then if ↑t = 0 then 0 else if ↑t = 2 then 52 else 54\n          else\n            if ↑j = 2 then if ↑t = 0 then 2970 else if ↑t = 1 then 2808 else if ↑t = 2 then 2811 else 2862\n            else\n              if ↑j = 3 then if ↑t = 1 then 54 else if ↑t = 2 then 53 else if ↑t = 4 then 54 else 0\n              else if ↑t = 1 then 54 else if ↑t = 2 then 53 else if ↑t = 3 then 54 else 0\n        else\n          if ↑i = 3 then\n            if ↑j = 1 then if ↑t = 2 then 1 else if ↑t = 4 then 1 else 0\n            else\n              if ↑j = 2 then if ↑t = 1 then 54 else if ↑t = 2 then 53 else if ↑t = 4 then 54 else 0\n              else\n                if ↑j = 3 then if ↑t = 0 then 55 else if ↑t = 3 then 54 else 0\n                else if ↑t = 1 then 1 else if ↑t = 2 then 1 else 0\n          else\n            if ↑j = 1 then if ↑t = 2 then 1 else if ↑t = 3 then 1 else 0\n            else\n              if ↑j = 2 then if ↑t = 1 then 54 else if ↑t = 2 then 53 else if ↑t = 3 then 54 else 0\n              else\n                if ↑j = 3 then if ↑t = 1 then 1 else if ↑t = 2 then 1 else 0\n                else if ↑t = 0 then 55 else if ↑t = 4 then 54 else 0",
+      "value_typed": "fun (i j t : Fin 5) =>\n  if (↑i : ℕ) = 0 then if (↑t : ℕ) = (↑j : ℕ) then 1 else 0\n  else\n    if (↑j : ℕ) = 0 then if (↑t : ℕ) = (↑i : ℕ) then 1 else 0\n    else\n      if (↑i : ℕ) = 1 then\n        if (↑j : ℕ) = 1 then if (↑t : ℕ) = 0 then 55 else if (↑t : ℕ) = 2 then 1 else 0\n        else\n          if (↑j : ℕ) = 2 then if (↑t : ℕ) = 0 then 0 else if (↑t : ℕ) = 2 then 52 else 54\n          else\n            if (↑j : ℕ) = 3 then if (↑t : ℕ) = 2 then 1 else if (↑t : ℕ) = 4 then 1 else 0\n            else if (↑t : ℕ) = 2 then 1 else if (↑t : ℕ) = 3 then 1 else 0\n      else\n        if (↑i : ℕ) = 2 then\n          if (↑j : ℕ) = 1 then if (↑t : ℕ) = 0 then 0 else if (↑t : ℕ) = 2 then 52 else 54\n          else\n            if (↑j : ℕ) = 2 then\n              if (↑t : ℕ) = 0 then 2970 else if (↑t : ℕ) = 1 then 2808 else if (↑t : ℕ) = 2 then 2811 else 2862\n            else\n              if (↑j : ℕ) = 3 then\n                if (↑t : ℕ) = 1 then 54 else if (↑t : ℕ) = 2 then 53 else if (↑t : ℕ) = 4 then 54 else 0\n              else if (↑t : ℕ) = 1 then 54 else if (↑t : ℕ) = 2 then 53 else if (↑t : ℕ) = 3 then 54 else 0\n        else\n          if (↑i : ℕ) = 3 then\n            if (↑j : ℕ) = 1 then if (↑t : ℕ) = 2 then 1 else if (↑t : ℕ) = 4 then 1 else 0\n            else\n              if (↑j : ℕ) = 2 then\n                if (↑t : ℕ) = 1 then 54 else if (↑t : ℕ) = 2 then 53 else if (↑t : ℕ) = 4 then 54 else 0\n              else\n                if (↑j : ℕ) = 3 then if (↑t : ℕ) = 0 then 55 else if (↑t : ℕ) = 3 then 54 else 0\n                else if (↑t : ℕ) = 1 then 1 else if (↑t : ℕ) = 2 then 1 else 0\n          else\n            if (↑j : ℕ) = 1 then if (↑t : ℕ) = 2 then 1 else if (↑t : ℕ) = 3 then 1 else 0\n            else\n              if (↑j : ℕ) = 2 then\n                if (↑t : ℕ) = 1 then 54 else if (↑t : ℕ) = 2 then 53 else if (↑t : ℕ) = 3 then 54 else 0\n              else\n                if (↑j : ℕ) = 3 then if (↑t : ℕ) = 1 then 1 else if (↑t : ℕ) = 2 then 1 else 0\n                else if (↑t : ℕ) = 0 then 55 else if (↑t : ℕ) = 4 then 54 else 0"
+    },
+    {
+      "kind": "def",
+      "name": "MooreGraph57.edgeSchemeVal",
+      "type": "Fin 5 → ℤ",
+      "value": "fun (t : Fin 5) => if ↑t = 0 then 1 else if ↑t = 1 then 55 else if ↑t = 2 then 2970 else if ↑t = 3 then 55 else 55",
+      "value_typed": "fun (t : Fin 5) =>\n  if (↑t : ℕ) = 0 then 1\n  else if (↑t : ℕ) = 1 then 55 else if (↑t : ℕ) = 2 then 2970 else if (↑t : ℕ) = 3 then 55 else 55"
+    },
+    {
+      "kind": "def",
+      "name": "MooreGraph57.edgeSubconstituent",
+      "type": "{V : Type u_1} → [Fintype V] → [DecidableEq V] → (G : SimpleGraph V) → [DecidableRel G.Adj] → V → V → Finset V",
+      "value": "fun {V : Type u_1} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj] (u v : V) =>\n  {w : V | w ≠ u ∧ w ≠ v ∧ ¬G.Adj u w ∧ ¬G.Adj v w}"
+    },
+    {
+      "kind": "def",
+      "name": "MooreGraph57.edgesBetween",
+      "type": "{V : Type u_1} → [Fintype V] → [DecidableEq V] → (G : SimpleGraph V) → [DecidableRel G.Adj] → Finset V → Finset V → ℕ",
+      "value": "fun {V : Type u_1} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj] (S T : Finset V) =>\n  ∑ u ∈ S, (G.neighborFinset u ∩ T).card"
+    },
+    {
+      "kind": "def",
+      "name": "MooreGraph57.fixedSubgraphCompat",
+      "type": "ℕ → ℕ → ℕ → ℕ → ℕ → Prop",
+      "value": "fun (r a0F efF a0H efH : ℕ) =>\n  a0H ≤ a0F ∧\n    efH ≤ efF ∧\n      r ∣ a0F - a0H ∧\n        r ∣ efF - efH ∧\n          (a0H = 0 ∧ efH = 0 ∨\n              a0H = 1 ∧ efH = 0 ∨\n                1 ≤ efH ∧ efH ≤ 56 ∧ a0H = efH + 1 ∨ a0H = 5 ∧ efH = 5 ∨ a0H = 10 ∧ efH = 15 ∨ a0H = 50 ∧ efH = 175) ∧\n            (a0H = 0 ∨\n              (efF + 1 = a0F → efH + 1 = a0H) ∧\n                (a0F = 5 ∧ efF = 5 →\n                    a0H = 1 ∧ r ∣ 2 ∨ 1 ≤ efH ∧ a0H = efH + 1 ∧ efH ≤ 2 ∧ r ∣ 2 - efH ∧ r ∣ 1 ∨ a0H = 5 ∧ efH = 5) ∧\n                  (a0F = 10 ∧ efF = 15 →\n                      a0H = 1 ∧ r ∣ 3 ∨\n                        1 ≤ efH ∧ a0H = efH + 1 ∧ efH ≤ 3 ∧ r ∣ 3 - efH ∧ r ∣ 2 ∨\n                          a0H = 5 ∧ efH = 5 ∧ r ∣ 1 ∨ a0H = 10 ∧ efH = 15) ∧\n                    (a0F = 50 ∧ efF = 175 →\n                        a0H = 1 ∧ r ∣ 7 ∨\n                          1 ≤ efH ∧ a0H = efH + 1 ∧ efH ≤ 7 ∧ r ∣ 7 - efH ∧ r ∣ 6 ∨\n                            a0H = 5 ∧ efH = 5 ∧ r ∣ 5 ∨ a0H = 10 ∧ efH = 15 ∧ r ∣ 4 ∨ a0H = 50 ∧ efH = 175) ∧\n                      (1 ≤ efF ∧ a0F = efF + 1 →\n                        a0H = 1 ∧ r ∣ efF ∨ 1 ≤ efH ∧ a0H = efH + 1 ∧ efH ≤ efF ∧ r ∣ efF - efH))"
+    },
+    {
+      "kind": "def",
+      "name": "MooreGraph57.fourCellEdges",
+      "type": "ℤ → Fin 4 → Fin 4 → ℤ",
+      "value": "fun (t : ℤ) (i j : Fin 4) =>\n  if ↑i = 0 then if ↑j = 3 then 57 * t else 0\n  else\n    if ↑i = 1 then if ↑j = 2 then 8 * (400 - t) else if ↑j = 3 then 49 * (400 - t) else 0\n    else\n      if ↑i = 2 then if ↑j = 1 then 8 * (400 - t) else if ↑j = 3 then 49 * (400 - t) else 0\n      else\n        if ↑j = 0 then 57 * t\n        else\n          if ↑j = 1 then 49 * (400 - t)\n          else if ↑j = 2 then 49 * (400 - t) else 57 * (2450 + t) - 57 * t - 98 * (400 - t)",
+      "value_typed": "fun (t : ℤ) (i j : Fin 4) =>\n  if (↑i : ℕ) = 0 then if (↑j : ℕ) = 3 then 57 * t else 0\n  else\n    if (↑i : ℕ) = 1 then if (↑j : ℕ) = 2 then 8 * (400 - t) else if (↑j : ℕ) = 3 then 49 * (400 - t) else 0\n    else\n      if (↑i : ℕ) = 2 then if (↑j : ℕ) = 1 then 8 * (400 - t) else if (↑j : ℕ) = 3 then 49 * (400 - t) else 0\n      else\n        if (↑j : ℕ) = 0 then 57 * t\n        else\n          if (↑j : ℕ) = 1 then 49 * (400 - t)\n          else if (↑j : ℕ) = 2 then 49 * (400 - t) else 57 * (2450 + t) - 57 * t - 98 * (400 - t)"
+    },
+    {
+      "kind": "def",
+      "name": "MooreGraph57.fourCellGram",
+      "type": "ℤ → ℤ → ℤ → ℤ → Fin 4 → Fin 4 → ℤ",
+      "value": "fun (t a b c : ℤ) (i j : Fin 4) =>\n  (if ↑i = ↑j then a * MooreGraph57.fourCellSize t i else 0) + b * MooreGraph57.fourCellEdges t i j +\n    c * MooreGraph57.fourCellSize t i * MooreGraph57.fourCellSize t j",
+      "value_typed": "fun (t a b c : ℤ) (i j : Fin 4) =>\n  (if (↑i : ℕ) = (↑j : ℕ) then a * MooreGraph57.fourCellSize t i else 0) + b * MooreGraph57.fourCellEdges t i j +\n    c * MooreGraph57.fourCellSize t i * MooreGraph57.fourCellSize t j"
+    },
+    {
+      "equations": [
+        {
+          "name": "MooreGraph57.fourCellPrincipalMinor.eq_1",
+          "statement": "∀ (M : Fin 4 → Fin 4 → ℤ) (k : Fin 15), MooreGraph57.fourCellPrincipalMinor M k = if (↑k : ℕ) = 0 then M 0 0 else if (↑k : ℕ) = 1 then M 1 1 else if (↑k : ℕ) = 2 then M 2 2 else if (↑k : ℕ) = 3 then M 3 3 else if (↑k : ℕ) = 4 then M 0 0 * M 1 1 - M 0 1 * M 1 0 else if (↑k : ℕ) = 5 then M 0 0 * M 2 2 - M 0 2 * M 2 0 else if (↑k : ℕ) = 6 then M 0 0 * M 3 3 - M 0 3 * M 3 0 else if (↑k : ℕ) = 7 then M 1 1 * M 2 2 - M 1 2 * M 2 1 else if (↑k : ℕ) = 8 then M 1 1 * M 3 3 - M 1 3 * M 3 1 else if (↑k : ℕ) = 9 then M 2 2 * M 3 3 - M 2 3 * M 3 2 else if (↑k : ℕ) = 10 then M 0 0 * (M 1 1 * M 2 2 - M 1 2 * M 2 1) - M 0 1 * (M 1 0 * M 2 2 - M 1 2 * M 2 0) + M 0 2 * (M 1 0 * M 2 1 - M 1 1 * M 2 0) else if (↑k : ℕ) = 11 then M 0 0 * (M 1 1 * M 3 3 - M 1 3 * M 3 1) - M 0 1 * (M 1 0 * M 3 3 - M 1 3 * M 3 0) + M 0 3 * (M 1 0 * M 3 1 - M 1 1 * M 3 0) else if (↑k : ℕ) = 12 then M 0 0 * (M 2 2 * M 3 3 - M 2 3 * M 3 2) - M 0 2 * (M 2 0 * M 3 3 - M 2 3 * M 3 0) + M 0 3 * (M 2 0 * M 3 2 - M 2 2 * M 3 0) else if (↑k : ℕ) = 13 then M 1 1 * (M 2 2 * M 3 3 - M 2 3 * M 3 2) - M 1 2 * (M 2 1 * M 3 3 - M 2 3 * M 3 1) + M 1 3 * (M 2 1 * M 3 2 - M 2 2 * M 3 1) else M 0 0 * (M 1 1 * (M 2 2 * M 3 3 - M 2 3 * M 3 2) - M 1 2 * (M 2 1 * M 3 3 - M 2 3 * M 3 1) + M 1 3 * (M 2 1 * M 3 2 - M 2 2 * M 3 1)) - M 0 1 * (M 1 0 * (M 2 2 * M 3 3 - M 2 3 * M 3 2) - M 1 2 * (M 2 0 * M 3 3 - M 2 3 * M 3 0) + M 1 3 * (M 2 0 * M 3 2 - M 2 2 * M 3 0)) + M 0 2 * (M 1 0 * (M 2 1 * M 3 3 - M 2 3 * M 3 1) - M 1 1 * (M 2 0 * M 3 3 - M 2 3 * M 3 0) + M 1 3 * (M 2 0 * M 3 1 - M 2 1 * M 3 0)) - M 0 3 * (M 1 0 * (M 2 1 * M 3 2 - M 2 2 * M 3 1) - M 1 1 * (M 2 0 * M 3 2 - M 2 2 * M 3 0) + M 1 2 * (M 2 0 * M 3 1 - M 2 1 * M 3 0))"
+        }
+      ],
+      "kind": "def",
+      "name": "MooreGraph57.fourCellPrincipalMinor",
+      "type": "(Fin 4 → Fin 4 → ℤ) → Fin 15 → ℤ",
+      "value": "fun (M : Fin 4 → Fin 4 → ℤ) (k : Fin 15) =>\n  if ↑k = 0 then M 0 0\n  else\n    if ↑k = 1 then M 1 1\n    else\n      if ↑k = 2 then M 2 2\n      else\n        if ↑k = 3 then M 3 3\n        else\n          if ↑k = 4 then M 0 0 * M 1 1 - M 0 1 * M 1 0\n          else\n            if ↑k = 5 then M 0 0 * M 2 2 - M 0 2 * M 2 0\n            else\n              if ↑k = 6 then M 0 0 * M 3 3 - M 0 3 * M 3 0\n              else\n                if ↑k = 7 then M 1 1 * M 2 2 - M 1 2 * M 2 1\n                else\n                  if ↑k = 8 then M 1 1 * M 3 3 - M 1 3 * M 3 1\n                  else\n                    if ↑k = 9 then M 2 2 * M 3 3 - M 2 3 * M 3 2\n                    else\n                      if ↑k = 10 then\n                        M 0 0 * (M 1 1 * M 2 2 - M 1 2 * M 2 1) - M 0 1 * (M 1 0 * M 2 2 - M 1 2 * M 2 0) +\n                          M 0 2 * (M 1 0 * M 2 1 - M 1 1 * M 2 0)\n                      else\n                        if ↑k = 11 then\n                          M 0 0 * (M 1 1 * M 3 3 - M 1 3 * M 3 1) - M 0 1 * (M 1 0 * M 3 3 - M 1 3 * M 3 0) +\n                            M 0 3 * (M 1 0 * M 3 1 - M 1 1 * M 3 0)\n                        else\n                          if ↑k = 12 then\n                            M 0 0 * (M 2 2 * M 3 3 - M 2 3 * M 3 2) - M 0 2 * (M 2 0 * M 3 3 - M 2 3 * M 3 0) +\n                              M 0 3 * (M 2 0 * M 3 2 - M 2 2 * M 3 0)\n                          else\n                            if ↑k = 13 then\n                              M 1 1 * (M 2 2 * M 3 3 - M 2 3 * M 3 2) - M 1 2 * (M 2 1 * M 3 3 - M 2 3 * M 3 1) +\n                                M 1 3 * (M 2 1 * M 3 2 - M 2 2 * M 3 1)\n                            else\n                              M 0 0 *\n                                      (M 1 1 * (M 2 2 * M 3 3 - M 2 3 * M 3 2) -\n                                          M 1 2 * (M 2 1 * M 3 3 - M 2 3 * M 3 1) +\n                                        M 1 3 * (M 2 1 * M 3 2 - M 2 2 * M 3 1)) -\n                                    M 0 1 *\n                                      (M 1 0 * (M 2 2 * M 3 3 - M 2 3 * M 3 2) -\n                                          M 1 2 * (M 2 0 * M 3 3 - M 2 3 * M 3 0) +\n                                        M 1 3 * (M 2 0 * M 3 2 - M 2 2 * M 3 0)) +\n                                  M 0 2 *\n                                    (M 1 0 * (M 2 1 * M 3 3 - M 2 3 * M 3 1) - M 1 1 * (M 2 0 * M 3 3 - M 2 3 * M 3 0) +\n                                      M 1 3 * (M 2 0 * M 3 1 - M 2 1 * M 3 0)) -\n                                M 0 3 *\n                                  (M 1 0 * (M 2 1 * M 3 2 - M 2 2 * M 3 1) - M 1 1 * (M 2 0 * M 3 2 - M 2 2 * M 3 0) +\n                                    M 1 2 * (M 2 0 * M 3 1 - M 2 1 * M 3 0))",
+      "value_typed": "fun (M : Fin 4 → Fin 4 → ℤ) (k : Fin 15) =>\n  if (↑k : ℕ) = 0 then M 0 0\n  else\n    if (↑k : ℕ) = 1 then M 1 1\n    else\n      if (↑k : ℕ) = 2 then M 2 2\n      else\n        if (↑k : ℕ) = 3 then M 3 3\n        else\n          if (↑k : ℕ) = 4 then M 0 0 * M 1 1 - M 0 1 * M 1 0\n          else\n            if (↑k : ℕ) = 5 then M 0 0 * M 2 2 - M 0 2 * M 2 0\n            else\n              if (↑k : ℕ) = 6 then M 0 0 * M 3 3 - M 0 3 * M 3 0\n              else\n                if (↑k : ℕ) = 7 then M 1 1 * M 2 2 - M 1 2 * M 2 1\n                else\n                  if (↑k : ℕ) = 8 then M 1 1 * M 3 3 - M 1 3 * M 3 1\n                  else\n                    if (↑k : ℕ) = 9 then M 2 2 * M 3 3 - M 2 3 * M 3 2\n                    else\n                      if (↑k : ℕ) = 10 then\n                        M 0 0 * (M 1 1 * M 2 2 - M 1 2 * M 2 1) - M 0 1 * (M 1 0 * M 2 2 - M 1 2 * M 2 0) +\n                          M 0 2 * (M 1 0 * M 2 1 - M 1 1 * M 2 0)\n                      else\n                        if (↑k : ℕ) = 11 then\n                          M 0 0 * (M 1 1 * M 3 3 - M 1 3 * M 3 1) - M 0 1 * (M 1 0 * M 3 3 - M 1 3 * M 3 0) +\n                            M 0 3 * (M 1 0 * M 3 1 - M 1 1 * M 3 0)\n                        else\n                          if (↑k : ℕ) = 12 then\n                            M 0 0 * (M 2 2 * M 3 3 - M 2 3 * M 3 2) - M 0 2 * (M 2 0 * M 3 3 - M 2 3 * M 3 0) +\n                              M 0 3 * (M 2 0 * M 3 2 - M 2 2 * M 3 0)\n                          else\n                            if (↑k : ℕ) = 13 then\n                              M 1 1 * (M 2 2 * M 3 3 - M 2 3 * M 3 2) - M 1 2 * (M 2 1 * M 3 3 - M 2 3 * M 3 1) +\n                                M 1 3 * (M 2 1 * M 3 2 - M 2 2 * M 3 1)\n                            else\n                              M 0 0 *\n                                      (M 1 1 * (M 2 2 * M 3 3 - M 2 3 * M 3 2) -\n                                          M 1 2 * (M 2 1 * M 3 3 - M 2 3 * M 3 1) +\n                                        M 1 3 * (M 2 1 * M 3 2 - M 2 2 * M 3 1)) -\n                                    M 0 1 *\n                                      (M 1 0 * (M 2 2 * M 3 3 - M 2 3 * M 3 2) -\n                                          M 1 2 * (M 2 0 * M 3 3 - M 2 3 * M 3 0) +\n                                        M 1 3 * (M 2 0 * M 3 2 - M 2 2 * M 3 0)) +\n                                  M 0 2 *\n                                    (M 1 0 * (M 2 1 * M 3 3 - M 2 3 * M 3 1) - M 1 1 * (M 2 0 * M 3 3 - M 2 3 * M 3 0) +\n                                      M 1 3 * (M 2 0 * M 3 1 - M 2 1 * M 3 0)) -\n                                M 0 3 *\n                                  (M 1 0 * (M 2 1 * M 3 2 - M 2 2 * M 3 1) - M 1 1 * (M 2 0 * M 3 2 - M 2 2 * M 3 0) +\n                                    M 1 2 * (M 2 0 * M 3 1 - M 2 1 * M 3 0))"
+    },
+    {
+      "kind": "def",
+      "name": "MooreGraph57.fourCellSize",
+      "type": "ℤ → Fin 4 → ℤ",
+      "value": "fun (t : ℤ) (i : Fin 4) => if ↑i = 0 then t else if ↑i = 1 then 400 - t else if ↑i = 2 then 400 - t else 2450 + t",
+      "value_typed": "fun (t : ℤ) (i : Fin 4) =>\n  if (↑i : ℕ) = 0 then t else if (↑i : ℕ) = 1 then 400 - t else if (↑i : ℕ) = 2 then 400 - t else 2450 + t"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "kind": "def",
+      "name": "MooreGraph57.frobeniusSchurMultsOk",
+      "type": "ℕ → ℕ → ℤ → ℤ → ℤ → Prop",
+      "value": "fun (p q : ℕ) (d0 cx cy : ℤ) =>\n  have n := ↑p * ↑q;\n  have mTriv := d0 + (↑p - 1) * cx + ↑p * (↑q - 1) * cy;\n  have mLin := d0 + (↑p - 1) * cx - ↑p * cy;\n  have mDegQ := d0 - cx;\n  (0 ≤ mTriv ∧ n ∣ mTriv) ∧ (0 ≤ mLin ∧ n ∣ mLin) ∧ 0 ≤ mDegQ ∧ ↑p ∣ mDegQ",
+      "value_typed": "fun (p q : ℕ) (d0 cx cy : ℤ) =>\n  have n := (↑p : ℤ) * (↑q : ℤ);\n  have mTriv := d0 + ((↑p : ℤ) - 1) * cx + (↑p : ℤ) * ((↑q : ℤ) - 1) * cy;\n  have mLin := d0 + ((↑p : ℤ) - 1) * cx - (↑p : ℤ) * cy;\n  have mDegQ := d0 - cx;\n  (0 ≤ mTriv ∧ n ∣ mTriv) ∧ (0 ≤ mLin ∧ n ∣ mLin) ∧ 0 ≤ mDegQ ∧ (↑p : ℤ) ∣ mDegQ"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "kind": "def",
+      "name": "MooreGraph57.frobeniusSemiprimeAdmissible",
+      "type": "ℕ → ℕ → ℕ × ℕ × ℕ → ℕ × ℕ × ℕ → Prop",
+      "value": "fun (p q : ℕ) (px py : ℕ × ℕ × ℕ) =>\n  q < p ∧\n    q ∣ p - 1 ∧\n      MooreGraph57.moore57PrimeProfile p px.1 px.2.1 px.2.2 ∧\n        MooreGraph57.moore57PrimeProfile q py.1 py.2.1 py.2.2 ∧\n          ∃ (c7x : ℤ) (cm8x : ℤ) (c7y : ℤ) (cm8y : ℤ),\n            15 * c7x = 8 * ↑px.1 + ↑px.2.1 - 65 ∧\n              15 * cm8x = 7 * ↑px.1 - ↑px.2.1 + 50 ∧\n                15 * c7y = 8 * ↑py.1 + ↑py.2.1 - 65 ∧\n                  15 * cm8y = 7 * ↑py.1 - ↑py.2.1 + 50 ∧\n                    MooreGraph57.frobeniusSchurMultsOk p q 3250 ↑px.1 ↑py.1 ∧\n                      MooreGraph57.frobeniusSchurMultsOk p q 92625 ↑px.2.2 ↑py.2.2 ∧\n                        MooreGraph57.frobeniusSchurMultsOk p q 1729 c7x c7y ∧\n                          MooreGraph57.frobeniusSchurMultsOk p q 1520 cm8x cm8y",
+      "value_typed": "fun (p q : ℕ) (px py : ℕ × ℕ × ℕ) =>\n  q < p ∧\n    q ∣ p - 1 ∧\n      MooreGraph57.moore57PrimeProfile p px.1 px.2.1 px.2.2 ∧\n        MooreGraph57.moore57PrimeProfile q py.1 py.2.1 py.2.2 ∧\n          ∃ (c7x : ℤ) (cm8x : ℤ) (c7y : ℤ) (cm8y : ℤ),\n            15 * c7x = 8 * (↑px.1 : ℤ) + (↑px.2.1 : ℤ) - 65 ∧\n              15 * cm8x = 7 * (↑px.1 : ℤ) - (↑px.2.1 : ℤ) + 50 ∧\n                15 * c7y = 8 * (↑py.1 : ℤ) + (↑py.2.1 : ℤ) - 65 ∧\n                  15 * cm8y = 7 * (↑py.1 : ℤ) - (↑py.2.1 : ℤ) + 50 ∧\n                    MooreGraph57.frobeniusSchurMultsOk p q 3250 (↑px.1 : ℤ) (↑py.1 : ℤ) ∧\n                      MooreGraph57.frobeniusSchurMultsOk p q 92625 (↑px.2.2 : ℤ) (↑py.2.2 : ℤ) ∧\n                        MooreGraph57.frobeniusSchurMultsOk p q 1729 c7x c7y ∧\n                          MooreGraph57.frobeniusSchurMultsOk p q 1520 cm8x cm8y"
+    },
+    {
+      "kind": "def",
+      "name": "MooreGraph57.gaugeAct",
+      "type": "{q : ℕ} →\n  Equiv.Perm (Fin q) → Equiv.Perm (Fin q) → (Fin q → Fin q → Equiv.Perm (Fin q)) → Fin q → Fin q → Equiv.Perm (Fin q)",
+      "value": "fun {q : ℕ} (π τ : Equiv.Perm (Fin q)) (P : Fin q → Fin q → Equiv.Perm (Fin q)) (x y : Fin q) =>\n  τ * P (π⁻¹ x) (π⁻¹ y) * τ⁻¹",
+      "value_typed": "fun {q : ℕ} (π τ : Equiv.Perm (Fin q)) (P : Fin q → Fin q → Equiv.Perm (Fin q)) (x y : Fin q) =>\n  τ * P ((π⁻¹ : Fin q → Fin q) x) ((π⁻¹ : Fin q → Fin q) y) * τ⁻¹"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "kind": "def",
+      "name": "MooreGraph57.moore57PrimeProfile",
+      "type": "ℕ → ℕ → ℕ → ℕ → Prop",
+      "value": "fun (p a0 a1 ef : ℕ) =>\n  p = 3 ∧ a0 = 10 ∧ a1 = 0 ∧ ef = 15 ∨\n    (p = 5 ∧\n        (a0 = 0 ∧ ef = 0 ∨ a0 = 5 ∧ ef = 5 ∨ a0 = 50 ∧ ef = 175) ∧\n          a1 ≤ 500 ∧\n            2 * a1 + 58 * a0 ≤ 3250 + 2 * ef ∧\n              ∃ (c7 : ℤ) (cm8 : ℤ),\n                15 * c7 = 8 * ↑a0 + ↑a1 - 65 ∧ 15 * cm8 = 7 * ↑a0 - ↑a1 + 50 ∧ 5 ∣ 1729 - c7 ∧ 5 ∣ 1520 - cm8) ∨\n      p = 7 ∧ 2 ≤ a0 ∧ a0 % 7 = 2 ∧ a1 = 7 * a0 + 35 ∧ ef = a0 - 1 ∧ 3 * a1 + 58 * a0 ≤ 3250 + 2 * ef ∨\n        p = 11 ∧ a0 = 5 ∧ a1 = 55 ∧ ef = 5 ∨ p = 13 ∧ a0 = 0 ∧ a1 = 65 ∧ ef = 0 ∨ p = 19 ∧ a0 = 1 ∧ a1 = 57 ∧ ef = 0",
+      "value_typed": "fun (p a0 a1 ef : ℕ) =>\n  p = 3 ∧ a0 = 10 ∧ a1 = 0 ∧ ef = 15 ∨\n    (p = 5 ∧\n        (a0 = 0 ∧ ef = 0 ∨ a0 = 5 ∧ ef = 5 ∨ a0 = 50 ∧ ef = 175) ∧\n          a1 ≤ 500 ∧\n            2 * a1 + 58 * a0 ≤ 3250 + 2 * ef ∧\n              ∃ (c7 : ℤ) (cm8 : ℤ),\n                15 * c7 = 8 * (↑a0 : ℤ) + (↑a1 : ℤ) - 65 ∧\n                  15 * cm8 = 7 * (↑a0 : ℤ) - (↑a1 : ℤ) + 50 ∧ 5 ∣ 1729 - c7 ∧ 5 ∣ 1520 - cm8) ∨\n      p = 7 ∧ 2 ≤ a0 ∧ a0 % 7 = 2 ∧ a1 = 7 * a0 + 35 ∧ ef = a0 - 1 ∧ 3 * a1 + 58 * a0 ≤ 3250 + 2 * ef ∨\n        p = 11 ∧ a0 = 5 ∧ a1 = 55 ∧ ef = 5 ∨ p = 13 ∧ a0 = 0 ∧ a1 = 65 ∧ ef = 0 ∨ p = 19 ∧ a0 = 1 ∧ a1 = 57 ∧ ef = 0"
+    },
+    {
+      "kind": "def",
+      "name": "MooreGraph57.nPSD",
+      "type": "ℕ → ℕ",
+      "value": "fun (r : ℕ) =>\n  if r ≤ 49 then 400 + 50 * r\n  else\n    if r = 50 then 2894\n    else\n      if r = 51 then 2940\n      else if r = 52 then 2987 else if r = 53 then 3036 else if r = 54 then 3087 else if r = 55 then 3138 else 3193"
+    },
+    {
+      "kind": "def",
+      "name": "MooreGraph57.permMat",
+      "type": "{V : Type u_1} → [DecidableEq V] → Equiv.Perm V → Matrix V V ℚ",
+      "value": "fun {V : Type u_1} [DecidableEq V] (σ : Equiv.Perm V) => Matrix.of fun (u v : V) => if σ u = v then 1 else 0",
+      "value_typed": "fun {V : Type u_1} [DecidableEq V] (σ : Equiv.Perm V) =>\n  (Matrix.of : (V → V → ℚ) → Matrix V V ℚ) fun (u v : V) => if (σ : V → V) u = v then 1 else 0"
+    },
+    {
+      "kind": "def",
+      "name": "MooreGraph57.permMatrix",
+      "type": "{V : Type u_1} → [DecidableEq V] → {G : SimpleGraph V} → G ≃g G → Matrix V V ℚ",
+      "value": "fun {V : Type u_1} [DecidableEq V] {G : SimpleGraph V} (g : G ≃g G) =>\n  Matrix.of fun (u v : V) => if g u = v then 1 else 0",
+      "value_typed": "fun {V : Type u_1} [DecidableEq V] {G : SimpleGraph V} (g : G ≃g G) =>\n  (Matrix.of : (V → V → ℚ) → Matrix V V ℚ) fun (u v : V) => if (g : V → V) u = v then 1 else 0"
+    },
+    {
+      "kind": "def",
+      "name": "MooreGraph57.vertexSchemeMult",
+      "type": "Fin 4 → ℤ",
+      "value": "fun (h : Fin 4) => if ↑h = 0 then 1 else if ↑h = 1 then 56 else if ↑h = 2 then 1672 else 1463",
+      "value_typed": "fun (h : Fin 4) => if (↑h : ℕ) = 0 then 1 else if (↑h : ℕ) = 1 then 56 else if (↑h : ℕ) = 2 then 1672 else 1463"
+    },
+    {
+      "kind": "def",
+      "name": "MooreGraph57.vertexSchemeP",
+      "type": "Fin 4 → Fin 4 → ℤ",
+      "value": "fun (h i : Fin 4) =>\n  if ↑h = 0 then if ↑i = 0 then 1 else if ↑i = 1 then 55 else if ↑i = 2 then 56 else 3080\n  else\n    if ↑h = 1 then if ↑i = 0 then 1 else if ↑i = 1 then 55 else if ↑i = 2 then -1 else -55\n    else\n      if ↑h = 2 then if ↑i = 0 then 1 else if ↑i = 1 then -1 else if ↑i = 2 then 7 else -7\n      else if ↑i = 0 then 1 else if ↑i = 1 then -1 else if ↑i = 2 then -8 else 8",
+      "value_typed": "fun (h i : Fin 4) =>\n  if (↑h : ℕ) = 0 then if (↑i : ℕ) = 0 then 1 else if (↑i : ℕ) = 1 then 55 else if (↑i : ℕ) = 2 then 56 else 3080\n  else\n    if (↑h : ℕ) = 1 then if (↑i : ℕ) = 0 then 1 else if (↑i : ℕ) = 1 then 55 else if (↑i : ℕ) = 2 then -1 else -55\n    else\n      if (↑h : ℕ) = 2 then if (↑i : ℕ) = 0 then 1 else if (↑i : ℕ) = 1 then -1 else if (↑i : ℕ) = 2 then 7 else -7\n      else if (↑i : ℕ) = 0 then 1 else if (↑i : ℕ) = 1 then -1 else if (↑i : ℕ) = 2 then -8 else 8"
+    },
+    {
+      "kind": "def",
+      "name": "MooreGraph57.vertexSchemePijk",
+      "type": "Fin 4 → Fin 4 → Fin 4 → ℤ",
+      "value": "fun (i j t : Fin 4) =>\n  if ↑i = 0 then if ↑t = ↑j then 1 else 0\n  else\n    if ↑j = 0 then if ↑t = ↑i then 1 else 0\n    else\n      if ↑i = 1 then\n        if ↑j = 1 then if ↑t = 0 then 55 else if ↑t = 1 then 54 else 0\n        else if ↑j = 2 then if ↑t = 3 then 1 else 0 else if ↑t = 2 then 55 else if ↑t = 3 then 54 else 0\n      else\n        if ↑i = 2 then\n          if ↑j = 1 then if ↑t = 3 then 1 else 0\n          else\n            if ↑j = 2 then if ↑t = 0 then 56 else if ↑t = 3 then 1 else 0\n            else if ↑t = 1 then 56 else if ↑t = 2 then 55 else if ↑t = 3 then 54 else 0\n        else\n          if ↑j = 1 then if ↑t = 2 then 55 else if ↑t = 3 then 54 else 0\n          else\n            if ↑j = 2 then if ↑t = 1 then 56 else if ↑t = 2 then 55 else if ↑t = 3 then 54 else 0\n            else if ↑t = 0 then 3080 else if ↑t = 1 then 3024 else if ↑t = 2 then 2970 else 2971",
+      "value_typed": "fun (i j t : Fin 4) =>\n  if (↑i : ℕ) = 0 then if (↑t : ℕ) = (↑j : ℕ) then 1 else 0\n  else\n    if (↑j : ℕ) = 0 then if (↑t : ℕ) = (↑i : ℕ) then 1 else 0\n    else\n      if (↑i : ℕ) = 1 then\n        if (↑j : ℕ) = 1 then if (↑t : ℕ) = 0 then 55 else if (↑t : ℕ) = 1 then 54 else 0\n        else\n          if (↑j : ℕ) = 2 then if (↑t : ℕ) = 3 then 1 else 0\n          else if (↑t : ℕ) = 2 then 55 else if (↑t : ℕ) = 3 then 54 else 0\n      else\n        if (↑i : ℕ) = 2 then\n          if (↑j : ℕ) = 1 then if (↑t : ℕ) = 3 then 1 else 0\n          else\n            if (↑j : ℕ) = 2 then if (↑t : ℕ) = 0 then 56 else if (↑t : ℕ) = 3 then 1 else 0\n            else if (↑t : ℕ) = 1 then 56 else if (↑t : ℕ) = 2 then 55 else if (↑t : ℕ) = 3 then 54 else 0\n        else\n          if (↑j : ℕ) = 1 then if (↑t : ℕ) = 2 then 55 else if (↑t : ℕ) = 3 then 54 else 0\n          else\n            if (↑j : ℕ) = 2 then\n              if (↑t : ℕ) = 1 then 56 else if (↑t : ℕ) = 2 then 55 else if (↑t : ℕ) = 3 then 54 else 0\n            else if (↑t : ℕ) = 0 then 3080 else if (↑t : ℕ) = 1 then 3024 else if (↑t : ℕ) = 2 then 2970 else 2971"
+    },
+    {
+      "kind": "def",
+      "name": "MooreGraph57.vertexSchemeVal",
+      "type": "Fin 4 → ℤ",
+      "value": "fun (t : Fin 4) => if ↑t = 0 then 1 else if ↑t = 1 then 55 else if ↑t = 2 then 56 else 3080",
+      "value_typed": "fun (t : Fin 4) => if (↑t : ℕ) = 0 then 1 else if (↑t : ℕ) = 1 then 55 else if (↑t : ℕ) = 2 then 56 else 3080"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "MooreGraph57.Depth2MatchingSystem.mk",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at Equiv.Perm"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "MooreGraph57.Depth2MatchingSystem.mk.inj",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at Equiv.Perm"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "MooreGraph57.Depth2MatchingSystem.mk.injEq",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at Equiv.Perm"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "MooreGraph57.Depth2MatchingSystem.rec",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at Equiv.Perm"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "MooreGraph57.E57",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "MooreGraph57.E7",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "MooreGraph57.Em8",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "MooreGraph57.IsSymmDerangementFamily",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at Equiv.Perm"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "MooreGraph57.cyclicSemiprimeAdmissible",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "MooreGraph57.cyclicSemiprimeAdmissible",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "MooreGraph57.edge_subconstituent_delsarte_farkas",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "MooreGraph57.edge_subconstituent_krein_exact_values",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "MooreGraph57.exists_depth2MatchingSystem_of_isMooreGraph",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "MooreGraph57.exists_petersen_p3_p5_brauer_counterexamples",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "MooreGraph57.fixedSubgraphCompat",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "MooreGraph57.frobeniusSemiprimeAdmissible",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "MooreGraph57.frobenius_all_four_disjoint",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at SimpleGraph.Iso"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "MooreGraph57.frobenius_all_four_disjoint",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "kind": "modulo_operator"
+    },
+    {
+      "declaration": "MooreGraph57.gaugeAct",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at Equiv.Perm"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "MooreGraph57.gauge_action_stabilizer_exact",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "MooreGraph57.moore57PrimeProfile",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "kind": "modulo_operator"
+    },
+    {
+      "declaration": "MooreGraph57.moore57PrimeProfile",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "MooreGraph57.moore57_automorphism_order7_49_343",
+      "details": [
+        "Nat.card"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "MooreGraph57.moore57_automorphism_order7_49_343",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "kind": "modulo_operator"
+    },
+    {
+      "declaration": "MooreGraph57.moore57_c15_c65_automorphism_obstructions",
+      "details": [
+        "Nat.card"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "MooreGraph57.moore57_no_wreath_exists_dvd_56",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "MooreGraph57.no_half_fiber_bipartition_exists",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "MooreGraph57.terwilliger_400_primal_barrier_witnesses",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "kind": "division_operator"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "MooreGraph57.c15_e7_cut_24_to_17",
+      "statement": "∃ (S24 : Finset (ℕ × ℕ)) (S17 : Finset (ℕ × ℕ)), S24.card = 24 ∧ S17.card = 17 ∧ (∀ (p : ℕ × ℕ), MooreGraph57.c15SchurAdmissible p.1 p.2 ↔ p ∈ S24) ∧ ∀ (p : ℕ × ℕ), MooreGraph57.c15SchurAdmissible p.1 p.2 ∧ p.2 ≤ 500 ↔ p ∈ S17",
+      "statement_sha256": "7480364c7bc78a74a6e166e461eda97b7385ec217819191a727e77032f0c1f14"
+    },
+    {
+      "name": "MooreGraph57.coclique_edge_subconstituent_le_398",
+      "statement": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj], MooreGraph57.IsMoore57 G → ∀ {u v : V}, G.Adj u v → ∀ {C : Finset V}, MooreGraph57.IsCoclique G C → C ⊆ MooreGraph57.edgeSubconstituent G u v → C.card ≤ 398",
+      "statement_sha256": "bd504a4cd312f3a990afdec79d27f127aa7b562b2cc5b9794e9fd1cfe69a83ba"
+    },
+    {
+      "name": "MooreGraph57.coclique_secondNeighborhood_le_399",
+      "statement": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj], MooreGraph57.IsMoore57 G → ∀ (v₀ : V) {C : Finset V}, MooreGraph57.IsCoclique G C → C ⊆ (insert v₀ (G.neighborFinset v₀))ᶜ → C.card ≤ 399",
+      "statement_sha256": "f07c5fad4596ac42761ab3b84077e7626eb2c2b8183fe4a79fe0e8c54269f328"
+    },
+    {
+      "name": "MooreGraph57.denom_factorizations",
+      "statement": "750 = 2 * 3 * 5 ^ 3 ∧ 975 = 3 * 5 ^ 2 * 13 ∧ 3250 = 2 * 5 ^ 3 * 13 ∧ Nat.gcd 750 975 = 75",
+      "statement_sha256": "65d8d758b539a36d3e04b064a93e071e8e0bbd9244fb00ff9c4422337504c34d"
+    },
+    {
+      "name": "MooreGraph57.dispSet_two_regular",
+      "statement": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj] {d : ℕ}, MooreGraph57.IsMooreGraph G d → ∀ (g : G ≃g G) (k : ℕ), (∀ u ∈ MooreGraph57.dispSet G g k, (g ^ (2 * k)) u ≠ u) → ∀ u ∈ MooreGraph57.dispSet G g k, (G.neighborFinset u ∩ MooreGraph57.dispSet G g k).card = 2",
+      "statement_sha256": "3ba79684b003b264156c110ec6765a3c574ff7a2b427209ac0ecb4fe6d0c1dd0",
+      "statement_typed": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj] {d : ℕ}, MooreGraph57.IsMooreGraph G d → ∀ (g : G ≃g G) (k : ℕ), (∀ u ∈ MooreGraph57.dispSet G g k, (g ^ (2 * k) : V → V) u ≠ u) → ∀ u ∈ MooreGraph57.dispSet G g k, (G.neighborFinset u ∩ MooreGraph57.dispSet G g k).card = 2"
+    },
+    {
+      "name": "MooreGraph57.edgeSubconstituent_scheme_structure_identities",
+      "statement": "∑ t : Fin 5, MooreGraph57.edgeSchemeVal t = 3136 ∧ ∑ h : Fin 5, MooreGraph57.edgeSchemeMult h = 3136 ∧ (∀ (i j t : Fin 5), 0 ≤ MooreGraph57.edgeSchemePijk i j t ∧ MooreGraph57.edgeSchemePijk i j t = MooreGraph57.edgeSchemePijk j i t ∧ ∑ h : Fin 5, MooreGraph57.edgeSchemeMult h * MooreGraph57.edgeSchemeP h i * MooreGraph57.edgeSchemeP h j * MooreGraph57.edgeSchemeP h t = 3136 * MooreGraph57.edgeSchemeVal t * MooreGraph57.edgeSchemePijk i j t) ∧ (∀ (h i j : Fin 5), MooreGraph57.edgeSchemeP h i * MooreGraph57.edgeSchemeP h j = ∑ t : Fin 5, MooreGraph57.edgeSchemePijk i j t * MooreGraph57.edgeSchemeP h t) ∧ ∀ (i j : Fin 5), ∑ t : Fin 5, MooreGraph57.edgeSchemePijk i j t * MooreGraph57.edgeSchemeVal t = MooreGraph57.edgeSchemeVal i * MooreGraph57.edgeSchemeVal j",
+      "statement_sha256": "b7bac1f5774b9751e3fada838b3df720e4d0988020afe3fff258d091397d2509"
+    },
+    {
+      "name": "MooreGraph57.edge_subconstituent_delsarte_farkas",
+      "statement": "∀ (a₂ a₃ : ℚ), 1 + a₂ + a₃ = 3584 / 9 - 385 * (1 - a₂ / 495 - a₃ / 55) - 110 / 9 * (1 - a₂ / 55 + 27 * a₃ / 55) ∧ 1 + 385 + 55 / 9 + 55 / 9 = 3584 / 9 ∧ 0 ≤ 1 + -6 / 2970 * 385 + -1 / 55 * (55 / 9) + -1 / 55 * (55 / 9) ∧ 0 ≤ 1 + -54 / 2970 * 385 + 55 / 55 * (55 / 9) + -1 / 55 * (55 / 9) ∧ 0 ≤ 1 + 9 / 2970 * 385 + -1 / 55 * (55 / 9) + -1 / 55 * (55 / 9)",
+      "statement_sha256": "2faff88e907711bae3813244d276c09f48f7b0ab56f4ee95134cc3b823fdc9f8"
+    },
+    {
+      "name": "MooreGraph57.edge_subconstituent_krein_exact_values",
+      "statement": "1 + 0 + 385 + 55 / 9 + 55 / 9 = 3584 / 9 ∧ 1 + -6 / 2970 * 385 + -1 / 55 * (55 / 9) + -1 / 55 * (55 / 9) = 0 ∧ 1 + -54 / 2970 * 385 + 55 / 55 * (55 / 9) + -1 / 55 * (55 / 9) = 0 ∧ 1 + -54 / 2970 * 385 + -1 / 55 * (55 / 9) + 55 / 55 * (55 / 9) = 0 ∧ 1 + 9 / 2970 * 385 + -1 / 55 * (55 / 9) + -1 / 55 * (55 / 9) = 35 / 18",
+      "statement_sha256": "eb0ff49fa2d34a8ac55d07ec920fd68646700e9600d79ba143bef71e111510b0"
+    },
+    {
+      "name": "MooreGraph57.exists_depth2MatchingSystem_of_isMooreGraph",
+      "statement": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj] {k : ℕ}, MooreGraph57.IsMooreGraph G k → ∀ (v₀ v₁ : V), G.Adj v₀ v₁ → ∃ (eQ : Fin (k - 1) ≃ ↥((G.neighborFinset v₀).erase v₁)) (eF1 : Fin (k - 1) ≃ ↥((G.neighborFinset v₁).erase v₀)) (coord : Fin (k - 1) → Fin (k - 1) → V) (M : MooreGraph57.Depth2MatchingSystem (k - 1)), (∀ (x a : Fin (k - 1)), G.Adj (↑(eQ x)) (coord x a) ∧ G.Adj (coord x a) ↑(eF1 a)) ∧ ∀ (x y : Fin (k - 1)), x ≠ y → ∀ (a b : Fin (k - 1)), G.Adj (coord x a) (coord y b) ↔ (M.P x y) a = b",
+      "statement_sha256": "e1e2616dc0836235074e025119b5ce5d33e779aec90c04b08b987a632139c65a",
+      "statement_typed": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj] {k : ℕ}, MooreGraph57.IsMooreGraph G k → ∀ (v₀ v₁ : V), G.Adj v₀ v₁ → ∃ (eQ : Fin (k - 1) ≃ ↥((G.neighborFinset v₀).erase v₁)) (eF1 : Fin (k - 1) ≃ ↥((G.neighborFinset v₁).erase v₀)) (coord : Fin (k - 1) → Fin (k - 1) → V) (M : MooreGraph57.Depth2MatchingSystem (k - 1)), (∀ (x a : Fin (k - 1)), G.Adj (↑((eQ : Fin (k - 1) → ↥((G.neighborFinset v₀).erase v₁)) x) : V) (coord x a) ∧ G.Adj (coord x a) (↑((eF1 : Fin (k - 1) → ↥((G.neighborFinset v₁).erase v₀)) a) : V)) ∧ ∀ (x y : Fin (k - 1)), x ≠ y → ∀ (a b : Fin (k - 1)), G.Adj (coord x a) (coord y b) ↔ (M.P x y : Fin (k - 1) → Fin (k - 1)) a = b"
+    },
+    {
+      "name": "MooreGraph57.exists_petersen_p3_p5_brauer_counterexamples",
+      "statement": "∃ (G : SimpleGraph (Fin 10)) (hD : DecidableRel G.Adj),\n  MooreGraph57.IsMooreGraph G 3 ∧\n    (∃ (g3 : G ≃g G),\n        have E1 := (1 / 6) • (4 • 1 + 2 • MooreGraph57.adjQ G - MooreGraph57.allOnes (Fin 10));\n        orderOf g3 = 3 ∧ E1 * E1 = E1 ∧ ¬MooreGraph57.IsZpIntegralMat 3 E1 ∧ MooreGraph57.a0 g3 = 1 ∧ MooreGraph57.a1 G g3 = 0 ∧ (MooreGraph57.permMatrix g3 * E1).trace = -1) ∧\n      ∃ (g5 : G ≃g G),\n        have Em2 := (1 / 15) • (5 • 1 - 5 • MooreGraph57.adjQ G + MooreGraph57.allOnes (Fin 10));\n        orderOf g5 = 5 ∧ Em2 * Em2 = Em2 ∧ ¬MooreGraph57.IsZpIntegralMat 5 Em2 ∧ MooreGraph57.a0 g5 = 0 ∧ MooreGraph57.a1 G g5 = 5 ∧ (MooreGraph57.permMatrix g5 * Em2).trace = -1",
+      "statement_sha256": "e7bb9a19bdb14f166193710bcb64f5f05ae73081501ff3d8e42405248f063dbc"
+    },
+    {
+      "cast_targets": [
+        "Int.cast : ℤ → ℚ",
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "name": "MooreGraph57.four_cell_rational_psd_scan_0_to_343",
+      "statement": "(∀ (t : ℤ), ∑ i : Fin 4, MooreGraph57.fourCellSize t i = 3250 ∧ (∀ (i j : Fin 4), MooreGraph57.fourCellEdges t i j = MooreGraph57.fourCellEdges t j i) ∧ (∀ (i : Fin 4), ∑ j : Fin 4, MooreGraph57.fourCellEdges t i j = 57 * MooreGraph57.fourCellSize t i) ∧ (∀ (i j : Fin 4), MooreGraph57.fourCellGram t 400 50 (-1) i j = MooreGraph57.fourCellGram t 400 50 (-1) j i) ∧ (∀ (i j : Fin 4), MooreGraph57.fourCellGram t 455 (-65) 1 i j = MooreGraph57.fourCellGram t 455 (-65) 1 j i) ∧ (∀ (i : Fin 4), ∑ j : Fin 4, MooreGraph57.fourCellGram t 400 50 (-1) i j = 0) ∧ ∀ (i : Fin 4), ∑ j : Fin 4, MooreGraph57.fourCellGram t 455 (-65) 1 i j = 0) ∧ (∀ (t : Fin 344) (k : Fin 15), 0 ≤ MooreGraph57.fourCellPrincipalMinor (MooreGraph57.fourCellGram (↑↑t) 400 50 (-1)) k ∧ 0 ≤ MooreGraph57.fourCellPrincipalMinor (MooreGraph57.fourCellGram (↑↑t) 455 (-65) 1) k) ∧ (∀ (t : Fin 344) (x : Fin 4 → ℚ), 0 ≤ ∑ i : Fin 4, ∑ j : Fin 4, x i * ↑(MooreGraph57.fourCellGram (↑↑t) 400 50 (-1) i j) * x j ∧ 0 ≤ ∑ i : Fin 4, ∑ j : Fin 4, x i * ↑(MooreGraph57.fourCellGram (↑↑t) 455 (-65) 1 i j) * x j) ∧ ∀ (t : ℤ), 344 ≤ t → t ≤ 399 → MooreGraph57.fourCellPrincipalMinor (MooreGraph57.fourCellGram t 455 (-65) 1) 6 < 0 ∧ ∃ (x : Fin 4 → ℚ), ∑ i : Fin 4, ∑ j : Fin 4, x i * ↑(MooreGraph57.fourCellGram t 455 (-65) 1 i j) * x j < 0",
+      "statement_sha256": "00ff28cc20de094aa2312f71d3894fcb5ae41ec34ac158e1075322ab55fa8a60",
+      "statement_typed": "(∀ (t : ℤ), ∑ i : Fin 4, MooreGraph57.fourCellSize t i = 3250 ∧ (∀ (i j : Fin 4), MooreGraph57.fourCellEdges t i j = MooreGraph57.fourCellEdges t j i) ∧ (∀ (i : Fin 4), ∑ j : Fin 4, MooreGraph57.fourCellEdges t i j = 57 * MooreGraph57.fourCellSize t i) ∧ (∀ (i j : Fin 4), MooreGraph57.fourCellGram t 400 50 (-1) i j = MooreGraph57.fourCellGram t 400 50 (-1) j i) ∧ (∀ (i j : Fin 4), MooreGraph57.fourCellGram t 455 (-65) 1 i j = MooreGraph57.fourCellGram t 455 (-65) 1 j i) ∧ (∀ (i : Fin 4), ∑ j : Fin 4, MooreGraph57.fourCellGram t 400 50 (-1) i j = 0) ∧ ∀ (i : Fin 4), ∑ j : Fin 4, MooreGraph57.fourCellGram t 455 (-65) 1 i j = 0) ∧ (∀ (t : Fin 344) (k : Fin 15), 0 ≤ MooreGraph57.fourCellPrincipalMinor (MooreGraph57.fourCellGram (↑(↑t : ℕ) : ℤ) 400 50 (-1)) k ∧ 0 ≤ MooreGraph57.fourCellPrincipalMinor (MooreGraph57.fourCellGram (↑(↑t : ℕ) : ℤ) 455 (-65) 1) k) ∧ (∀ (t : Fin 344) (x : Fin 4 → ℚ), 0 ≤ ∑ i : Fin 4, ∑ j : Fin 4, x i * (↑(MooreGraph57.fourCellGram (↑(↑t : ℕ) : ℤ) 400 50 (-1) i j) : ℚ) * x j ∧ 0 ≤ ∑ i : Fin 4, ∑ j : Fin 4, x i * (↑(MooreGraph57.fourCellGram (↑(↑t : ℕ) : ℤ) 455 (-65) 1 i j) : ℚ) * x j) ∧ ∀ (t : ℤ), 344 ≤ t → t ≤ 399 → MooreGraph57.fourCellPrincipalMinor (MooreGraph57.fourCellGram t 455 (-65) 1) 6 < 0 ∧ ∃ (x : Fin 4 → ℚ), ∑ i : Fin 4, ∑ j : Fin 4, x i * (↑(MooreGraph57.fourCellGram t 455 (-65) 1 i j) : ℚ) * x j < 0"
+    },
+    {
+      "name": "MooreGraph57.frobenius_all_four_disjoint",
+      "statement": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj] {d : ℕ}, MooreGraph57.IsMooreGraph G d → ∀ (x y : G ≃g G) {p r : ℕ}, p = 7 ∧ (r % 7 = 2 ∨ r % 7 = 4) ∨ p = 13 ∧ (r % 13 = 3 ∨ r % 13 = 9) ∨ p = 19 ∧ (r % 19 = 7 ∨ r % 19 = 11) ∨ p = 11 ∧ (r % 11 = 3 ∨ r % 11 = 4 ∨ r % 11 = 5 ∨ r % 11 = 9) → x ^ p = 1 → y * x * y⁻¹ = x ^ r → ∀ (k : ℕ), Disjoint (MooreGraph57.Fix y) (MooreGraph57.dispSet G x k)",
+      "statement_sha256": "74b8eb077f401f16226d8579853e76b389e0fcc80c4601eddaa7730f251588a5"
+    },
+    {
+      "name": "MooreGraph57.gauge_action_stabilizer_exact",
+      "statement": "∀ {q : ℕ}, 4 ≤ q → ∀ (z0 z1 : Fin q), z0 ≠ z1 → (∀ (π τ : Equiv.Perm (Fin q)) (P : Fin q → Fin q → Equiv.Perm (Fin q)), MooreGraph57.IsSymmDerangementFamily P → MooreGraph57.IsSymmDerangementFamily (MooreGraph57.gaugeAct π τ P)) ∧ (∀ (π τ : Equiv.Perm (Fin q)), (∀ (P : Fin q → Fin q → Equiv.Perm (Fin q)), MooreGraph57.IsSymmDerangementFamily P → (P z0 z1) z0 = z1 → (MooreGraph57.gaugeAct π τ P z0 z1) z0 = z1) ↔ π z0 = z0 ∧ π z1 = z1 ∧ τ z0 = z0 ∧ τ z1 = z1 ∨ π z0 = z1 ∧ π z1 = z0 ∧ τ z0 = z1 ∧ τ z1 = z0) ∧ {p : Equiv.Perm (Fin q) × Equiv.Perm (Fin q) | p.1 z0 = z0 ∧ p.1 z1 = z1 ∧ p.2 z0 = z0 ∧ p.2 z1 = z1 ∨ p.1 z0 = z1 ∧ p.1 z1 = z0 ∧ p.2 z0 = z1 ∧ p.2 z1 = z0}.card = 2 * (q - 2).factorial ^ 2",
+      "statement_sha256": "8374d5e0de0bdd9595cf228fc6f041bf65dd96116fba3d6a248c6e788bcc9b9d",
+      "statement_typed": "∀ {q : ℕ}, 4 ≤ q → ∀ (z0 z1 : Fin q), z0 ≠ z1 → (∀ (π τ : Equiv.Perm (Fin q)) (P : Fin q → Fin q → Equiv.Perm (Fin q)), MooreGraph57.IsSymmDerangementFamily P → MooreGraph57.IsSymmDerangementFamily (MooreGraph57.gaugeAct π τ P)) ∧ (∀ (π τ : Equiv.Perm (Fin q)), (∀ (P : Fin q → Fin q → Equiv.Perm (Fin q)), MooreGraph57.IsSymmDerangementFamily P → (P z0 z1 : Fin q → Fin q) z0 = z1 → (MooreGraph57.gaugeAct π τ P z0 z1 : Fin q → Fin q) z0 = z1) ↔ (π : Fin q → Fin q) z0 = z0 ∧ (π : Fin q → Fin q) z1 = z1 ∧ (τ : Fin q → Fin q) z0 = z0 ∧ (τ : Fin q → Fin q) z1 = z1 ∨ (π : Fin q → Fin q) z0 = z1 ∧ (π : Fin q → Fin q) z1 = z0 ∧ (τ : Fin q → Fin q) z0 = z1 ∧ (τ : Fin q → Fin q) z1 = z0) ∧ {p : Equiv.Perm (Fin q) × Equiv.Perm (Fin q) | (p.1 : Fin q → Fin q) z0 = z0 ∧ (p.1 : Fin q → Fin q) z1 = z1 ∧ (p.2 : Fin q → Fin q) z0 = z0 ∧ (p.2 : Fin q → Fin q) z1 = z1 ∨ (p.1 : Fin q → Fin q) z0 = z1 ∧ (p.1 : Fin q → Fin q) z1 = z0 ∧ (p.2 : Fin q → Fin q) z0 = z1 ∧ (p.2 : Fin q → Fin q) z1 = z0}.card = 2 * (q - 2).factorial ^ 2"
+    },
+    {
+      "name": "MooreGraph57.hoffman_singleton_degree",
+      "statement": "∀ {V : Type u_1} [inst : Fintype V] {H : SimpleGraph V} [inst_1 : DecidableRel H.Adj] {d : ℕ}, MooreGraph57.IsMooreGraph H d → 2 ≤ d → d = 2 ∨ d = 3 ∨ d = 7 ∨ d = 57",
+      "statement_sha256": "3c0cbaad7d0f9ecc4fe81e6def13ca527fb9e8794450d7295c6a2945816e9d28"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℚ"
+      ],
+      "name": "MooreGraph57.moore57_automorphism_order7_49_343",
+      "statement": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj], MooreGraph57.IsMoore57 G → (∀ (h : G ≃g G) (v₀ : V), h v₀ = v₀ → (∀ u ∈ G.neighborFinset v₀, h u = u) → h = 1) ∧ (∀ (x : G ≃g G), orderOf x = 7 → MooreGraph57.a0 x % 7 = 2 ∧ (∃ c ∈ MooreGraph57.Fix x, 2 ≤ MooreGraph57.a0 x ∧ MooreGraph57.a0 x ≤ 58 ∧ ∀ u ∈ MooreGraph57.Fix x, u ≠ c → G.Adj c u) ∧ (MooreGraph57.permMatrix x * MooreGraph57.Em8 G).trace = 1 ∧ (MooreGraph57.permMatrix x * MooreGraph57.E7 G).trace = ↑(MooreGraph57.a0 x) - 2 ∧ MooreGraph57.a1 G x = 7 * MooreGraph57.a0 x + 35) ∧ (∀ (g : G ≃g G), orderOf g ≠ 49) ∧ (∀ (E : Subgroup (G ≃g G)), Nat.card ↥E = 49 → {v : V | ∀ g ∈ E, g v = v}.card = 2) ∧ (∀ (P : Subgroup (G ≃g G)), Nat.card ↥P ≠ 343) ∧ ¬343 ∣ Nat.card (G ≃g G)",
+      "statement_sha256": "73e6255ac654113294a373caa7ab2bc530c33c67245a40f580484c06ef468008",
+      "statement_typed": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj], MooreGraph57.IsMoore57 G → (∀ (h : G ≃g G) (v₀ : V), (h : V → V) v₀ = v₀ → (∀ u ∈ G.neighborFinset v₀, (h : V → V) u = u) → h = 1) ∧ (∀ (x : G ≃g G), orderOf x = 7 → MooreGraph57.a0 x % 7 = 2 ∧ (∃ c ∈ MooreGraph57.Fix x, 2 ≤ MooreGraph57.a0 x ∧ MooreGraph57.a0 x ≤ 58 ∧ ∀ u ∈ MooreGraph57.Fix x, u ≠ c → G.Adj c u) ∧ (MooreGraph57.permMatrix x * MooreGraph57.Em8 G).trace = 1 ∧ (MooreGraph57.permMatrix x * MooreGraph57.E7 G).trace = (↑(MooreGraph57.a0 x) : ℚ) - 2 ∧ MooreGraph57.a1 G x = 7 * MooreGraph57.a0 x + 35) ∧ (∀ (g : G ≃g G), orderOf g ≠ 49) ∧ (∀ (E : Subgroup (G ≃g G)), Nat.card ↥E = 49 → {v : V | ∀ g ∈ E, (g : V → V) v = v}.card = 2) ∧ (∀ (P : Subgroup (G ≃g G)), Nat.card ↥P ≠ 343) ∧ ¬343 ∣ Nat.card (G ≃g G)"
+    },
+    {
+      "name": "MooreGraph57.moore57_c15_c65_automorphism_obstructions",
+      "statement": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj], MooreGraph57.IsMoore57 G → (∀ (y : G ≃g G), orderOf y = 3 → MooreGraph57.a0 y = 10 ∧ MooreGraph57.a1 G y = 0) ∧ (∀ (x : G ≃g G), orderOf x = 5 → MooreGraph57.a0 x = 0 ∨ MooreGraph57.a0 x = 5 ∨ MooreGraph57.a0 x = 50) ∧ (∀ (x y : G ≃g G), orderOf x = 5 → orderOf y = 3 → x * y = y * x → MooreGraph57.a0 x = 0 ∧ MooreGraph57.a0 y = 10 ∧ MooreGraph57.a0 (x * y) = 0 ∧ orderOf (x * y) = 15 ∧ MooreGraph57.a1 G x ≤ 500 ∧ MooreGraph57.a1 G (x * y) ≤ 500) ∧ (¬∃ (y : G ≃g G) (P : Subgroup (G ≃g G)), orderOf y = 3 ∧ Nat.card ↥P = 25 ∧ ∀ g ∈ P, g * y = y * g) ∧ ¬∃ (x : G ≃g G) (z : G ≃g G), orderOf x = 5 ∧ orderOf z = 13 ∧ x * z = z * x",
+      "statement_sha256": "96bbbdef7c766daca9b5c21bf6673a57ece63910e21243c64251d6af65c056a5"
+    },
+    {
+      "name": "MooreGraph57.moore57_coclique_343_rigidity",
+      "statement": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj],\n  MooreGraph57.IsMoore57 G →\n    (∀ (C₁ C₂ : Finset V), MooreGraph57.IsCoclique G C₁ → MooreGraph57.IsCoclique G C₂ → C₁.card = 400 → C₂.card = 400 → C₁ ≠ C₂ → (C₁ ∩ C₂).card ≤ 343) ∧\n      ∀ (C₁ C₂ : Finset V),\n        MooreGraph57.IsCoclique G C₁ →\n          MooreGraph57.IsCoclique G C₂ →\n            C₁.card = 400 →\n              C₂.card = 400 →\n                (C₁ ∩ C₂).card = 343 →\n                  have S := C₁ ∩ C₂;\n                  have X := C₁ \\ C₂;\n                  have Y := C₂ \\ C₁;\n                  have W := (C₁ ∪ C₂)ᶜ;\n                  X.card = 57 ∧ Y.card = 57 ∧ W.card = 2793 ∧ (∀ x₁ ∈ X, ∀ x₂ ∈ X, x₁ ≠ x₂ → ∃! y : V, y ∈ Y ∧ G.Adj x₁ y ∧ G.Adj y x₂) ∧ (∀ y₁ ∈ Y, ∀ y₂ ∈ Y, y₁ ≠ y₂ → ∃! x : V, x ∈ X ∧ G.Adj y₁ x ∧ G.Adj x y₂) ∧ (∀ s ∈ S, (G.neighborFinset s ∩ S).card = 0 ∧ (G.neighborFinset s ∩ X).card = 0 ∧ (G.neighborFinset s ∩ Y).card = 0 ∧ (G.neighborFinset s ∩ W).card = 57) ∧ (∀ x ∈ X, (G.neighborFinset x ∩ S).card = 0 ∧ (G.neighborFinset x ∩ X).card = 0 ∧ (G.neighborFinset x ∩ Y).card = 8 ∧ (G.neighborFinset x ∩ W).card = 49) ∧ (∀ y ∈ Y, (G.neighborFinset y ∩ S).card = 0 ∧ (G.neighborFinset y ∩ X).card = 8 ∧ (G.neighborFinset y ∩ Y).card = 0 ∧ (G.neighborFinset y ∩ W).card = 49) ∧ (∀ w ∈ W, (G.neighborFinset w ∩ S).card = 7 ∧ (G.neighborFinset w ∩ X).card = 1 ∧ (G.neighborFinset w ∩ Y).card = 1 ∧ (G.neighborFinset w ∩ W).card = 48) ∧ Nonempty (↥W ≃ { p : ↥X × ↥Y // ¬G.Adj ↑p.1 ↑p.2 })",
+      "statement_sha256": "8dcc7c67f6a18d6e2eed738d418e06f54a4f8a504337fd6c2f1a5a8040497da8",
+      "statement_typed": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj],\n  MooreGraph57.IsMoore57 G →\n    (∀ (C₁ C₂ : Finset V), MooreGraph57.IsCoclique G C₁ → MooreGraph57.IsCoclique G C₂ → C₁.card = 400 → C₂.card = 400 → C₁ ≠ C₂ → (C₁ ∩ C₂).card ≤ 343) ∧\n      ∀ (C₁ C₂ : Finset V),\n        MooreGraph57.IsCoclique G C₁ →\n          MooreGraph57.IsCoclique G C₂ →\n            C₁.card = 400 →\n              C₂.card = 400 →\n                (C₁ ∩ C₂).card = 343 →\n                  have S := C₁ ∩ C₂;\n                  have X := C₁ \\ C₂;\n                  have Y := C₂ \\ C₁;\n                  have W := (C₁ ∪ C₂)ᶜ;\n                  X.card = 57 ∧ Y.card = 57 ∧ W.card = 2793 ∧ (∀ x₁ ∈ X, ∀ x₂ ∈ X, x₁ ≠ x₂ → ∃! y : V, y ∈ Y ∧ G.Adj x₁ y ∧ G.Adj y x₂) ∧ (∀ y₁ ∈ Y, ∀ y₂ ∈ Y, y₁ ≠ y₂ → ∃! x : V, x ∈ X ∧ G.Adj y₁ x ∧ G.Adj x y₂) ∧ (∀ s ∈ S, (G.neighborFinset s ∩ S).card = 0 ∧ (G.neighborFinset s ∩ X).card = 0 ∧ (G.neighborFinset s ∩ Y).card = 0 ∧ (G.neighborFinset s ∩ W).card = 57) ∧ (∀ x ∈ X, (G.neighborFinset x ∩ S).card = 0 ∧ (G.neighborFinset x ∩ X).card = 0 ∧ (G.neighborFinset x ∩ Y).card = 8 ∧ (G.neighborFinset x ∩ W).card = 49) ∧ (∀ y ∈ Y, (G.neighborFinset y ∩ S).card = 0 ∧ (G.neighborFinset y ∩ X).card = 8 ∧ (G.neighborFinset y ∩ Y).card = 0 ∧ (G.neighborFinset y ∩ W).card = 49) ∧ (∀ w ∈ W, (G.neighborFinset w ∩ S).card = 7 ∧ (G.neighborFinset w ∩ X).card = 1 ∧ (G.neighborFinset w ∩ Y).card = 1 ∧ (G.neighborFinset w ∩ W).card = 48) ∧ Nonempty (↥W ≃ { p : ↥X × ↥Y // ¬G.Adj (↑p.1 : V) (↑p.2 : V) })"
+    },
+    {
+      "name": "MooreGraph57.moore57_edge_disjoint_400_coclique_rigidity",
+      "statement": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj],\n  MooreGraph57.IsMoore57 G →\n    (∀ (u v : V), G.Adj u v → (MooreGraph57.edgeSubconstituent G u v).card = 3136 ∧ ∀ w ∈ MooreGraph57.edgeSubconstituent G u v, (G.neighborFinset w ∩ MooreGraph57.edgeSubconstituent G u v).card = 55) ∧\n      ∀ (u v : V) (C : Finset V),\n        G.Adj u v →\n          MooreGraph57.IsCoclique G C →\n            C.card = 400 →\n              u ∉ C →\n                v ∉ C →\n                  have Fu := (G.neighborFinset u).erase v;\n                  have Fv := (G.neighborFinset v).erase u;\n                  have R := MooreGraph57.edgeSubconstituent G u v;\n                  (C ∩ Fu).card = 8 ∧ (C ∩ Fv).card = 8 ∧ (C ∩ R).card = 384 ∧ (Fu \\ C).card = 48 ∧ (Fv \\ C).card = 48 ∧ (∀ x ∈ Fu \\ C, (G.neighborFinset x ∩ (C ∩ R)).card = 8) ∧ (∀ x ∈ Fu ∩ C, (G.neighborFinset x ∩ (C ∩ R)).card = 0) ∧ (∀ y ∈ Fv \\ C, (G.neighborFinset y ∩ (C ∩ R)).card = 8) ∧ ∀ y ∈ Fv ∩ C, (G.neighborFinset y ∩ (C ∩ R)).card = 0",
+      "statement_sha256": "484e1fcdd12195b69b8471b0882c506e3e239a5067d7c308c46118bed106d1fd"
+    },
+    {
+      "name": "MooreGraph57.moore57_no_per_fiber_half_bipartition_exists",
+      "statement": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj], MooreGraph57.IsMoore57 G → ∀ (v₀ : V), ¬∃ (B : ↥(G.neighborFinset v₀) → Finset V), (∀ (u : ↥(G.neighborFinset v₀)), B u ⊆ (G.neighborFinset ↑u).erase v₀) ∧ (∀ (u : ↥(G.neighborFinset v₀)), (B u).card = 28) ∧ ∀ (u w : ↥(G.neighborFinset v₀)), u ≠ w → (∀ x ∈ (G.neighborFinset ↑u).erase v₀, ∀ y ∈ (G.neighborFinset ↑w).erase v₀, G.Adj x y → (x ∈ B u ↔ y ∈ B w)) ∨ ∀ x ∈ (G.neighborFinset ↑u).erase v₀, ∀ y ∈ (G.neighborFinset ↑w).erase v₀, G.Adj x y → (x ∈ B u ↔ y ∉ B w)",
+      "statement_sha256": "0f18d2bdc4319d597aa65d0286dad3570da8c48b7bbc11072ad70d2309acfd3d",
+      "statement_typed": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj], MooreGraph57.IsMoore57 G → ∀ (v₀ : V), ¬∃ (B : ↥(G.neighborFinset v₀) → Finset V), (∀ (u : ↥(G.neighborFinset v₀)), B u ⊆ (G.neighborFinset (↑u : V)).erase v₀) ∧ (∀ (u : ↥(G.neighborFinset v₀)), (B u).card = 28) ∧ ∀ (u w : ↥(G.neighborFinset v₀)), u ≠ w → (∀ x ∈ (G.neighborFinset (↑u : V)).erase v₀, ∀ y ∈ (G.neighborFinset (↑w : V)).erase v₀, G.Adj x y → (x ∈ B u ↔ y ∈ B w)) ∨ ∀ x ∈ (G.neighborFinset (↑u : V)).erase v₀, ∀ y ∈ (G.neighborFinset (↑w : V)).erase v₀, G.Adj x y → (x ∈ B u ↔ y ∉ B w)"
+    },
+    {
+      "name": "MooreGraph57.moore57_no_wreath_exists_dvd_56",
+      "statement": "∀ {G : Type u_1} [inst : Group G] [inst_1 : Fintype G] [inst_2 : DecidableEq G], Fintype.card G ∣ 56 → 2 ≤ Fintype.card G → ∀ (block : Fin 56 → G), MooreGraph57.IsBalancedPartition block (56 / Fintype.card G) → ¬∃ (M : MooreGraph57.Depth2MatchingSystem 56), ∀ (x y : Fin 56), MooreGraph57.InWreathProduct block (M.P x y)",
+      "statement_sha256": "4fe463cd29d290190aaf50eec60a80b4bd5d9baf0356aa819f2ce263e5e68aa2"
+    },
+    {
+      "name": "MooreGraph57.moore57_odd_order_and_p5_equitability",
+      "statement": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj],\n  MooreGraph57.IsMoore57 G →\n    (∀ (g : G ≃g G), Odd (orderOf g) → MooreGraph57.a1 G g ≤ 500) ∧\n      ∀ (g : G ≃g G),\n        orderOf g = 5 →\n          MooreGraph57.a0 g = 0 →\n            MooreGraph57.a1 G g = 500 →\n              have S₁ := MooreGraph57.dispSet G g 1;\n              have S₂ := MooreGraph57.dispSet G g 2;\n              have R := (S₁ ∪ S₂)ᶜ;\n              Disjoint S₁ S₂ ∧ S₁.card = 500 ∧ S₂.card = 500 ∧ R.card = 2250 ∧ MooreGraph57.edgesBetween G S₁ S₂ = 5000 ∧ (∀ u ∈ S₁, (G.neighborFinset u ∩ S₁).card = 2 ∧ (G.neighborFinset u ∩ S₂).card = 10 ∧ (G.neighborFinset u ∩ R).card = 45) ∧ (∀ u ∈ S₂, (G.neighborFinset u ∩ S₁).card = 10 ∧ (G.neighborFinset u ∩ S₂).card = 2 ∧ (G.neighborFinset u ∩ R).card = 45) ∧ ∀ u ∈ R, (G.neighborFinset u ∩ S₁).card = 10 ∧ (G.neighborFinset u ∩ S₂).card = 10 ∧ (G.neighborFinset u ∩ R).card = 37",
+      "statement_sha256": "83fda370123860b2ea2083a94904e433f108efe3f2baced15b2d6961d09aadb5"
+    },
+    {
+      "name": "MooreGraph57.moore57_regular_and_coloring_rigidity",
+      "statement": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj],\n  MooreGraph57.IsMoore57 G →\n    (∀ (H : Finset V), ∀ r ≤ 56, (∀ u ∈ H, (G.neighborFinset u ∩ H).card = r) → H.card ≤ MooreGraph57.nPSD r) ∧\n      (∀ (H : Finset V), (∀ u ∈ H, (G.neighborFinset u ∩ H).card = 56) → H.card ≤ 3192 ∧ (H.card = 3192 ↔ ∃ (v₀ : V), H = (insert v₀ (G.neighborFinset v₀))ᶜ)) ∧\n        (∀ (v₀ : V),\n            have H := (insert v₀ (G.neighborFinset v₀))ᶜ;\n            H.card = 3192 ∧ ∀ u ∈ H, (G.neighborFinset u ∩ H).card = 56) ∧\n          (∀ (X Y : Finset V), Disjoint X Y → MooreGraph57.IsCoclique G X → MooreGraph57.IsCoclique G Y → MooreGraph57.edgesBetween G X Y ≤ 4 * (X.card + Y.card)) ∧\n            (∀ (k : ℕ) (c : V → Fin k), (∀ (u v : V), G.Adj u v → c u ≠ c v) → 9 ≤ k) ∧\n              ∀ (c : V → Fin 9),\n                (∀ (u v : V), G.Adj u v → c u ≠ c v) →\n                  ∀ (I : Finset (Fin 9)),\n                    I.card = 7 →\n                      (∀ i ∈ I, {v : V | c v = i}.card = 400) →\n                        ∀ (j₁ j₂ : Fin 9),\n                          j₁ ∉ I →\n                            j₂ ∉ I →\n                              j₁ ≠ j₂ →\n                                have C₁ := {v : V | c v = j₁};\n                                have C₂ := {v : V | c v = j₂};\n                                C₁.card = 225 ∧ C₂.card = 225 ∧ MooreGraph57.edgesBetween G C₁ C₂ = 225 ∧ (∀ u ∈ C₁, (G.neighborFinset u ∩ C₂).card = 1) ∧ ∀ w ∈ C₂, (G.neighborFinset w ∩ C₁).card = 1",
+      "statement_sha256": "9ccedc75b74590c951b0a2b43489e40df05144eafeb4427b5908aa93e851833e"
+    },
+    {
+      "name": "MooreGraph57.moore57_spectral_and_hoffman_rigidity",
+      "statement": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj], MooreGraph57.IsMoore57 G → Fintype.card V = 3250 ∧ G.edgeFinset.card = 92625 ∧ MooreGraph57.E57 V + MooreGraph57.E7 G + MooreGraph57.Em8 G = 1 ∧ (MooreGraph57.E57 V).trace = 1 ∧ (MooreGraph57.E7 G).trace = 1729 ∧ (MooreGraph57.Em8 G).trace = 1520 ∧ ((MooreGraph57.IsZpIntegralMat 7 (MooreGraph57.E7 G) ∧ MooreGraph57.IsZpIntegralMat 7 (MooreGraph57.Em8 G)) ∧ (MooreGraph57.IsZpIntegralMat 11 (MooreGraph57.E7 G) ∧ MooreGraph57.IsZpIntegralMat 11 (MooreGraph57.Em8 G)) ∧ (MooreGraph57.IsZpIntegralMat 19 (MooreGraph57.E7 G) ∧ MooreGraph57.IsZpIntegralMat 19 (MooreGraph57.Em8 G)) ∧ (MooreGraph57.IsZpIntegralMat 13 (MooreGraph57.E7 G) ∧ ¬MooreGraph57.IsZpIntegralMat 13 (MooreGraph57.Em8 G)) ∧ (¬MooreGraph57.IsZpIntegralMat 2 (MooreGraph57.E7 G) ∧ MooreGraph57.IsZpIntegralMat 2 (MooreGraph57.Em8 G)) ∧ (¬MooreGraph57.IsZpIntegralMat 3 (MooreGraph57.E7 G) ∧ ¬MooreGraph57.IsZpIntegralMat 3 (MooreGraph57.Em8 G)) ∧ ¬MooreGraph57.IsZpIntegralMat 5 (MooreGraph57.E7 G) ∧ ¬MooreGraph57.IsZpIntegralMat 5 (MooreGraph57.Em8 G)) ∧ (∀ (g : G ≃g G), MooreGraph57.a0 g = 0 → MooreGraph57.a1 G g = 65 → (MooreGraph57.permMatrix g * MooreGraph57.Em8 G).trace = -1) ∧ (∀ (C : Finset V), MooreGraph57.IsCoclique G C → C.card ≤ 400) ∧ (∀ (C : Finset V), MooreGraph57.IsCoclique G C → C.card = 400 → ∀ v ∉ C, (G.neighborFinset v ∩ C).card = 8) ∧ ∀ (C : Finset V), MooreGraph57.IsCoclique G C → (∀ v ∉ C, (G.neighborFinset v ∩ C).card = 8) → C.card = 400",
+      "statement_sha256": "77eb0e61c323b0a4da81ec5f7c88aa2b872a7a35f73f2e68e8e8910f4a06ceaf"
+    },
+    {
+      "name": "MooreGraph57.moore57_subgraph_and_packing_bounds",
+      "statement": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj], MooreGraph57.IsMoore57 G → (∀ (S : Finset V), (SimpleGraph.induce (↑S) G).IsAcyclic → S.card ≤ 499) ∧ (∀ (X Y : Finset V), MooreGraph57.IsCoclique G X → MooreGraph57.IsCoclique G Y → X.card + Y.card ≤ 800) ∧ (∀ (X Y : Finset V), Disjoint X Y → MooreGraph57.IsCoclique G X → MooreGraph57.IsCoclique G Y → X.card + Y.card = 800 → X.card = 400 ∧ Y.card = 400 ∧ MooreGraph57.edgesBetween G X Y = 3200 ∧ (∀ x ∈ X, (G.neighborFinset x ∩ Y).card = 8) ∧ ∀ y ∈ Y, (G.neighborFinset y ∩ X).card = 8) ∧ (∀ (X Y : Finset V), Disjoint X Y → MooreGraph57.IsCoclique G X → MooreGraph57.IsCoclique G Y → X.card ≤ Y.card → X.card + Y.card = 799 → X.card = 399 ∧ Y.card = 400 ∧ MooreGraph57.edgesBetween G X Y = 3192) ∧ ∀ (t : ℕ) (C : Fin t → Finset V), (Pairwise fun (i j : Fin t) => Disjoint (C i) (C j)) → (∀ (i : Fin t), MooreGraph57.IsCoclique G (C i)) → (∀ (i : Fin t), (C i).card = 400) → t ≤ 7",
+      "statement_sha256": "1e1466220b074c6d50aba6f45a725e19fec22bd68d0d1d6c1235cce9c05903cf",
+      "statement_typed": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj], MooreGraph57.IsMoore57 G → (∀ (S : Finset V), (SimpleGraph.induce (↑S : Set V) G).IsAcyclic → S.card ≤ 499) ∧ (∀ (X Y : Finset V), MooreGraph57.IsCoclique G X → MooreGraph57.IsCoclique G Y → X.card + Y.card ≤ 800) ∧ (∀ (X Y : Finset V), Disjoint X Y → MooreGraph57.IsCoclique G X → MooreGraph57.IsCoclique G Y → X.card + Y.card = 800 → X.card = 400 ∧ Y.card = 400 ∧ MooreGraph57.edgesBetween G X Y = 3200 ∧ (∀ x ∈ X, (G.neighborFinset x ∩ Y).card = 8) ∧ ∀ y ∈ Y, (G.neighborFinset y ∩ X).card = 8) ∧ (∀ (X Y : Finset V), Disjoint X Y → MooreGraph57.IsCoclique G X → MooreGraph57.IsCoclique G Y → X.card ≤ Y.card → X.card + Y.card = 799 → X.card = 399 ∧ Y.card = 400 ∧ MooreGraph57.edgesBetween G X Y = 3192) ∧ ∀ (t : ℕ) (C : Fin t → Finset V), (Pairwise fun (i j : Fin t) => Disjoint (C i) (C j)) → (∀ (i : Fin t), MooreGraph57.IsCoclique G (C i)) → (∀ (i : Fin t), (C i).card = 400) → t ≤ 7"
+    },
+    {
+      "name": "MooreGraph57.no_half_fiber_bipartition_exists",
+      "statement": "∀ {q : ℕ}, 4 ≤ q → Even q → ∀ (B : Finset (Fin q)), B.card = q / 2 → ¬∃ (M : MooreGraph57.Depth2MatchingSystem q), ∀ (x y : Fin q), (∀ (a : Fin q), (M.P x y) a ∈ B ↔ a ∈ B) ∨ ∀ (a : Fin q), (M.P x y) a ∈ B ↔ a ∉ B",
+      "statement_sha256": "1c0fc742a791f638938abd8eeb77c5aad58f6c82d9c2b72696c9608b3a291893",
+      "statement_typed": "∀ {q : ℕ}, 4 ≤ q → Even q → ∀ (B : Finset (Fin q)), B.card = q / 2 → ¬∃ (M : MooreGraph57.Depth2MatchingSystem q), ∀ (x y : Fin q), (∀ (a : Fin q), (M.P x y : Fin q → Fin q) a ∈ B ↔ a ∈ B) ∨ ∀ (a : Fin q), (M.P x y : Fin q → Fin q) a ∈ B ↔ a ∉ B"
+    },
+    {
+      "name": "MooreGraph57.no_wreath_matching_exists_of_not_isPerfect",
+      "statement": "∀ {q r : ℕ}, 3 ≤ q → 1 ≤ r → ∀ {G : Type u_1} [inst : Group G] [inst_1 : Fintype G] [inst_2 : DecidableEq G], ¬Group.IsPerfect G → ∀ (block : Fin q → G), MooreGraph57.IsBalancedPartition block r → ¬∃ (M : MooreGraph57.Depth2MatchingSystem q), ∀ (x y : Fin q), MooreGraph57.InWreathProduct block (M.P x y)",
+      "statement_sha256": "8a22aa995cb67bb790fe4acab959edbf9d8c72ca707e45338936d523bebdff57"
+    },
+    {
+      "name": "MooreGraph57.nonregular_S3_sign_ambiguity",
+      "statement": "∃ (σ₁ : Equiv.Perm (Fin 3)) (σ₂ : Equiv.Perm (Fin 3)), σ₁ 0 = 1 ∧ σ₂ 0 = 1 ∧ Equiv.Perm.sign σ₁ = -1 ∧ Equiv.Perm.sign σ₂ = 1",
+      "statement_sha256": "1352ba0d0736b15c6654c619068e78d5dac8e377efd4dbf845cb55e0ca673056",
+      "statement_typed": "∃ (σ₁ : Equiv.Perm (Fin 3)) (σ₂ : Equiv.Perm (Fin 3)), (σ₁ : Fin 3 → Fin 3) 0 = 1 ∧ (σ₂ : Fin 3 → Fin 3) 0 = 1 ∧ (Equiv.Perm.sign : Equiv.Perm (Fin 3) → ℤˣ) σ₁ = -1 ∧ (Equiv.Perm.sign : Equiv.Perm (Fin 3) → ℤˣ) σ₂ = 1"
+    },
+    {
+      "name": "MooreGraph57.not_isPerfect_of_dvd_56",
+      "statement": "∀ {G : Type u_1} [inst : Group G] [inst_1 : Fintype G], Fintype.card G ∣ 56 → 2 ≤ Fintype.card G → ¬Group.IsPerfect G",
+      "statement_sha256": "3283220c3fca8fcd348fb94b3d1059d837e42bec69c7cf15467b000caaddb3e9"
+    },
+    {
+      "cast_targets": [
+        "Int.cast : ℤ → ZMod p",
+        "Int.cast : ℤ → ℚ",
+        "Nat.cast : ℕ → ℚ"
+      ],
+      "name": "MooreGraph57.prime_order_brauer_trace_rank",
+      "statement": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (σ : Equiv.Perm V) {p : ℕ} [hp : Fact (Nat.Prime p)], σ ^ p = 1 → ∀ (E : Matrix V V ℚ), E * E = E → (∀ (u v : V), E (σ u) (σ v) = E u v) → ∀ (D : ℕ), 0 < D → ¬p ∣ D → ∀ (N : Matrix V V ℤ), (∀ (u v : V), ↑D * E u v = ↑(N u v)) → (MooreGraph57.permMat σ * E).trace = ↑(Matrix.of fun (u v : { x : V // σ x = x }) => ↑(N ↑u ↑v)).rank",
+      "statement_sha256": "b8b614ebcee5e42d76d5189f1e246075995cc91eaac17f3a5570dd8d11938558",
+      "statement_typed": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (σ : Equiv.Perm V) {p : ℕ} [hp : Fact (Nat.Prime p)], σ ^ p = 1 → ∀ (E : Matrix V V ℚ), E * E = E → (∀ (u v : V), E ((σ : V → V) u) ((σ : V → V) v) = E u v) → ∀ (D : ℕ), 0 < D → ¬p ∣ D → ∀ (N : Matrix V V ℤ), (∀ (u v : V), (↑D : ℚ) * E u v = (↑(N u v) : ℚ)) → (MooreGraph57.permMat σ * E).trace = (↑((Matrix.of : ({ x : V // (σ : V → V) x = x } → { x : V // (σ : V → V) x = x } → ZMod p) → Matrix { x : V // (σ : V → V) x = x } { x : V // (σ : V → V) x = x } (ZMod p)) fun (u v : { x : V // (σ : V → V) x = x }) => (↑(N (↑u : V) (↑v : V)) : ZMod p)).rank : ℚ)"
+    },
+    {
+      "name": "MooreGraph57.semiprime_19_displacement_census",
+      "statement": "(∀ (p q : ℕ) (px py pg : ℕ × ℕ × ℕ), MooreGraph57.cyclicSemiprimeAdmissible p q px py pg → p = 5 ∧ q = 3 ∨ p = 7 ∧ q = 5 ∨ p = 11 ∧ q = 5) ∧ (∃ (S15_24 : Finset ((ℕ × ℕ × ℕ) × (ℕ × ℕ × ℕ) × ℕ × ℕ × ℕ)) (S15_17 : Finset ((ℕ × ℕ × ℕ) × (ℕ × ℕ × ℕ) × ℕ × ℕ × ℕ)), S15_24.card = 24 ∧ S15_17.card = 17 ∧ (∀ (t : (ℕ × ℕ × ℕ) × (ℕ × ℕ × ℕ) × ℕ × ℕ × ℕ), MooreGraph57.cyclicSemiprimeAdmissible 5 3 t.1 t.2.1 t.2.2 ↔ t ∈ S15_24) ∧ ∀ (t : (ℕ × ℕ × ℕ) × (ℕ × ℕ × ℕ) × ℕ × ℕ × ℕ), MooreGraph57.cyclicSemiprimeAdmissible 5 3 t.1 t.2.1 t.2.2 ∧ t.2.2.2.1 ≤ 500 ↔ t ∈ S15_17) ∧ (∀ (px py pg : ℕ × ℕ × ℕ), MooreGraph57.cyclicSemiprimeAdmissible 7 5 px py pg ↔ px = (16, 147, 15) ∧ py = (50, 175, 175) ∧ pg = (1, 42, 0)) ∧ (∀ (px py pg : ℕ × ℕ × ℕ), MooreGraph57.cyclicSemiprimeAdmissible 11 5 px py pg ↔ px = (5, 55, 5) ∧ py = (5, 385, 5) ∧ pg = (5, 55, 5)) ∧ (∀ (p q : ℕ) (px py : ℕ × ℕ × ℕ), MooreGraph57.frobeniusSemiprimeAdmissible p q px py → p = 7 ∧ q = 3 ∨ p = 13 ∧ q = 3 ∨ p = 11 ∧ q = 5 ∨ p = 19 ∧ q = 3) ∧ (∃ (SF21 : Finset ((ℕ × ℕ × ℕ) × ℕ × ℕ × ℕ)), SF21.card = 6 ∧ ∀ (t : (ℕ × ℕ × ℕ) × ℕ × ℕ × ℕ), MooreGraph57.frobeniusSemiprimeAdmissible 7 3 t.1 t.2 ↔ t ∈ SF21) ∧ (∀ (px py : ℕ × ℕ × ℕ), MooreGraph57.frobeniusSemiprimeAdmissible 13 3 px py ↔ px = (0, 65, 0) ∧ py = (10, 0, 15)) ∧ (∃ (SF55 : Finset ((ℕ × ℕ × ℕ) × ℕ × ℕ × ℕ)), SF55.card = 19 ∧ ∀ (t : (ℕ × ℕ × ℕ) × ℕ × ℕ × ℕ), MooreGraph57.frobeniusSemiprimeAdmissible 11 5 t.1 t.2 ↔ t ∈ SF55) ∧ ∀ (px py : ℕ × ℕ × ℕ), MooreGraph57.frobeniusSemiprimeAdmissible 19 3 px py ↔ px = (1, 57, 0) ∧ py = (10, 0, 15)",
+      "statement_sha256": "a297e4d0c761c1d49b08832449594b958c33fbc1c07f2643847523f80e2d5f5e"
+    },
+    {
+      "name": "MooreGraph57.terwilliger_400_primal_barrier_witnesses",
+      "statement": "(1 + 0 + 399 = 400 ∧ (∀ (w : Fin 4 → ℚ), 0 ≤ (w 0 + w 1 + 399 * w 3) ^ 2) ∧ 0 ≤ 399 / 3192 * (1 - 6 / 55 - 392 / 440) ∧ 0 ≤ 399 / 3192 * (1 - 6 / 55 + 392 / 385)) ∧ (0 + 8 + 392 = 400 ∧ (∀ (w : Fin 4 → ℚ), 0 ≤ (w 0 + 8 * w 2 + 392 * w 3) ^ 2) ∧ (∀ (z : Fin 2 → ℚ), 0 ≤ 7 / 57 * z 0 * z 0 + 2 * (-56 / 57) * z 0 * z 1 + 392 / 3192 * (56 + 56 * 7 - 384) * z 1 * z 1) ∧ 0 ≤ 392 / 3192 * (1 - 7 / 55 - 384 / 440) ∧ 0 ≤ 392 / 3192 * (1 - 7 / 55 + 384 / 385)) ∧ (1 + 0 + 0 + 7 + 392 = 400 ∧ (∀ (w : Fin 6 → ℚ), 0 ≤ (w 0 + w 1 + 7 * w 4 + 392 * w 5) ^ 2) ∧ (∀ (z : Fin 2 → ℚ), 0 ≤ 49 / 8 * (z 0 - 8 * z 1) ^ 2) ∧ 0 ≤ 1 + -6 / 2970 * 378 + -1 / 55 * 6 + -1 / 55 * 7 ∧ 0 ≤ 1 + -54 / 2970 * 378 + 55 / 55 * 6 + -1 / 55 * 7 ∧ 0 ≤ 1 + -54 / 2970 * 378 + -1 / 55 * 6 + 55 / 55 * 7 ∧ 0 ≤ 1 + 9 / 2970 * 378 + -1 / 55 * 6 + -1 / 55 * 7) ∧ 0 + 0 + 8 + 8 + 384 = 400 ∧ (∀ (w : Fin 6 → ℚ), 0 ≤ (w 0 + 8 * w 3 + 8 * w 4 + 384 * w 5) ^ 2) ∧ (∀ (z : Fin 2 → ℚ), 0 ≤ 48 / 7 * (z 0 - 8 * z 1) ^ 2) ∧ 0 ≤ 1 + -6 / 2970 * 369 + -1 / 55 * 7 + -1 / 55 * 7 ∧ 0 ≤ 1 + -54 / 2970 * 369 + 55 / 55 * 7 + -1 / 55 * 7 ∧ 0 ≤ 1 + -54 / 2970 * 369 + -1 / 55 * 7 + 55 / 55 * 7 ∧ 0 ≤ 1 + 9 / 2970 * 369 + -1 / 55 * 7 + -1 / 55 * 7",
+      "statement_sha256": "abd4e36687f34397a0faa09e0a12ea855703f989a2e8fbdad96d195e19befa4a"
+    },
+    {
+      "name": "MooreGraph57.terwilliger_bordered_psd_trace_le_400",
+      "statement": "∀ {V : Type u_1} [inst : Fintype V] [DecidableEq V] {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj], MooreGraph57.IsMoore57 G → ∀ (X : Matrix V V ℚ), (∀ (w : V → ℚ), 0 ≤ w ⬝ᵥ X.mulVec w) → (∀ (u v : V), G.Adj u v → X u v = 0) → X.trace ^ 2 ≤ ∑ u : V, ∑ v : V, X u v → X.trace ≤ 400",
+      "statement_sha256": "647568794d3430c6bb9fb9dd8ffd38aa5e9f7a02908c816c420b055688da5389"
+    },
+    {
+      "name": "MooreGraph57.vertexSubconstituent_scheme_structure_identities",
+      "statement": "∑ t : Fin 4, MooreGraph57.vertexSchemeVal t = 3192 ∧ ∑ h : Fin 4, MooreGraph57.vertexSchemeMult h = 3192 ∧ (∀ (i j t : Fin 4), 0 ≤ MooreGraph57.vertexSchemePijk i j t ∧ MooreGraph57.vertexSchemePijk i j t = MooreGraph57.vertexSchemePijk j i t ∧ ∑ h : Fin 4, MooreGraph57.vertexSchemeMult h * MooreGraph57.vertexSchemeP h i * MooreGraph57.vertexSchemeP h j * MooreGraph57.vertexSchemeP h t = 3192 * MooreGraph57.vertexSchemeVal t * MooreGraph57.vertexSchemePijk i j t) ∧ (∀ (h i j : Fin 4), MooreGraph57.vertexSchemeP h i * MooreGraph57.vertexSchemeP h j = ∑ t : Fin 4, MooreGraph57.vertexSchemePijk i j t * MooreGraph57.vertexSchemeP h t) ∧ ∀ (i j : Fin 4), ∑ t : Fin 4, MooreGraph57.vertexSchemePijk i j t * MooreGraph57.vertexSchemeVal t = MooreGraph57.vertexSchemeVal i * MooreGraph57.vertexSchemeVal j",
+      "statement_sha256": "e5e22245937f543354af204054c93db3928ea05a47b393d3fd697736874cfd00"
+    }
+  ]
+}

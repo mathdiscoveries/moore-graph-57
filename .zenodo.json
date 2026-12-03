@@ -1,0 +1,67 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "title": "Structural, Spectral, Imprimitivity, and Automorphism Obstructions for a Moore Graph of Degree 57",
+  "description": "Lean 4 + Mathlib formalization exposing 33 compared theorems (33/35 = 94.3% exact: 21 unconditional — 11 binder-bearing with separate non-vacuity witnesses and 10 closed — including exact Krein evaluations (0, 0, 35/18), all 189 structure-constant equations [64 vertex, 125 edge], 189 eigenmatrix homomorphism equations, 41 valency-sum equations, all 10,320 principal minors and full quadratic-form PSD of the 0..343 4-cell compressed spectral scan, and the complete 19-semiprime displacement census across all 15 cyclic C_{pq} and 4 non-abelian Frobenius F_{pq} over {3, 5, 7, 11, 13, 19}; plus 12 for any degree-57 Moore graph, if one exists — equivalently, conditional on the negation of the registered open problem Moore57Nonexistence) across 265 public declarations covering spectral idempotents, pure-Z prime-order Brauer trace-rank, wreath-product and half-fiber imprimitivity no-go theorems, exact gauge stabilizer, subgraph and 9-coloring rigidity, edge-subconstituent and bordered-PSD <= 400 bounds with rational block-PSD/Krein checks, and automorphism obstructions including 343 nmid |Aut(Gamma)| (zero sorry, zero native_decide, standard axioms only). Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "theorem proving",
+    "Moore graph",
+    "strongly regular graphs",
+    "spectral graph theory",
+    "automorphism groups",
+    "wreath products"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/moore-graph-57",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "10.1147/rd.45.0497",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "arXiv:2606.29183",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "arXiv:2210.09577",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.3390/axioms15050332",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "arXiv:2610.04815",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.1090/S0002-9939-1953-0058985-2",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.2307/2031829",
+      "relation": "references",
+      "resource_type": "publication-article"
+    }
+  ],
+  "notes": "Unrefereed. Generated and checked by AI systems."
+}
