@@ -6,9 +6,9 @@
       "path": "MooreGraph57/fidelity.json",
       "source_sha256": "fc43ce5087759283acc204d1ef5bc4c10ca5ba487c7e597b56db58f749aa9c00",
       "source_lines": 661,
-      "reader_sha256": "47bd0d3b89c9db7d4a6c3984dd8f55040e7452fb72e0d78b9fc517fcbce9c9f2",
-      "reader_lines": 611,
-      "summary": "13 internal workflow fields removed"
+      "reader_sha256": "82db6b5840db692978a9d0833500419da53d104976cb8b120d8498aef2f60094",
+      "reader_lines": 608,
+      "summary": "16 internal workflow fields removed"
     },
     {
       "path": "MooreGraph57/receipt.json",

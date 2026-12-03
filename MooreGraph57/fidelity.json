@@ -5,10 +5,8 @@
   "sources_sha256": "8cb1febf90ac4fc0d02533722b486b02a777b926603a760cb85a58d5da64aefd",
   "auditors": [
     {
-      "effort": "xhigh",
       "verdict": "PASS",
-      "blocking_reds": 0,
-      "locked_sandbox": true
+      "blocking_reds": 0
     }
   ],
   "scope": "33 of the 35 claims in the canonical claim ledger (94.3%) are stated exactly in Lean 4 and proved in the kernel, across 265 public declarations: 21 unconditional theorems (11 binder-bearing, each with a separate non-vacuity witness, and 10 closed statements) and 12 theorems about any degree-57 Moore graph, conditional on the negation of the registered open problem Moore57Nonexistence, each with a kernel-checked receipt that its hypothesis is equivalent to that negation.",
@@ -19,8 +17,7 @@
       "lean_def": "MooreGraph57.Moore57Nonexistence",
       "source_quote": "Does there exist a diameter-2 Moore graph of degree $57$ (equivalently, a strongly regular graph $\\operatorname{srg}(3250, 57, 0, 1)$)?",
       "lean_statement_sha256": "4378766c6e02f17e1f65add1f0f52633449714356f626741343f7d7b487a5026",
-      "open_citation": "Hoffman and Singleton (1960), IBM J. Res. Dev. 4(5), 497-504; Dalfó (2019), Linear Algebra Appl. 569, 1-14; Faber and Keegan (2022), arXiv:2210.09577v6 ('Existence of a Moore graph of degree 57 is still open').",
-      "blind_rendering": "The proposition (a definition, not a proved theorem) that there is no finite type W (in Type, universe 0) with a simple graph H on W and decidable adjacency such that IsMoore57 H. No theorem in the packet proves, refutes or mentions it."
+      "open_citation": "Hoffman and Singleton (1960), IBM J. Res. Dev. 4(5), 497-504; Dalfó (2019), Linear Algebra Appl. 569, 1-14; Faber and Keegan (2022), arXiv:2210.09577v6 ('Existence of a Moore graph of degree 57 is still open')."
     }
   ],
   "claims": [
