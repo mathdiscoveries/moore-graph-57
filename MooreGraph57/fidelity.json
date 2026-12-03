@@ -3,7 +3,6 @@
   "target": "MooreGraph57",
   "spec_module": "Challenge",
   "sources_sha256": "8cb1febf90ac4fc0d02533722b486b02a777b926603a760cb85a58d5da64aefd",
-  "claims_md_sha256": "b2b2e7aa703a033e56cc65383f76ba9a77caa9a948f37b86b2185c29475e8fd7",
   "auditors": [
     {
       "effort": "xhigh",
@@ -32,7 +31,6 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
-      "notes": "Exact: over every finite vertex type with decidable adjacency, IsMooreGraph H d with 2 <= d gives d in {2, 3, 7, 57}. The hypothesis 2 <= d excludes the K1 and K2 cases that IsMooreGraph admits at d = 0, 1, so the prose restriction to diameter-2 Moore graphs is faithful.",
       "lean_statement_sha256": "3c0cbaad7d0f9ecc4fe81e6def13ca527fb9e8794450d7295c6a2945816e9d28",
       "nonvacuous_witness": "MooreGraph57.Sanity.nonvac_hoffman_singleton_degree"
     },
@@ -43,7 +41,6 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
-      "notes": "Exact: for IsMooreGraph G k and an edge v0 ~ v1, the Lean statement produces the two fiber bijections with Fin (k - 1), the coordinate map with both adjacencies, and a Depth2MatchingSystem (k - 1) whose matching M.P x y encodes adjacency between coord x a and coord y b for x != y. The prose states the k = 1 (K2, Fin 0) degenerate case honestly; k = 0 is vacuous because no edge exists.",
       "lean_statement_sha256": "e1e2616dc0836235074e025119b5ce5d33e779aec90c04b08b987a632139c65a",
       "nonvacuous_witness": "MooreGraph57.Sanity.nonvac_exists_depth2MatchingSystem_of_isMooreGraph"
     },
@@ -54,7 +51,6 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
-      "notes": "Exact closed arithmetic: the three factorizations and gcd(750, 975) = 75 as natural-number equalities.",
       "lean_statement_sha256": "65d8d758b539a36d3e04b064a93e071e8e0bbd9244fb00ff9c4422337504c34d",
       "nonvacuous_witness": ""
     },
@@ -65,7 +61,6 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
-      "notes": "Exact: an explicit graph on Fin 10 with IsMooreGraph G 3 (the Petersen graph, unique up to isomorphism), automorphisms of exact order 3 and 5, the stated idempotents with E^2 = E, failure of Z_p-integrality, the a0/a1 values and the traces -1. All coefficients match the prose.",
       "lean_statement_sha256": "e7bb9a19bdb14f166193710bcb64f5f05ae73081501ff3d8e42405248f063dbc",
       "nonvacuous_witness": ""
     },
@@ -86,7 +81,6 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
-      "notes": "Exact: arbitrary IsMooreGraph G d (low-degree K1/K2 cases stated in the prose), any automorphism g and step k with g^(2k) u != u on dispSet G g k; every vertex of the set has exactly 2 neighbours inside it.",
       "lean_statement_sha256": "3ba79684b003b264156c110ec6765a3c574ff7a2b427209ac0ecb4fe6d0c1dd0",
       "nonvacuous_witness": "MooreGraph57.Sanity.nonvac_dispSet_two_regular"
     },
@@ -97,7 +91,6 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
-      "notes": "Exact: the four (p, q) pairs are encoded by their multipliers r mod p of multiplicative order q (7: 2, 4; 13: 3, 9; 19: 7, 11; 11: 3, 4, 5, 9), each checked to have order q. With x^p = 1 and y x y^-1 = x^r, Fix y is disjoint from dispSet G x k for every k. Arbitrary IsMooreGraph G d, as the prose states.",
       "lean_statement_sha256": "74b8eb077f401f16226d8579853e76b389e0fcc80c4601eddaa7730f251588a5",
       "nonvacuous_witness": "MooreGraph57.Sanity.nonvac_frobenius_all_four_disjoint"
     },
@@ -108,7 +101,6 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
-      "notes": "Exact: the universally quantified rational identity in a2, a3, the primal sum 3584/9 and the three Krein inequalities, with coefficients matching the edge-scheme first eigenmatrix.",
       "lean_statement_sha256": "2faff88e907711bae3813244d276c09f48f7b0ab56f4ee95134cc3b823fdc9f8",
       "nonvacuous_witness": "MooreGraph57.Sanity.nonvac_edge_subconstituent_delsarte_farkas"
     },
@@ -119,7 +111,6 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
-      "notes": "Exact closed rational evaluation: the primal sum plus four Krein evaluations 0, 0, 0 and 35/18. The prose groups the two symmetric same-row/same-column constraints under its second 0, so the three zeros are all covered.",
       "lean_statement_sha256": "eb0ff49fa2d34a8ac55d07ec920fd68646700e9600d79ba143bef71e111510b0",
       "nonvacuous_witness": ""
     },
@@ -130,7 +121,6 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
-      "notes": "Exact and honestly scoped: the listed objective-400 sums, block quadratic-form nonnegativity and scalar Krein inequalities for both vertex-rooted and both edge-rooted branches. The prose states that no rooted moment matrix is assembled and no reconstruction theorem is proved.",
       "lean_statement_sha256": "abd4e36687f34397a0faa09e0a12ea855703f989a2e8fbdad96d195e19befa4a",
       "nonvacuous_witness": ""
     },
@@ -141,7 +131,6 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
-      "notes": "Exact: there are Finsets of sizes 24 and 17 characterizing c15SchurAdmissible and its intersection with a1(15) <= 500. An independent enumeration of the definition reproduces 24 and 17.",
       "lean_statement_sha256": "7480364c7bc78a74a6e166e461eda97b7385ec217819191a727e77032f0c1f14",
       "nonvacuous_witness": ""
     },
@@ -152,7 +141,6 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
-      "notes": "Exact: q >= 3, r >= 1, non-perfect finite group, balanced block partition of block size r; no Depth2MatchingSystem q has every matching inside the imprimitive wreath product.",
       "lean_statement_sha256": "8a22aa995cb67bb790fe4acab959edbf9d8c72ca707e45338936d523bebdff57",
       "nonvacuous_witness": "MooreGraph57.Sanity.nonvac_no_wreath_matching_exists_of_not_isPerfect"
     },
@@ -163,7 +151,6 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
-      "notes": "Exact: every finite group with order dividing 56 and order at least 2 is not perfect.",
       "lean_statement_sha256": "3283220c3fca8fcd348fb94b3d1059d837e42bec69c7cf15467b000caaddb3e9",
       "nonvacuous_witness": "MooreGraph57.Sanity.nonvac_not_isPerfect_of_dvd_56"
     },
@@ -174,7 +161,6 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": true,
-      "notes": "Exact: finite G with |G| dividing 56 and |G| >= 2, balanced partition Fin 56 -> G of block size 56/|G| (exact natural division because |G| divides 56); no Depth2MatchingSystem 56 lies in the wreath product. The 28 nontrivial groups of order dividing 56 (1 + 2 + 1 + 5 + 2 + 4 + 13 by order) are all covered by the universal quantifier.",
       "lean_statement_sha256": "4fe463cd29d290190aaf50eec60a80b4bd5d9baf0356aa819f2ce263e5e68aa2",
       "nonvacuous_witness": "MooreGraph57.Sanity.nonvac_moore57_no_wreath_exists_dvd_56"
     },
@@ -185,7 +171,6 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
-      "notes": "Exact: even q >= 4, |B| = q/2 (exact because q is even); no Depth2MatchingSystem q has every matching preserving or swapping {B, complement of B}.",
       "lean_statement_sha256": "1c0fc742a791f638938abd8eeb77c5aad58f6c82d9c2b72696c9608b3a291893",
       "nonvacuous_witness": "MooreGraph57.Sanity.nonvac_no_half_fiber_bipartition_exists"
     },
@@ -196,7 +181,6 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
-      "notes": "Exact closed witness: two permutations of Fin 3 sending 0 to 1 with signs -1 and +1.",
       "lean_statement_sha256": "1352ba0d0736b15c6654c619068e78d5dac8e377efd4dbf845cb55e0ca673056",
       "nonvacuous_witness": ""
     },
@@ -207,7 +191,6 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
-      "notes": "Exact: q >= 4, z0 != z1; gaugeAct preserves IsSymmDerangementFamily, the anchor-preservation iff matches the fix-or-swap condition in both factors, and the stabilizer set has cardinality 2 ((q - 2)!)^2.",
       "lean_statement_sha256": "8374d5e0de0bdd9595cf228fc6f041bf65dd96116fba3d6a248c6e788bcc9b9d",
       "nonvacuous_witness": "MooreGraph57.Sanity.nonvac_gauge_action_stabilizer_exact"
     },
@@ -218,7 +201,6 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
-      "notes": "Exact and honestly scoped: certifies the supplied 3-class arrays (sums 3192, nonnegativity and symmetry of all p_ij^t, 64 structure-constant identities, 64 homomorphism identities, 16 valency-sum identities). The prose says derivation from graph incidence is separate.",
       "lean_statement_sha256": "e5e22245937f543354af204054c93db3928ea05a47b393d3fd697736874cfd00",
       "nonvacuous_witness": ""
     },
@@ -229,7 +211,6 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
-      "notes": "Exact and honestly scoped: certifies the supplied 4-class arrays (sums 3136, 125 structure-constant identities, 125 homomorphism identities, 25 valency-sum identities). The prose says derivation from graph incidence is separate.",
       "lean_statement_sha256": "b7bac1f5774b9751e3fada838b3df720e4d0988020afe3fff258d091397d2509",
       "nonvacuous_witness": ""
     },
@@ -240,7 +221,6 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": true,
-      "notes": "Exact and honestly scoped: the four parts (sizes, symmetry and row sums for all integer t; all 344 x 2 x 15 principal minors nonnegative for t : Fin 344; full rational PSD for t : Fin 344; strict failure with explicit vectors on 344..399) match the prose. The quotient entries are supplied, as the prose states.",
       "lean_statement_sha256": "00ff28cc20de094aa2312f71d3894fcb5ae41ec34ac158e1075322ab55fa8a60",
       "nonvacuous_witness": ""
     },
@@ -251,7 +231,6 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": true,
-      "notes": "Exact. The Lean statement is a conjunction of nine parts: every cyclicSemiprimeAdmissible (p, q) lies in {(5, 3), (7, 5), (11, 5)} (over all p, q, stronger than the 15 listed groups); C_15 has exactly 24 profiles and 17 with a1(g) <= 500 (field t.2.2.2.1 is a1(g)); C_35 and C_55 have the stated unique profiles; every frobeniusSemiprimeAdmissible (p, q) lies in the four Frobenius pairs; F_21 has 6, F_39 the unique ((0, 65, 0), (10, 0, 15)), F_55 has 19, F_57 the unique ((1, 57, 0), (10, 0, 15)). An independent transcription of the six definitions reproduces every count and unique tuple. The profile and fixed-subgraph predicates are supplied as definitions; their derivation from a degree-57 Moore graph is scoped as a separate step in the prose.",
       "lean_statement_sha256": "a297e4d0c761c1d49b08832449594b958c33fbc1c07f2643847523f80e2d5f5e",
       "nonvacuous_witness": ""
     },
@@ -262,7 +241,6 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
-      "notes": "Hypothesized on IsMoore57 G; holds for every degree-57 Moore graph if one exists. Its leading-binder existential is proved equivalent to the negation of Moore57Nonexistence, so it is neither vacuous nor known to be non-vacuous. Statement matches: 3250 vertices, 92625 edges, the idempotent decomposition and traces 1, 1729, 1520, the Z_p-integrality pattern, tr(P_g E_-8) = -1 for a0 = 0, a1 = 65, and the Hoffman coclique bound 400 with its equality characterization.",
       "lean_statement_sha256": "77eb0e61c323b0a4da81ec5f7c88aa2b872a7a35f73f2e68e8e8910f4a06ceaf",
       "nonvacuous_witness": "",
       "nonvacuity_class": "conditional-on-open-problem",
@@ -276,7 +254,6 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": true,
-      "notes": "Hypothesized on IsMoore57 G; holds for every degree-57 Moore graph if one exists. Its leading-binder existential is proved equivalent to the negation of Moore57Nonexistence, so it is neither vacuous nor known to be non-vacuous. Statement matches: neighbourhood faithfulness, the order-7 star-centre and trace conclusions with a1 = 7 a0 + 35, no element of order 49, order-49 subgroups fix exactly 2 vertices, no subgroup of order 343, and 343 does not divide |Aut G| (Nat.card of a finite group, so the true order).",
       "lean_statement_sha256": "73e6255ac654113294a373caa7ab2bc530c33c67245a40f580484c06ef468008",
       "nonvacuous_witness": "",
       "nonvacuity_class": "conditional-on-open-problem",
@@ -290,7 +267,6 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
-      "notes": "Hypothesized on IsMoore57 G; holds for every degree-57 Moore graph if one exists. Its leading-binder existential is proved equivalent to the negation of Moore57Nonexistence, so it is neither vacuous nor known to be non-vacuous. Statement matches: odd-order a1 <= 500 and the order-5, a0 = 0, a1 = 500 equitable partition with sizes 500, 500, 2250, 5000 cross edges and the stated quotient matrix.",
       "lean_statement_sha256": "83fda370123860b2ea2083a94904e433f108efe3f2baced15b2d6961d09aadb5",
       "nonvacuous_witness": "",
       "nonvacuity_class": "conditional-on-open-problem",
@@ -304,7 +280,6 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
-      "notes": "Hypothesized on IsMoore57 G; holds for every degree-57 Moore graph if one exists. Its leading-binder existential is proved equivalent to the negation of Moore57Nonexistence, so it is neither vacuous nor known to be non-vacuous. Statement matches: order-3 pinning (10, 0), order-5 a0 in {0, 5, 50}, the commuting C_15 conclusions, no order-3 element centralizing a subgroup of order 25, and no commuting order-5/order-13 pair.",
       "lean_statement_sha256": "96bbbdef7c766daca9b5c21bf6673a57ece63910e21243c64251d6af65c056a5",
       "nonvacuous_witness": "",
       "nonvacuity_class": "conditional-on-open-problem",
@@ -318,7 +293,6 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": true,
-      "notes": "Hypothesized on IsMoore57 G; holds for every degree-57 Moore graph if one exists. Its leading-binder existential is proved equivalent to the negation of Moore57Nonexistence, so it is neither vacuous nor known to be non-vacuous. Statement matches: for every edge u ~ v, every coclique inside the edge subconstituent R_uv has at most 398 vertices.",
       "lean_statement_sha256": "bd504a4cd312f3a990afdec79d27f127aa7b562b2cc5b9794e9fd1cfe69a83ba",
       "nonvacuous_witness": "",
       "nonvacuity_class": "conditional-on-open-problem",
@@ -332,7 +306,6 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
-      "notes": "Hypothesized on IsMoore57 G; holds for every degree-57 Moore graph if one exists. Its leading-binder existential is proved equivalent to the negation of Moore57Nonexistence, so it is neither vacuous nor known to be non-vacuous. Statement matches: every coclique avoiding v0 and its neighbourhood (the second neighbourhood, by diameter 2) has at most 399 vertices.",
       "lean_statement_sha256": "f07c5fad4596ac42761ab3b84077e7626eb2c2b8183fe4a79fe0e8c54269f328",
       "nonvacuous_witness": "",
       "nonvacuity_class": "conditional-on-open-problem",
@@ -346,7 +319,6 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": true,
-      "notes": "Hypothesized on IsMoore57 G; holds for every degree-57 Moore graph if one exists. Its leading-binder existential is proved equivalent to the negation of Moore57Nonexistence, so it is neither vacuous nor known to be non-vacuous. Statement matches and is slightly more general: PSD is stated as nonnegativity of the quadratic form without a symmetry hypothesis, X vanishes on edges, (tr X)^2 <= sum of entries, conclusion tr X <= 400.",
       "lean_statement_sha256": "647568794d3430c6bb9fb9dd8ffd38aa5e9f7a02908c816c420b055688da5389",
       "nonvacuous_witness": "",
       "nonvacuity_class": "conditional-on-open-problem",
@@ -360,7 +332,6 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
-      "notes": "Hypothesized on IsMoore57 G; holds for every degree-57 Moore graph if one exists. Its leading-binder existential is proved equivalent to the negation of Moore57Nonexistence, so it is neither vacuous nor known to be non-vacuous. Statement matches: R_uv has 3136 vertices and is induced 55-regular; a 400-coclique avoiding u and v meets (F_u, F_v, R_uv) in (8, 8, 384) with the stated 48 x 48 incidence counts.",
       "lean_statement_sha256": "484e1fcdd12195b69b8471b0882c506e3e239a5067d7c308c46118bed106d1fd",
       "nonvacuous_witness": "",
       "nonvacuity_class": "conditional-on-open-problem",
@@ -374,7 +345,6 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
-      "notes": "Hypothesized on IsMoore57 G; holds for every degree-57 Moore graph if one exists. Its leading-binder existential is proved equivalent to the negation of Moore57Nonexistence, so it is neither vacuous nor known to be non-vacuous. Statement matches: induced forests <= 499, coclique pairs <= 800 with the 800 and 799 pinnings and edge counts, and at most 7 pairwise disjoint 400-cocliques.",
       "lean_statement_sha256": "1e1466220b074c6d50aba6f45a725e19fec22bd68d0d1d6c1235cce9c05903cf",
       "nonvacuous_witness": "",
       "nonvacuity_class": "conditional-on-open-problem",
@@ -388,7 +358,6 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
-      "notes": "Hypothesized on IsMoore57 G; holds for every degree-57 Moore graph if one exists. Its leading-binder existential is proved equivalent to the negation of Moore57Nonexistence, so it is neither vacuous nor known to be non-vacuous. Statement matches: the 343 intersection bound and, at equality, |X| = |Y| = 57, |W| = 2793, the projective-plane incidence counts, equitability with Q_343 and the anti-flag bijection. Isomorphism with PG(2, 7) is not claimed (E2).",
       "lean_statement_sha256": "8dcc7c67f6a18d6e2eed738d418e06f54a4f8a504337fd6c2f1a5a8040497da8",
       "nonvacuous_witness": "",
       "nonvacuity_class": "conditional-on-open-problem",
@@ -402,7 +371,6 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
-      "notes": "Hypothesized on IsMoore57 G; holds for every degree-57 Moore graph if one exists. Its leading-binder existential is proved equivalent to the negation of Moore57Nonexistence, so it is neither vacuous nor known to be non-vacuous. Statement matches: induced r-regular bound nPSD r, the 3192 bound with equality exactly at second neighbourhoods, e(X, Y) <= 4 (|X| + |Y|), chromatic number >= 9 and the 9-colouring rigidity (225, 225, perfect matching).",
       "lean_statement_sha256": "9ccedc75b74590c951b0a2b43489e40df05144eafeb4427b5908aa93e851833e",
       "nonvacuous_witness": "",
       "nonvacuity_class": "conditional-on-open-problem",
@@ -416,7 +384,6 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
-      "notes": "Hypothesized on IsMoore57 G; holds for every degree-57 Moore graph if one exists. Its leading-binder existential is proved equivalent to the negation of Moore57Nonexistence, so it is neither vacuous nor known to be non-vacuous. Statement matches: around any v0, no choice of 28-subsets of the 57 depth-2 fibers is preserved or swapped by every cross-fiber adjacency.",
       "lean_statement_sha256": "0f18d2bdc4319d597aa65d0286dad3570da8c48b7bbc11072ad70d2309acfd3d",
       "nonvacuous_witness": "",
       "nonvacuity_class": "conditional-on-open-problem",
@@ -431,8 +398,7 @@
       "counts_as_lean": false,
       "is_main": false,
       "outside_lean_class": "external_literature_not_in_mathlib",
-      "outside_lean_barrier": "Mathlib (v4.35.0) has no Krull-Schmidt theory for p-permutation Z_p P-lattices and no Brauer quotient M(P) construction (Broue; Bouc; Thevenaz), so the general p^k (k >= 2) Brauer-quotient lattice theorem cannot be stated or proved from library foundations; the prime-order case is proved as C05.",
-      "notes": "Correctly excluded from the Lean count; the prose distinguishes the proved prime-order case from the prime-power generalization."
+      "outside_lean_barrier": "Mathlib (v4.35.0) has no Krull-Schmidt theory for p-permutation Z_p P-lattices and no Brauer quotient M(P) construction (Broue; Bouc; Thevenaz), so the general p^k (k >= 2) Brauer-quotient lattice theorem cannot be stated or proved from library foundations; the prime-order case is proved as C05."
     },
     {
       "id": "E2",
@@ -442,8 +408,7 @@
       "counts_as_lean": false,
       "is_main": false,
       "outside_lean_class": "external_literature_not_in_mathlib",
-      "outside_lean_barrier": "Mathlib (v4.35.0) has no classification or uniqueness theorem for finite projective planes of order 7 (Pierce 1953; Hall 1953-1954), so the isomorphism of the order-7 plane (X, Y) with PG(2, 7) cannot be derived; all incidence axioms, Q_343 equitability and the 2793 anti-flag bijection are proved as C31.",
-      "notes": "Correctly excluded from the Lean count; C31 stops at the incidence axioms and does not claim the PG(2, 7) isomorphism."
+      "outside_lean_barrier": "Mathlib (v4.35.0) has no classification or uniqueness theorem for finite projective planes of order 7 (Pierce 1953; Hall 1953-1954), so the isomorphism of the order-7 plane (X, Y) with PG(2, 7) cannot be derived; all incidence axioms, Q_343 equitability and the 2793 anti-flag bijection are proved as C31."
     }
   ],
   "footgun_signoffs": [
