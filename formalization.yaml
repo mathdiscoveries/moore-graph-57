@@ -75,9 +75,9 @@ sources:
     id: "https://www.mathnet.ru/eng/timm232"
     type: paper
     location: "Proc. Steklov Inst. Math. 267, Suppl. 1 (2009), S149-S163; zbMATH 5621460"
-    relationship: background
+    relationship: independently-proves
     author_endorsement: not-contacted
-    note: "Classical automorphism-order analysis of a degree-57 Moore graph."
+    note: "Classical automorphism-order analysis of a degree-57 Moore graph (order-7, 49, and 343 obstructions independently proved in moore57_automorphism_order7_49_343)."
   - title: "Search for properties of the missing Moore graph"
     authors:
       - "Martin Mačaj"
@@ -85,9 +85,9 @@ sources:
     id: "https://zbmath.org/5689452"
     type: paper
     location: "Linear Algebra Appl. 432(9) (2010), 2381-2398; zbMATH 5689452"
-    relationship: background
+    relationship: independently-proves
     author_endorsement: not-contacted
-    note: "Establishes the classical upper bound |Aut(Gamma)| <= 375 for odd-order automorphism groups."
+    note: "Establishes the classical upper bound |Aut(Gamma)| <= 375 and prime-power obstructions for odd-order automorphism groups (order-7, 49, and 343 obstructions independently proved in moore57_automorphism_order7_49_343)."
   - title: "A survey on the missing Moore graph"
     authors:
       - "Cristina Dalfó"
