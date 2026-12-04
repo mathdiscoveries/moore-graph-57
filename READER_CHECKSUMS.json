@@ -4,9 +4,9 @@
   "files": [
     {
       "path": "MooreGraph57/fidelity.json",
-      "source_sha256": "fc43ce5087759283acc204d1ef5bc4c10ca5ba487c7e597b56db58f749aa9c00",
+      "source_sha256": "7476de30fff931b9f382fcb8e331e2f0011d2b7db1a1d801b639fa65424302d0",
       "source_lines": 661,
-      "reader_sha256": "8af3cd594d2b6abaa7bd4d6557522c70927c4e22cb40546c1c2873cbf09a422a",
+      "reader_sha256": "2e80d15d52b52b0dff0acc0fe3e6f02ea1c07421a247105fec287108a0d977a5",
       "reader_lines": 608,
       "summary": "17 internal workflow fields removed"
     },
