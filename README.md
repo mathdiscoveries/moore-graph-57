@@ -66,4 +66,18 @@ lake build MooreGraph57 Challenge Solution MooreGraph57.Sanity MooreGraph57.Veri
 
 See `formalization.yaml` and `MooreGraph57/BARRIERS.md` for full scope, sources, and barrier boundaries.
 
+## Prior Work and Antecedents
+
+- **Alan J. Hoffman and Robert R. Singleton**, *"On Moore graphs with diameters 2 and 3"* (`doi:10.1147/rd.45.0497`) — Proves that every diameter-2 Moore graph of degree d >= 2 has d in {2, 3, 7, 57} and leaves d = 57 open; independently proved in Lean via hoffman_singleton_degree.
+- **Yuta Ishida**, *"No involutions in the missing Moore graph"* (`https://arxiv.org/abs/2606.29183`) — Establishes the prime-order Brauer trace-rank identity for strongly regular graphs and applies it to odd-order automorphisms of a degree-57 Moore graph; the prime-order trace-rank identity and order-7 spectral traces are independently proved via pure-Z...
+- **Willem H. Haemers**, *"Interlacing eigenvalues and graphs"* (Haemers1995-LAA-226-593) — Classical eigenvalue interlacing and Hoffman-Delsarte coclique bounds referenced in the spectral and subgraph rigidity analysis.
+- **Aleksandr A. Makhnev and Dmitrii V. Paduchikh**, *"On the automorphism group of the Aschbacher graph"* (`https://www.mathnet.ru/eng/timm232`) — Classical automorphism-order analysis of a degree-57 Moore graph (order-7, 49, and 343 obstructions independently proved in moore57_automorphism_order7_49_343).
+- **Martin Mačaj and Jozef Širáň**, *"Search for properties of the missing Moore graph"* (`https://zbmath.org/5689452`) — Establishes the classical upper bound |Aut(Gamma)| <= 375 and prime-power obstructions for odd-order automorphism groups (order-7, 49, and 343 obstructions independently proved in moore57_automorphism_order7_49_343).
+- **Cristina Dalfó**, *"A survey on the missing Moore graph"* (`https://zbmath.org/7060500`) — Surveys distance-regularity, 400-cocliques, and structural properties of a degree-57 Moore graph.
+- **Vance Faber and John Keegan**, *"Existence of a Moore graph of degree 57 is still open"* (`https://arxiv.org/abs/2210.09577`) — Confirms that the existence of a degree-57 Moore graph remains open.
+- **Derek H. Smith and Roberto Montemanni**, *"The Moore Graph of Diameter 2 and Degree 57 via Cyclic Derangements"* (`doi:10.3390/axioms15050332`) — Rules out cyclic C_56 derangement constructions for depth-2 cross-branch matchings; generalized in this package to all non-perfect wreath products S_r wr G and all 28 nontrivial groups of order m >= 2 dividing 56.
+- **Paul Stankovski Wagner**, *"Less is Moore"* (`https://arxiv.org/abs/2610.04815`) — Develops radius-2 cross-fiber matching CSP search and symmetry reduction; motivates the exact post-F_1-normalization gauge stabilizer 2((q-2)!)^2 proved here.
+- **W. A. Pierce**, *"The impossibility of Fano's configuration in a projective plane with eight points per line"* (`doi:10.1090/S0002-9939-1953-0058985-2`) — Classical exclusion of Fano subplanes in projective planes of order 7, cited as part of the Pierce-Hall uniqueness barrier (E2) for PG(2, 7).
+- **Marshall Hall**, *"Uniqueness of the Projective Plane with 57 Points"* (`doi:10.2307/2031829`) — Classical uniqueness of the projective plane PG(2, 7) of order 7, cited as part of the Pierce-Hall uniqueness barrier (E2).
+
 Note: Checksums printed in the paper or companion dossier identify the audited source files; `READER_CHECKSUMS.json` maps each modified file to the reader copy supplied here.
