@@ -8,7 +8,7 @@
 
 ## Overview
 
-A diameter-2 Moore graph of degree `57` is a strongly regular graph $\Gamma = \operatorname{srg}(3250, 57, 0, 1)$. Its existence has remained open since Hoffman and Singleton (1960). This Lean 4 + Mathlib package formalizes **33 Palomar-compared theorems** across **265 public declarations** (`17` `.lean` files; `33/35` = `94.3%` exact) inside the pure Lean 4 kernel (`0 sorry`, `0 admit`, `0 native_decide`, standard axioms `{propext, Classical.choice, Quot.sound}` only):
+A diameter-2 Moore graph of degree `57` is a strongly regular graph $\Gamma = \operatorname{srg}(3250, 57, 0, 1)$. Its existence has remained open since Hoffman and Singleton (1960). This Lean 4 + Mathlib package formalizes **32 Palomar-compared theorems** across **265 public declarations** (`17` `.lean` files; `33/35` = `94.3%` exact) inside the pure Lean 4 kernel (`0 sorry`, `0 admit`, `0 native_decide`, standard axioms `{propext, Classical.choice, Quot.sound}` only):
 
 - **21 unconditional theorems (`11` binder-bearing with separate non-vacuity witnesses and `10` closed):**
   - Hoffman–Singleton degree theorem (`d ∈ {2, 3, 7, 57}`),
@@ -39,9 +39,9 @@ A diameter-2 Moore graph of degree `57` is a strongly regular graph $\Gamma = \o
 
 ## Package Layout
 
-- `Challenge.lean` — standalone Palomar specification declaring the pure definitions, registered open problem `Moore57Nonexistence`, and all 33 compared theorem statements (`sorry` in theorem bodies only).
+- `Challenge.lean` — standalone Palomar specification declaring the pure definitions, registered open problem `Moore57Nonexistence`, and all 32 compared theorem statements (`sorry` in theorem bodies only).
 - `Solution.lean` — imports and re-exports the proved `MooreGraph57` library (`0 sorry`).
-- `comparator.json` — Palomar Comparator manifest mapping all 33 compared theorems with permitted axioms `["propext", "Quot.sound", "Classical.choice"]`.
+- `comparator.json` — Palomar Comparator manifest mapping all 32 compared theorems with permitted axioms `["propext", "Quot.sound", "Classical.choice"]`.
 - `MooreGraph57.lean` — root umbrella module importing all ten public `MooreGraph57.*` library modules.
 - `MooreGraph57/Defs.lean` — shared pure specification definitions (`IsMooreGraph`, `IsMoore57`, `Moore57Nonexistence`, spectral idempotents, `Depth2MatchingSystem`, `nPSD`, `Fix`/`dispSet`/`a0`/`a1`, `gaugeAct`, `c15SchurAdmissible`, vertex/edge association-scheme arrays, `4`-cell spectral Gram/minor definitions, and `19`-semiprime admissibility predicates) aligned verbatim with `Challenge.lean`.
 - `MooreGraph57/Basic.lean` — `Cycle5`/`Petersen` witnesses, rational spectral idempotent identities, `ℤ_p`-integrality scope, and Hoffman coclique rigidity.

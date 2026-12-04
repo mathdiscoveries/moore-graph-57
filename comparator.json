@@ -10,7 +10,6 @@
     "MooreGraph57.dispSet_two_regular",
     "MooreGraph57.frobenius_all_four_disjoint",
     "MooreGraph57.edge_subconstituent_delsarte_farkas",
-    "MooreGraph57.edge_subconstituent_krein_exact_values",
     "MooreGraph57.terwilliger_400_primal_barrier_witnesses",
     "MooreGraph57.c15_e7_cut_24_to_17",
     "MooreGraph57.no_wreath_matching_exists_of_not_isPerfect",

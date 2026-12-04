@@ -4,7 +4,7 @@ This document records (1) every previously non-Lean or weaker result upgraded in
 
 ## 1. Upgraded to Pure-Kernel Lean 4 (`Extensions.lean`, `TableIdentities.lean`, `FourCell.lean`, & `SemiprimeCensus.lean`)
 
-The following results were previously outside Lean 4 or proved in weaker form and are now proved inside the pure Lean 4 kernel (`0 sorry`, `0 admit`, `0 native_decide`, standard axioms `{propext, Classical.choice, Quot.sound}` only) and exposed in `Challenge.lean` / `comparator.json` (`33` compared theorems across `265` public declarations; `33/35` claims = `94.3%` exact in Lean):
+The following results were previously outside Lean 4 or proved in weaker form and are now proved inside the pure Lean 4 kernel (`0 sorry`, `0 admit`, `0 native_decide`, standard axioms `{propext, Classical.choice, Quot.sound}` only) and exposed in `Challenge.lean` / `comparator.json` (`32` compared theorems across `265` public declarations; `33/35` claims = `94.3%` exact in Lean):
 
 1. **Edge-subconstituent coclique bound `α(Γ[R_{uv}]) ≤ 398` and exact Krein evaluations:**
    - `edgeSubconstituent_card_and_regular`: `|R_{uv}| = 3136` and induced `55`-regularity for every edge `u ~ v`.

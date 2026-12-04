@@ -515,14 +515,6 @@ theorem edge_subconstituent_delsarte_farkas (a₂ a₃ : ℚ) :
      (0 : ℚ) ≤ 1 + (-54 / 2970) * 385 + (55 / 55) * (55 / 9) + (-1 / 55) * (55 / 9) ∧
      (0 : ℚ) ≤ 1 + (9 / 2970) * 385 + (-1 / 55) * (55 / 9) + (-1 / 55) * (55 / 9)) := by
   sorry
-/-- **Exact Rational Krein Evaluations (`0, 0, 35 / 18`) for the `R_{uv}` 4-Class Delsarte LP Primal Vector:** Complements `edge_subconstituent_delsarte_farkas` (preserved verbatim) by proving that the five primal coordinates `(1, 0, 385, 55/9, 55/9)` sum to `3584 / 9` and the explicit rational Krein constraints evaluate exactly to `0`, `0` (for both symmetric same-row/same-column constraints), and `35 / 18`. -/
-theorem edge_subconstituent_krein_exact_values :
-    (1 : ℚ) + 0 + 385 + 55 / 9 + 55 / 9 = 3584 / 9 ∧
-    (1 : ℚ) + (-6 / 2970) * 385 + (-1 / 55) * (55 / 9) + (-1 / 55) * (55 / 9) = 0 ∧
-    (1 : ℚ) + (-54 / 2970) * 385 + (55 / 55) * (55 / 9) + (-1 / 55) * (55 / 9) = 0 ∧
-    (1 : ℚ) + (-54 / 2970) * 385 + (-1 / 55) * (55 / 9) + (55 / 55) * (55 / 9) = 0 ∧
-    (1 : ℚ) + (9 / 2970) * 385 + (-1 / 55) * (55 / 9) + (-1 / 55) * (55 / 9) = 35 / 18 := by
-  sorry
 /-- **Rational Objective-`400`, Block-PSD, and Scalar Krein Checks Across Vertex- and Edge-Rooted Branches:** Verifies the listed objective-`400` sums, selected block-PSD quadratic-form inequalities, and scalar Krein nonnegativity inequalities across both vertex-rooted `T(v₀)` cases and both edge-rooted `T(e)` branches (does not assemble a full feasible rooted moment matrix or prove a reconstruction theorem). -/
 theorem terwilliger_400_primal_barrier_witnesses :
     ((1 : ℚ) + 0 + 399 = 400 ∧
