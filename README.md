@@ -56,7 +56,7 @@ A diameter-2 Moore graph of degree `57` is a strongly regular graph $\Gamma = \o
 - `MooreGraph57/Sanity.lean` — ordinary `∃ …, True` non-vacuity witnesses for all 11 binder-bearing unconditional theorems, `L ↔ ¬ Moore57Nonexistence` receipts for all 12 `IsMoore57`-hypothesized theorems, and affirmative + negative tests for all 44 non-exempt definitions in `Challenge.lean` (`112` theorems total incl. `base_moore57_iff`).
 - `MooreGraph57/Verify.lean` — `#check @...` and `#print axioms ...` covering 100% (`265 / 265`) of public library declarations.
 - `MooreGraph57/BARRIERS.md` — honest accounting of upgrades, the two remaining genuine irreducible literature barriers (`E1`–`E2`; zero compute-scale barriers), and open hardening debt outside Lean.
-- `sources/claims.md` — canonical claim ledger scoped to exact checked quantifiers.
+- `https://mathdiscoveries.org/results/moore-graph-57` — companion write-up and canonical claim ledger scoped to exact checked quantifiers.
 
 ## Verification
 
