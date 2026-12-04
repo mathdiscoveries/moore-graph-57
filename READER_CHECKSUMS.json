@@ -14,9 +14,9 @@
       "path": "MooreGraph57/receipt.json",
       "source_sha256": "c56d5d8509d4f7d0f47a4aed6c281d3badda6165aea40dffc7a0b011c185c79f",
       "source_lines": 4993,
-      "reader_sha256": "aa93d5af935d11cd8bfb8818f69e6778b9d942156ce9d5c668f2063b236dbed2",
-      "reader_lines": 4977,
-      "summary": "13 internal workflow fields removed"
+      "reader_sha256": "e329b31898f6b5b223b34dfd81c411a9c2865f7b1f01a1db80d87ce433c0709b",
+      "reader_lines": 4975,
+      "summary": "15 internal workflow fields removed"
     },
     {
       "path": "README.md",
