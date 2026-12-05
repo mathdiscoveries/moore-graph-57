@@ -6,17 +6,17 @@
       "path": "MooreGraph57/fidelity.json",
       "source_sha256": "d37e2fb3b1e60d9d5f1aada67024954e0c7b25dcfd4e24bf968f520dfedb704c",
       "source_lines": 657,
-      "reader_sha256": "2d42e0e0976d64951fb119d7e8fd7284ff68f4a7a40d125b5ed2af75ebe6ed94",
-      "reader_lines": 597,
-      "summary": "18 internal workflow fields removed"
+      "reader_sha256": "276c974d79298bfd308640dd60ee925e47ea5f606519fd8618bbb1f69b657bfa",
+      "reader_lines": 587,
+      "summary": "standalone reader metadata export"
     },
     {
       "path": "MooreGraph57/receipt.json",
       "source_sha256": "d20f637a393f7f55f34b9909e91e6a57aa32b4c6df04a68ee0b3261545ba9dbb",
       "source_lines": 4962,
-      "reader_sha256": "a46688f9c2c2a886f48b06c832f6cc7bfee6298a9eed6dede5b474618b0e4d2b",
-      "reader_lines": 4944,
-      "summary": "15 internal workflow fields removed"
+      "reader_sha256": "64857fcf2b094121c5486cf8cfc4e25a0e7d95a87c2077eed9cfa3bd03cc961f",
+      "reader_lines": 4943,
+      "summary": "standalone reader metadata export"
     },
     {
       "path": "README.md",
