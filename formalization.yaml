@@ -173,8 +173,8 @@ fidelity:
 review:
   status: agent-reviewed
   reviewers:
-    - "AI review systems"
-  notes: "Checked via MooreGraph57/Verify.lean (zero sorry, zero native_decide, standard axioms only across 265 public declarations) and packaged with standalone Challenge.lean, Solution.lean, and comparator.json for Palomar Comparator verification (not yet submitted to Palomar). No human mathematician has yet refereed the proof."
+    - "AI systems (automated statement-fidelity review)"
+  notes: "Checked via MooreGraph57/Verify.lean (zero sorry, zero native_decide, standard axioms only across 265 public declarations) and packaged with standalone Challenge.lean, Solution.lean, and comparator.json for Palomar Comparator verification (not yet submitted to Palomar). A separate automated statement-fidelity review recorded in MooreGraph57/fidelity.json independently inspected the 33 formal Lean theorem statements and shared definitions separately from proof generation, comparing each formal statement against its informal mathematical statement and checking non-vacuity witnesses and domain/quantifier signoffs (verdict PASS, 0 blocking issues). No human mathematician has yet refereed the proof."
 
 alignment:
   namespace: "MooreGraph57"
