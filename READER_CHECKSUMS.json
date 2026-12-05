@@ -4,18 +4,18 @@
   "files": [
     {
       "path": "MooreGraph57/fidelity.json",
-      "source_sha256": "7476de30fff931b9f382fcb8e331e2f0011d2b7db1a1d801b639fa65424302d0",
-      "source_lines": 661,
-      "reader_sha256": "2e80d15d52b52b0dff0acc0fe3e6f02ea1c07421a247105fec287108a0d977a5",
-      "reader_lines": 608,
-      "summary": "17 internal workflow fields removed"
+      "source_sha256": "d37e2fb3b1e60d9d5f1aada67024954e0c7b25dcfd4e24bf968f520dfedb704c",
+      "source_lines": 657,
+      "reader_sha256": "2d42e0e0976d64951fb119d7e8fd7284ff68f4a7a40d125b5ed2af75ebe6ed94",
+      "reader_lines": 597,
+      "summary": "18 internal workflow fields removed"
     },
     {
       "path": "MooreGraph57/receipt.json",
-      "source_sha256": "c56d5d8509d4f7d0f47a4aed6c281d3badda6165aea40dffc7a0b011c185c79f",
-      "source_lines": 4993,
-      "reader_sha256": "e329b31898f6b5b223b34dfd81c411a9c2865f7b1f01a1db80d87ce433c0709b",
-      "reader_lines": 4975,
+      "source_sha256": "d20f637a393f7f55f34b9909e91e6a57aa32b4c6df04a68ee0b3261545ba9dbb",
+      "source_lines": 4962,
+      "reader_sha256": "a46688f9c2c2a886f48b06c832f6cc7bfee6298a9eed6dede5b474618b0e4d2b",
+      "reader_lines": 4944,
       "summary": "15 internal workflow fields removed"
     },
     {

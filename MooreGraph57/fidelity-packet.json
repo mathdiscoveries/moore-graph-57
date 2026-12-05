@@ -561,14 +561,6 @@
       "kind": "division_operator"
     },
     {
-      "declaration": "MooreGraph57.edge_subconstituent_krein_exact_values",
-      "details": [
-        "HDiv.hDiv",
-        "HDiv.hDiv at Rat"
-      ],
-      "kind": "division_operator"
-    },
-    {
       "declaration": "MooreGraph57.exists_depth2MatchingSystem_of_isMooreGraph",
       "details": [
         "HSub.hSub at Nat"
@@ -729,11 +721,6 @@
       "name": "MooreGraph57.edge_subconstituent_delsarte_farkas",
       "statement": "∀ (a₂ a₃ : ℚ), 1 + a₂ + a₃ = 3584 / 9 - 385 * (1 - a₂ / 495 - a₃ / 55) - 110 / 9 * (1 - a₂ / 55 + 27 * a₃ / 55) ∧ 1 + 385 + 55 / 9 + 55 / 9 = 3584 / 9 ∧ 0 ≤ 1 + -6 / 2970 * 385 + -1 / 55 * (55 / 9) + -1 / 55 * (55 / 9) ∧ 0 ≤ 1 + -54 / 2970 * 385 + 55 / 55 * (55 / 9) + -1 / 55 * (55 / 9) ∧ 0 ≤ 1 + 9 / 2970 * 385 + -1 / 55 * (55 / 9) + -1 / 55 * (55 / 9)",
       "statement_sha256": "2faff88e907711bae3813244d276c09f48f7b0ab56f4ee95134cc3b823fdc9f8"
-    },
-    {
-      "name": "MooreGraph57.edge_subconstituent_krein_exact_values",
-      "statement": "1 + 0 + 385 + 55 / 9 + 55 / 9 = 3584 / 9 ∧ 1 + -6 / 2970 * 385 + -1 / 55 * (55 / 9) + -1 / 55 * (55 / 9) = 0 ∧ 1 + -54 / 2970 * 385 + 55 / 55 * (55 / 9) + -1 / 55 * (55 / 9) = 0 ∧ 1 + -54 / 2970 * 385 + -1 / 55 * (55 / 9) + 55 / 55 * (55 / 9) = 0 ∧ 1 + 9 / 2970 * 385 + -1 / 55 * (55 / 9) + -1 / 55 * (55 / 9) = 35 / 18",
-      "statement_sha256": "eb0ff49fa2d34a8ac55d07ec920fd68646700e9600d79ba143bef71e111510b0"
     },
     {
       "name": "MooreGraph57.exists_depth2MatchingSystem_of_isMooreGraph",
