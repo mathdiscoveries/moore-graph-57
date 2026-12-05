@@ -48,8 +48,10 @@ library (`MooreGraph57`):
    spectral decomposition `A = 57 E57 + 7 E7 - 8 Em8`, and exact traces `1, 1729, 1520`.
 3. **$\mathbb{Z}_p$-integrality scope:** proves exact denominator
    factorizations `750 = 2·3·5^3`, `975 = 3·5^2·13`, `3250 = 2·5^3·13`, characterizes
-   `IsZpIntegralMat p` for `E57, E7, Em8`, and proves concrete trace–rank failure witnesses
-   on `Petersen` (`p = 3` on `E1`, `p = 5` on `Em2`) and `IsMoore57` (`p = 13` on `Em8`).
+   `IsZpIntegralMat p` for `E57, E7, Em8`, proves concrete trace–rank failure witnesses
+   on `Petersen` (`p = 3` on `E1`, `p = 5` on `Em2`), and proves on `IsMoore57` the
+   conditional trace formula `tr(P_g E_{-8}) = -1` for any automorphism `g` with
+   `a_0(g) = 0` and `a_1(g) = 65` (leaving existence of such an automorphism open).
 4. **Pure-`ℚ` PSD quadratic forms & Hoffman–Delsarte spectral bounds:** proves
    `vᵀ E v = ‖E v‖² ≥ 0` with equality iff `E v = 0` directly over `ℚ` for every symmetric
    idempotent `E`, yielding exact subset inequalities for `E7` and `Em8`, Hoffman's coclique
@@ -899,9 +901,10 @@ theorem petersen_p5_counterexample :
     rw [hE, trace_permMatrix_lin, ha0, ha1]
     norm_num
 
-/-- Ishida (`arXiv:2606.29183v2` §5) $\Gamma$ witness at `p = 13`:
-if `g : G ≃g G` has `a_0 = 0` and `a_1 = 65`, then `tr(P_g E_{-8}) = -1 < 0`, confirming
-failure of naive trace–rank when `13 ∣ 975`. -/
+/-- Conditional trace formula on `IsMoore57 G` at `(a_0, a_1) = (0, 65)` (matching the
+`p = 13` profile of Ishida `arXiv:2606.29183v2` §5): for any automorphism `g : G ≃g G`
+satisfying `a_0(g) = 0` and `a_1(g) = 65`, `tr(P_g E_{-8}) = -1 < 0` (leaving the existence
+of such an automorphism open). -/
 theorem moore57_p13_trace_Em8_eq_neg_one [Fintype V] [DecidableEq V] {G : SimpleGraph V}
     [DecidableRel G.Adj] (hG : IsMoore57 G) (g : G ≃g G)
     (ha0 : (Finset.univ.filter (fun v => g v = v)).card = 0)

@@ -6,24 +6,24 @@
       "path": "MooreGraph57/fidelity.json",
       "source_sha256": "d37e2fb3b1e60d9d5f1aada67024954e0c7b25dcfd4e24bf968f520dfedb704c",
       "source_lines": 657,
-      "reader_sha256": "276c974d79298bfd308640dd60ee925e47ea5f606519fd8618bbb1f69b657bfa",
-      "reader_lines": 587,
-      "summary": "standalone reader metadata export"
+      "reader_sha256": "40c53aa2c9ebc0a1668d9e761ca2ac3c02f6fbf70f3b1e4c4c6a7fc5dc27ce6d",
+      "reader_lines": 588,
+      "summary": "standalone reader metadata export; shipped source digests recomputed"
     },
     {
       "path": "MooreGraph57/receipt.json",
-      "source_sha256": "d20f637a393f7f55f34b9909e91e6a57aa32b4c6df04a68ee0b3261545ba9dbb",
-      "source_lines": 4962,
-      "reader_sha256": "64857fcf2b094121c5486cf8cfc4e25a0e7d95a87c2077eed9cfa3bd03cc961f",
-      "reader_lines": 4943,
+      "source_sha256": "e53264836d3d40a6c25a9462d41d1c37bbc015604f13c0810242d20d9144ca79",
+      "source_lines": 4972,
+      "reader_sha256": "fca25b2cc3a954e67e4f3c1de09fc9f6898bfa36ab05b5f29889b4df8000bbe8",
+      "reader_lines": 4944,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "README.md",
-      "source_sha256": "5f2e83eeabf5c2132c7b7be4bd43122b9b8fd9d5565702c0923454fb31c0d766",
-      "source_lines": 81,
-      "reader_sha256": "f9cfa07686554865ccda440e9d143f1118f1ff44e92c2215a67ca0f961b61a20",
-      "reader_lines": 83,
+      "source_sha256": "99dab4aeb082d3c7ed8035482ac9c4a1400ddd8eebfb035690f24cdc4524168a",
+      "source_lines": 80,
+      "reader_sha256": "708ba2ce4b9a7c790c0fda5ff868ec06a1cf6e9e9c1b321fa5889d9bfa173082",
+      "reader_lines": 82,
       "summary": "reader checksum note added"
     }
   ]

@@ -4,14 +4,14 @@ This document records (1) every previously non-Lean or weaker result upgraded in
 
 ## 1. Upgraded to Pure-Kernel Lean 4 (`Extensions.lean`, `TableIdentities.lean`, `FourCell.lean`, & `SemiprimeCensus.lean`)
 
-The following results were previously outside Lean 4 or proved in weaker form and are now proved inside the pure Lean 4 kernel (`0 sorry`, `0 admit`, `0 native_decide`, standard axioms `{propext, Classical.choice, Quot.sound}` only) and exposed in `Challenge.lean` / `comparator.json` (`32` compared theorems across `265` public declarations; `33/35` claims = `94.3%` exact in Lean):
+The following results were previously outside Lean 4 or proved in weaker form and are now proved inside the pure Lean 4 kernel (`0 sorry`, `0 admit`, `0 native_decide`, standard axioms `{propext, Classical.choice, Quot.sound}` only) and exposed in `Challenge.lean` / `comparator.json` (`32` compared theorems across `265` public declarations; `32/34` = `94.1%` compared ledger claims exact in Lean, plus `1` separate library helper outside `comparator.json`):
 
 1. **Edge-subconstituent coclique bound `α(Γ[R_{uv}]) ≤ 398` and exact Krein evaluations:**
    - `edgeSubconstituent_card_and_regular`: `|R_{uv}| = 3136` and induced `55`-regularity for every edge `u ~ v`.
    - `coclique_edge_subconstituent_le_398`: `|C| ≤ 398` for every coclique `C ⊆ R_{uv}` via `A + 8 I ⪰ 0`.
    - `coclique_secondNeighborhood_le_399`: `|C| ≤ 399` for every coclique `C ⊆ Γ₂(v₀)`.
-   - `edge_subconstituent_delsarte_farkas`: exact rational `3584 / 9` 4-class Delsarte LP Farkas identity and Krein-nonnegative primal attainment.
-   - `edge_subconstituent_krein_exact_values`: complements `edge_subconstituent_delsarte_farkas` (preserved verbatim) by certifying that the five primal coordinates `(1, 0, 385, 55/9, 55/9)` sum to `3584 / 9` and the explicit rational Krein expressions evaluate exactly to `0`, `0` (for both symmetric same-row/same-column constraints), and `35 / 18`.
+   - `edge_subconstituent_delsarte_farkas` (compared in `comparator.json`): exact rational `3584 / 9` 4-class Delsarte LP Farkas identity and Krein nonnegativity inequalities.
+   - `edge_subconstituent_krein_exact_values` (separate library helper outside `comparator.json`): complements `edge_subconstituent_delsarte_farkas` by certifying that the five primal coordinates `(1, 0, 385, 55/9, 55/9)` sum to `3584 / 9` and the explicit rational Krein expressions evaluate exactly to `0`, `0` (for both symmetric same-row/same-column constraints), and `35 / 18`.
 2. **Bordered-PSD `≤ 400` bound, rational block-PSD/Krein checks, and `48 × 48` subgrid rigidity:**
    - `terwilliger_bordered_psd_trace_le_400`: symmetry-free `X.trace ≤ 400` for every bordered rational PSD moment matrix `X` vanishing on edges of `IsMoore57 G`.
    - `terwilliger_400_primal_barrier_witnesses`: verifies the listed rational objective-`400` sums, selected block-PSD quadratic-form inequalities, and scalar Krein nonnegativity inequalities across both vertex-rooted `T(v₀)` cases and both edge-rooted `T(e)` branches (does not assemble a full feasible rooted moment matrix or prove a reconstruction theorem; see Section 3).

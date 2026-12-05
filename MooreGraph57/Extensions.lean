@@ -27,8 +27,9 @@ diameter-2 Moore graph of degree `57` (`IsMoore57 G`):
      via `A + 8 I ⪰ 0`).
    - `coclique_secondNeighborhood_le_399`: `α(Γ₂(v₀)) ≤ 399`.
    - `edge_subconstituent_delsarte_farkas`: exact rational `3584 / 9` 4-class Delsarte LP
-     Farkas identity and Krein-nonnegative primal attainment.
-   - `edge_subconstituent_krein_exact_values`: exact rational Krein evaluations `(0, 0, 35 / 18)`
+     Farkas identity and Krein nonnegativity inequalities (compared in `comparator.json`).
+   - `edge_subconstituent_krein_exact_values`: separate library helper (outside
+     `comparator.json`) proving the exact rational Krein evaluations `(0, 0, 35 / 18)`
      (and symmetric `0`) together with the five-coordinate primal sum `3584 / 9`.
 2. **Bordered-PSD `≤ 400` Bound, Rational Block-PSD/Krein Checks, & `48 × 48` Subgrid Rigidity:**
    - `terwilliger_bordered_psd_trace_le_400`: unconditional `X.trace ≤ 400` for every
@@ -2186,9 +2187,10 @@ theorem moore57_no_per_fiber_half_bipartition_exists {V : Type*} [Fintype V] [De
 
 /-- **Spectral Idempotent Algebra, `ℤ_p`-Integrality Scope, & Hoffman Coclique Rigidity on `IsMoore57 G`:**
 Combines exact graph counts (`|V| = 3250, |E| = 92625`), spectral decomposition & traces
-(`1, 1729, 1520`), exact `ℤ_p`-integrality scope for `p ∈ {2, 3, 5, 7, 11, 13, 19}` plus the
-`p = 13` failure witness (`tr(P_g E_{-8}) = -1`), and Hoffman's coclique bound `|C| ≤ 400`
-with degree-`8` equality characterization. -/
+(`1, 1729, 1520`), exact `ℤ_p`-integrality scope for `p ∈ {2, 3, 5, 7, 11, 13, 19}`, the
+conditional trace formula `tr(P_g E_{-8}) = -1` for any automorphism `g` with `a_0(g) = 0`
+and `a_1(g) = 65` (leaving existence of such an automorphism open), and Hoffman's coclique
+bound `|C| ≤ 400` with degree-`8` equality characterization. -/
 theorem moore57_spectral_and_hoffman_rigidity {V : Type*} [Fintype V] [DecidableEq V]
     {G : SimpleGraph V} [DecidableRel G.Adj] (hG : IsMoore57 G) :
     Fintype.card V = 3250 ∧

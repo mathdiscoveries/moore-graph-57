@@ -2,7 +2,7 @@
   "schema_version": 2,
   "target": "MooreGraph57",
   "spec_module": "Challenge",
-  "sources_sha256": "8cb1febf90ac4fc0d02533722b486b02a777b926603a760cb85a58d5da64aefd",
+  "sources_sha256": "213494633e50661c56c4e33c56305913d2546093711957840a67afff8adfb732",
   "scope": "32 compared theorems in Challenge.lean/comparator.json: 20 unconditional theorems (11 binder-bearing, each with a separate non-vacuity witness, and 9 closed statements) and 12 theorems about any degree-57 Moore graph, conditional on the negation of the registered open problem Moore57Nonexistence, each with a kernel-checked receipt that its hypothesis is equivalent to that negation. 1 internal constant-arithmetic helper lemma (edge_subconstituent_krein_exact_values) is retained pure-kernel in the library outside comparator.json. The library has 265 public declarations. The claims listed in this file are 32 exact compared claims + 2 unformalized external literature barriers (E1, E2) = 34 ledger claims.",
   "external_hypotheses": [],
   "out_of_scope_note": "Two claims are outside Lean as external literature barriers: E1, the general prime-power Brauer-quotient lattice theorem (Krull-Schmidt for p-permutation lattices and Brauer quotients are not in Mathlib; the prime-order case is C05), and E2, uniqueness of the order-7 projective plane as PG(2, 7) (not in Mathlib; all incidence axioms are C31). No compute-scale barrier remains: the former barrier E3 is retired into C21 (19-semiprime census), with its 4-cell scan in C20. Open hardening debt: assembling a rooted Terwilliger moment matrix (C10); deriving from IsMoore57 G the supplied scheme arrays (C18, C19), the 4-cell quotient entries (C20), and the semiprime profile inputs of C21 (the p in {11, 13, 19} profiles, the fixed-edge pairings and orbit-counting bounds of the p = 5 and p = 7 profiles, the fixed-subgraph shape list, and the C_pq/F_pq character-orthogonality identities); and small auxiliary rational certificates checked outside Lean. Moore57Nonexistence itself is neither proved nor refuted.",
@@ -583,5 +583,6 @@
       "declaration": "MooreGraph57.vertexSchemeP",
       "justification": "The shipped formalization lines 273-277: the declaration has codomain ℤ and contains no binary subtraction. The minus signs are the negative ℤ entries -1, -55, -7 and -8 of the first eigenmatrix, written as integer literals."
     }
-  ]
+  ],
+  "shipped_source_files": 15
 }
