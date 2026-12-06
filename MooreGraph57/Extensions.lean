@@ -27,15 +27,15 @@ diameter-2 Moore graph of degree `57` (`IsMoore57 G`):
      via `A + 8 I ⪰ 0`).
    - `coclique_secondNeighborhood_le_399`: `α(Γ₂(v₀)) ≤ 399`.
    - `edge_subconstituent_delsarte_farkas`: exact rational `3584 / 9` 4-class Delsarte LP
-     Farkas identity and Krein nonnegativity inequalities (compared in `comparator.json`).
+     Farkas identity and Delsarte eigenvalue inequalities (compared in `comparator.json`).
    - `edge_subconstituent_krein_exact_values`: separate library helper (outside
-     `comparator.json`) proving the exact rational Krein evaluations `(0, 0, 35 / 18)`
+     `comparator.json`) proving the exact rational Delsarte eigenvalue evaluations `(0, 0, 35 / 18)`
      (and symmetric `0`) together with the five-coordinate primal sum `3584 / 9`.
-2. **Bordered-PSD `≤ 400` Bound, Rational Block-PSD/Krein Checks, & `48 × 48` Subgrid Rigidity:**
+2. **Bordered-PSD `≤ 400` Bound, Rational Block-PSD / Delsarte Eigenvalue Checks, & `48 × 48` Subgrid Rigidity:**
    - `terwilliger_bordered_psd_trace_le_400`: unconditional `X.trace ≤ 400` for every
      bordered rational PSD moment matrix `X` vanishing on edges of `G`.
    - `terwilliger_400_primal_barrier_witnesses`: exact rational objective-`400` sums,
-     block-PSD quadratic-form inequalities, and scalar Krein nonnegativity checks across both
+     block-PSD quadratic-form inequalities, and scalar Delsarte eigenvalue checks across both
      vertex-rooted and both edge-rooted branches (assembly into a full feasible rooted moment
      matrix is not formalized).
    - `edge_disjoint_400_coclique_48x48_rigidity`: every `400`-coclique disjoint from an edge
@@ -245,7 +245,7 @@ theorem coclique_secondNeighborhood_le_399 {V : Type*} [Fintype V] [DecidableEq 
 
 /-- **Standalone 4-Class Delsarte LP Farkas Certificate on `R_{uv}` (`3584 / 9 = 398 + 2/9`):**
 Exact rational Farkas identity with dual weights `7/9` on `495 E_7` and `2/9` on `55 E_{-1}`,
-together with exact primal Krein-nonnegative attainment at `(1, 0, 385, 55/9, 55/9)`. -/
+together with primal Delsarte eigenvalue inequalities at `(1, 0, 385, 55/9, 55/9)`. -/
 theorem edge_subconstituent_delsarte_farkas (a₂ a₃ : ℚ) :
     1 + a₂ + a₃ = (3584 / 9 : ℚ) -
       385 * (1 - a₂ / 495 - a₃ / 55) - (110 / 9) * (1 - a₂ / 55 + 27 * a₃ / 55) ∧
@@ -255,10 +255,10 @@ theorem edge_subconstituent_delsarte_farkas (a₂ a₃ : ℚ) :
      (0 : ℚ) ≤ 1 + (9 / 2970) * 385 + (-1 / 55) * (55 / 9) + (-1 / 55) * (55 / 9)) := by
   refine ⟨by ring, ?_, ?_, ?_, ?_⟩ <;> norm_num
 
-/-- **Exact Rational Krein Evaluations (`0, 0, 35 / 18`) for the `R_{uv}` 4-Class Delsarte LP Primal Vector:**
+/-- **Exact Rational Delsarte Eigenvalue Evaluations (`0, 0, 35 / 18`) for the `R_{uv}` 4-Class Delsarte LP Primal Vector:**
 Complements `edge_subconstituent_delsarte_farkas` (preserved verbatim) by proving that the
 five primal coordinates `(1, 0, 385, 55/9, 55/9)` sum to `3584 / 9` and the explicit rational
-Krein constraints evaluate exactly to `0`, `0` (for both symmetric same-row/same-column
+Delsarte eigenvalue constraints evaluate exactly to `0`, `0` (for both symmetric same-row/same-column
 constraints), and `35 / 18`. -/
 theorem edge_subconstituent_krein_exact_values :
     (1 : ℚ) + 0 + 385 + 55 / 9 + 55 / 9 = 3584 / 9 ∧
@@ -333,9 +333,9 @@ theorem terwilliger_bordered_psd_trace_le_400 {V : Type*} [Fintype V] [Decidable
   rw [hE_expand] at hsum_nonneg
   linarith [sq_nonneg (X.trace - 400)]
 
-/-- **Rational Objective-`400`, Block-PSD, and Scalar Krein Checks Across Vertex- and Edge-Rooted Branches:**
+/-- **Rational Objective-`400`, Block-PSD, and Scalar Delsarte Eigenvalue Checks Across Vertex- and Edge-Rooted Branches:**
 Verifies the listed objective-`400` sums, selected block-PSD quadratic-form inequalities, and
-scalar Krein nonnegativity inequalities across all four branches (does not assemble a full
+scalar Delsarte eigenvalue inequalities across all four branches (does not assemble a full
 feasible rooted moment matrix or prove a reconstruction theorem):
 1. Vertex-rooted `T(v₀)` Case A (`v₀ ∈ S`: sizes `(1, 0, 399)`, `a = (1, 6, 0, 392)`).
 2. Vertex-rooted `T(v₀)` Case B (`v₀ ∉ S`: sizes `(0, 8, 392)`, `a = (1, 7, 0, 384)`).
