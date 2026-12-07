@@ -54,7 +54,7 @@ sources:
     note: "Proves that every diameter-2 Moore graph of degree d >= 2 has d in {2, 3, 7, 57} and leaves d = 57 open; independently proved in Lean via hoffman_singleton_degree."
   - title: "No involutions in the missing Moore graph"
     authors:
-      - "Yuta Ishida"
+      - "Yawara Ishida"
     id: "https://arxiv.org/abs/2606.29183"
     type: paper
     location: "arXiv:2606.29183v2 (2026)"
