@@ -2,7 +2,7 @@
   "schema_version": 2,
   "target": "MooreGraph57",
   "spec_module": "Challenge",
-  "sources_sha256": "23c9267fad32f3c8d64ddb9e2389d85dc0e31b4808f608de3c7288870a679097",
+  "sources_sha256": "c0cabd4ebf198b6d5b2d32b3f5f1c78e898a7956bb6e368d87bc5884ec4c0e65",
   "scope": "32 compared theorems in Challenge.lean/comparator.json: 20 unconditional theorems (11 binder-bearing, each with a separate non-vacuity witness, and 9 closed statements) and 12 theorems about any degree-57 Moore graph, conditional on the negation of the registered open problem Moore57Nonexistence, each with a kernel-checked receipt that its hypothesis is equivalent to that negation. 1 internal constant-arithmetic helper lemma (edge_subconstituent_krein_exact_values) is retained pure-kernel in the library outside comparator.json. The library has 265 public declarations. The claims listed in this file are 32 exact compared claims + 2 unformalized external literature barriers (E1, E2) = 34 ledger claims.",
   "external_hypotheses": [],
   "out_of_scope_note": "Two claims are outside Lean as external literature barriers: E1, the general prime-power Brauer-quotient lattice theorem (Krull-Schmidt for p-permutation lattices and Brauer quotients are not in Mathlib; the prime-order case is C05), and E2, uniqueness of the order-7 projective plane as PG(2, 7) (not in Mathlib; all incidence axioms are C31). No compute-scale barrier remains: the former barrier E3 is retired into C21 (19-semiprime census), with its 4-cell scan in C20. Open hardening debt: assembling a rooted Terwilliger moment matrix (C10); deriving from IsMoore57 G the supplied scheme arrays (C18, C19), the 4-cell quotient entries (C20), and the semiprime profile inputs of C21 (the p in {11, 13, 19} profiles, the fixed-edge pairings and orbit-counting bounds of the p = 5 and p = 7 profiles, the fixed-subgraph shape list, and the C_pq/F_pq character-orthogonality identities); and small auxiliary rational certificates checked outside Lean. Moore57Nonexistence itself is neither proved nor refuted.",
@@ -87,7 +87,7 @@
     },
     {
       "id": "C08",
-      "informal_statement": "For all `a₂, a₃ : ℚ`, `1 + a₂ + a₃ = 3584 / 9 - 385 (1 - a₂ / 495 - a₃ / 55) - (110 / 9) (1 - a₂ / 55 + 27 a₃ / 55)`, and the primal vector `(1, 0, 385, 55/9, 55/9)` sums to `3584 / 9` and satisfies the three explicit rational Delsarte eigenvalue inequalities.",
+      "informal_statement": "For all `a₂, a₃ : ℚ`, `1 + a₂ + a₃ = 3584 / 9 - 385 (1 - a₂ / 495 - a₃ / 55) - (110 / 9) (1 - a₂ / 55 + 27 a₃ / 55)`, and the primal vector `(1, 0, 385, 55/9, 55/9)` sums to `3584 / 9` and satisfies the three explicit rational dual-eigenmatrix Delsarte LP eigenvalue inequalities `Q a ≥ 0` (linear forms `P_{h, i}/v_i` on candidate inner distributions, not association-scheme Krein parameters `q_{ij}^k ≥ 0`).",
       "lean_theorem": "MooreGraph57.edge_subconstituent_delsarte_farkas",
       "fidelity": "exact",
       "counts_as_lean": true,
@@ -97,7 +97,7 @@
     },
     {
       "id": "C10",
-      "informal_statement": "Verifies the listed rational objective-`400` sums, selected block-PSD quadratic-form inequalities, and scalar Delsarte eigenvalue inequalities across both vertex-rooted `T(v₀)` cases (`(1, 0, 399)` and `(0, 8, 392)`) and both edge-rooted `T(e)` branches (`(1, 0, 0, 7, 392)` and `(0, 0, 8, 8, 384)`). Does not assemble a full feasible rooted moment matrix or prove a reconstruction theorem.",
+      "informal_statement": "Verifies the listed rational objective-`400` sums, selected block-PSD quadratic-form inequalities, and scalar dual-eigenmatrix Delsarte LP eigenvalue inequalities `Q a ≥ 0` (linear forms `P_{h, i}/v_i`, not association-scheme Krein parameters `q_{ij}^k ≥ 0`) across both vertex-rooted `T(v₀)` cases (`(1, 0, 399)` and `(0, 8, 392)`) and both edge-rooted `T(e)` branches (`(1, 0, 0, 7, 392)` and `(0, 0, 8, 8, 384)`). Does not assemble a full feasible rooted moment matrix or prove a reconstruction theorem.",
       "lean_theorem": "MooreGraph57.terwilliger_400_primal_barrier_witnesses",
       "fidelity": "exact",
       "counts_as_lean": true,
@@ -207,7 +207,7 @@
     },
     {
       "id": "C21",
-      "informal_statement": "Under the post-Ishida prime-order profile predicates (`moore57PrimeProfile`), geodesically closed fixed-subgraph compatibility (`fixedSubgraphCompat`), Ramanujan-sum and Frobenius Schur character-multiplicity conditions across `(π_V, π_E, V_7, V_{-8})` (`cyclicSchurMultsOk`, `frobeniusSchurMultsOk`), Galois displacement invariance, Abelian Orbit Degree-2 Disjointness, and the odd-order `E_7 ⪰ 0` bound `a_1(g) ≤ 500`: - across all `15` cyclic semiprimes `C_{pq}` (`p > q ∈ {3, 5, 7, 11, 13, 19}`), all `12` classically excluded groups (`C_21, C_33, C_39, C_57, C_65, C_95, C_77, C_91, C_133, C_143, C_209, C_247`) — and every `(p, q) ∉ {(5, 3), (7, 5), (11, 5)}` — admit `0` admissible displacement profiles; `C_15` admits exactly `24` profiles before `a_1(g) ≤ 500` and `17` after enforcing `a_1(g) ≤ 500`; `C_35` collapses to the unique profile `((16, 147, 15), (50, 175, 175), (1, 42, 0))` (`1` survivor); and `C_55` collapses to the unique profile `((5, 55, 5), (5, 385, 5), (5, 55, 5))` (`1` survivor); - across all `4` non-abelian Frobenius semiprimes `F_{pq} = C_p ⋊ C_q` (`q ∣ p - 1`), only `(7, 3), (13, 3), (11, 5), (19, 3)` admit any profile, with exact survivor counts `F_21: 6`, `F_39: 1` (unique `((0, 65, 0), (10, 0, 15))`), `F_55: 19`, and `F_57: 1` (unique `((1, 57, 0), (10, 0, 15))`). (Certifies the complete `19`-group arithmetic and fixed-subgraph census directly, retiring former barrier `E3`; deriving the `p ∈ {11, 13, 19}` Ishida prime profiles and general `C_{pq}`/`F_{pq}` character-orthogonality identities from graph incidence on a degree-`57` Moore graph is a separate conditional step.)",
+      "informal_statement": "Under the post-Ishida prime-order profile predicates (`moore57PrimeProfile`), geodesically closed fixed-subgraph compatibility (`fixedSubgraphCompat`), Ramanujan-sum and Frobenius Schur character-multiplicity conditions across `(π_V, π_E, V_7, V_{-8})` (`cyclicSchurMultsOk`, `frobeniusSchurMultsOk`), Galois displacement invariance, Abelian Orbit Degree-2 Disjointness, and the odd-order `E_7 ⪰ 0` bound `a_1(g) ≤ 500`: - across all `15` cyclic semiprimes `C_{pq}` (`p > q ∈ {3, 5, 7, 11, 13, 19}`), the `12` cyclic pairs `C_21, C_33, C_39, C_57, C_65, C_95, C_77, C_91, C_133, C_143, C_209, C_247` — and every `(p, q) ∉ {(5, 3), (7, 5), (11, 5)}` — admit `0` solutions to the supplied arithmetic predicate `cyclicSemiprimeAdmissible` (only `C_65` among these `12` is excluded directly from `IsMoore57 G` in `C25`); `C_15` admits exactly `24` profiles before `a_1(g) ≤ 500` and `17` after enforcing `a_1(g) ≤ 500`; `C_35` collapses to the unique profile `((16, 147, 15), (50, 175, 175), (1, 42, 0))` (`1` survivor); and `C_55` collapses to the unique profile `((5, 55, 5), (5, 385, 5), (5, 55, 5))` (`1` survivor); - across all `4` non-abelian Frobenius semiprimes `F_{pq} = C_p ⋊ C_q` (`q ∣ p - 1`), only `(7, 3), (13, 3), (11, 5), (19, 3)` admit any profile, with exact survivor counts `F_21: 6`, `F_39: 1` (unique `((0, 65, 0), (10, 0, 15))`), `F_55: 19`, and `F_57: 1` (unique `((1, 57, 0), (10, 0, 15))`). (Certifies the complete `19`-group arithmetic and fixed-subgraph predicate census directly, retiring former barrier `E3`; deriving the `p ∈ {11, 13, 19}` Ishida prime profiles, the `p = 5` and `p = 7` orbit/edge-pairing conditions, the fixed-subgraph shape list, and general `C_{pq}`/`F_{pq}` character-orthogonality identities from graph incidence on a degree-`57` Moore graph is a separate conditional step.)",
       "lean_theorem": "MooreGraph57.semiprime_19_displacement_census",
       "fidelity": "exact",
       "counts_as_lean": true,
@@ -436,12 +436,12 @@
     {
       "kind": "nat_truncating_sub",
       "declaration": "MooreGraph57.c15SchurAdmissible",
-      "justification": "The shipped formalization lines 232-251: every subtraction is in ℤ. a1x and a1g are cast explicitly ((a1x : ℤ) - 65, 50 - (a1x : ℤ)) and the remaining differences involve the ℤ-valued witnesses c7x, cm8x, c7g, cm8g. No ℕ subtraction occurs. The typing matters: on the admissible a1x = 50 + 75 tx <= 500, (a1x : ℤ) - 65 reaches -15 and 50 - (a1x : ℤ) reaches -450, and both are represented exactly."
+      "justification": "The formal specification lines 147-171 (subtractions on lines 151-154 and 157-170): every subtraction is in ℤ. a1x and a1g are cast explicitly ((a1x : ℤ) - 65, 50 - (a1x : ℤ)) and the remaining differences involve the ℤ-valued witnesses c7x, cm8x, c7g, cm8g. No ℕ subtraction occurs. The typing matters: on the admissible a1x = 50 + 75 tx <= 500, (a1x : ℤ) - 65 reaches -15 and 50 - (a1x : ℤ) reaches -450, and both are represented exactly."
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "MooreGraph57.cyclicSchurMultsOk",
-      "justification": "The shipped formalization lines 504-507: (p : ℤ) - 1 and (q : ℤ) - 1 are cast to ℤ before subtracting, and the multiplicities m0..m3 are ℤ-valued let-bindings over the ℤ traces d0, cx, cy, cg. No ℕ subtraction occurs, so the separate conjuncts 0 <= m_i are real nonnegativity conditions, not truncation artifacts."
+      "justification": "The formal specification lines 377-384 (subtractions on lines 380-383): (p : ℤ) - 1 and (q : ℤ) - 1 are cast to ℤ before subtracting, and the multiplicities m0..m3 are ℤ-valued let-bindings over the ℤ traces d0, cx, cy, cg. No ℕ subtraction occurs, so the separate conjuncts 0 <= m_i are real nonnegativity conditions, not truncation artifacts."
     },
     {
       "kind": "division_operator",
@@ -456,7 +456,7 @@
     {
       "kind": "nat_truncating_sub",
       "declaration": "MooreGraph57.edgeSchemeP",
-      "justification": "The shipped formalization lines 320-326: the declaration has codomain ℤ and contains no binary subtraction. The minus signs are the negative ℤ entries -1, -6, -54 and -8 of the first eigenmatrix, written as integer literals."
+      "justification": "The formal specification lines 227-237: the declaration has codomain ℤ and contains no binary subtraction. The minus signs are the negative ℤ entries -1, -6, -54 and -8 of the first eigenmatrix, written as integer literals."
     },
     {
       "kind": "division_operator",
@@ -476,7 +476,7 @@
     {
       "kind": "nat_truncating_sub",
       "declaration": "MooreGraph57.exists_petersen_p3_p5_brauer_counterexamples",
-      "justification": "The shipped formalization lines 623 and 628: the subtractions are of matrices in Matrix (Fin 10) (Fin 10) ℚ (2 • adjQ - allOnes and 5 • 1 - 5 • adjQ), and the trace value -1 is the ℚ negation. No ℕ subtraction occurs."
+      "justification": "The formal specification lines 470 and 475 (trace values -1 on lines 472 and 478): the subtractions are of matrices in Matrix (Fin 10) (Fin 10) ℚ (2 • adjQ - allOnes and 5 • 1 - 5 • adjQ), and the trace value -1 is the ℚ negation. No ℕ subtraction occurs."
     },
     {
       "kind": "nat_truncating_sub",
@@ -486,22 +486,22 @@
     {
       "kind": "nat_truncating_sub",
       "declaration": "MooreGraph57.fourCellEdges",
-      "justification": "The shipped formalization lines 370-381: t : ℤ and the codomain is ℤ, so 400 - t and 57 * (2450 + t) - 57 * t - 98 * (400 - t) are exact integer differences for every t. No ℕ subtraction occurs."
+      "justification": "The formal specification lines 271-286: t : ℤ and the codomain is ℤ, so 400 - t and 57 * (2450 + t) - 57 * t - 98 * (400 - t) are exact integer differences for every t. No ℕ subtraction occurs."
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "MooreGraph57.fourCellPrincipalMinor",
-      "justification": "The shipped formalization lines 402-436: M is ℤ-valued, so every 2 x 2, 3 x 3 and 4 x 4 cofactor difference is an exact ℤ subtraction. Negative minors are represented, which the strict PSD failures on t = 344..399 rely on. No ℕ subtraction occurs."
+      "justification": "The formal specification lines 293-332: M is ℤ-valued, so every 2 x 2, 3 x 3 and 4 x 4 cofactor difference is an exact ℤ subtraction. Negative minors are represented, which the strict PSD failures on t = 344..399 rely on. No ℕ subtraction occurs."
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "MooreGraph57.fourCellSize",
-      "justification": "The shipped formalization lines 360-361: t : ℤ and the codomain is ℤ, so 400 - t is exact for every t. No ℕ subtraction occurs."
+      "justification": "The formal specification lines 265-269 (400 - t on lines 267-268): t : ℤ and the codomain is ℤ, so 400 - t is exact for every t. No ℕ subtraction occurs."
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "MooreGraph57.frobeniusSchurMultsOk",
-      "justification": "The shipped formalization lines 515-517: (p : ℤ) - 1 and (q : ℤ) - 1 are cast to ℤ before subtracting, and mTriv, mLin and mDegQ are ℤ-valued over the ℤ traces d0, cx, cy. No ℕ subtraction occurs, so the conjuncts 0 <= m are real nonnegativity conditions."
+      "justification": "The formal specification lines 386-391 (subtractions on lines 388-390): (p : ℤ) - 1 and (q : ℤ) - 1 are cast to ℤ before subtracting, and mTriv, mLin and mDegQ are ℤ-valued over the ℤ traces d0, cx, cy. No ℕ subtraction occurs, so the conjuncts 0 <= m are real nonnegativity conditions."
     },
     {
       "kind": "nat_truncating_sub",
@@ -551,7 +551,7 @@
     {
       "kind": "nat_truncating_sub",
       "declaration": "MooreGraph57.moore57_automorphism_order7_49_343",
-      "justification": "The shipped formalization line 1013: (a0 x : ℚ) - 2 casts a0 x to ℚ before subtracting, so the trace identity is exact in ℚ. The same conjunction also gives 2 <= a0 x, so even the ℕ value would not truncate. No ℕ subtraction occurs."
+      "justification": "The formal specification line 718: (a0 x : ℚ) - 2 casts a0 x to ℚ before subtracting, so the trace identity is exact in ℚ. The same conjunction also gives 2 <= a0 x, so even the ℕ value would not truncate. No ℕ subtraction occurs."
     },
     {
       "kind": "junk_value_api",
@@ -576,13 +576,12 @@
     {
       "kind": "nat_truncating_sub",
       "declaration": "MooreGraph57.terwilliger_400_primal_barrier_witnesses",
-      "justification": "The shipped formalization lines 709-731: each inequality has a (0 : ℚ) left side, or ℚ ascriptions and negative literals that ℕ cannot carry, so every subtraction is in ℚ. The typing is load-bearing: 1 - 6/55 - 392/440 and 1 - 7/55 - 384/440 are exactly 0 in ℚ, so those bounds are tight, and 56 + 56 * 7 - 384 = 64. No ℕ subtraction occurs."
+      "justification": "The formal specification lines 519-545: each inequality has a (0 : ℚ) left side, or ℚ ascriptions and negative literals that ℕ cannot carry, so every subtraction is in ℚ. The typing is load-bearing: 1 - 6/55 - 392/440 and 1 - 7/55 - 384/440 are exactly 0 in ℚ, so those bounds are tight, and 56 + 56 * 7 - 384 = 64. No ℕ subtraction occurs."
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "MooreGraph57.vertexSchemeP",
-      "justification": "The shipped formalization lines 273-277: the declaration has codomain ℤ and contains no binary subtraction. The minus signs are the negative ℤ entries -1, -55, -7 and -8 of the first eigenmatrix, written as integer literals."
+      "justification": "The formal specification lines 185-193: the declaration has codomain ℤ and contains no binary subtraction. The minus signs are the negative ℤ entries -1, -55, -7 and -8 of the first eigenmatrix, written as integer literals."
     }
-  ],
-  "shipped_source_files": 15
+  ]
 }

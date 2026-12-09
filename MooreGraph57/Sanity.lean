@@ -14,7 +14,7 @@ import Mathlib.Tactic
 # Non-Vacuity Witnesses, Conditional Open-Problem Receipts, and Definition Tests (`MooreGraph57.Sanity`)
 
 1. **Ordinary `∃ …, True` non-vacuity witnesses** for every binder-bearing unconditional
-   compared theorem in `Challenge.lean` (`11` theorems; the remaining `10` unconditional
+   compared theorem in `Challenge.lean` (`11` theorems; the remaining `9` unconditional
    theorems are closed statements with `0` leading binders).
 2. **Conditional open-problem receipts `L ↔ ¬ Moore57Nonexistence`** for all `12` compared
    theorems hypothesized on `IsMoore57 G` (each holding for any degree-`57` Moore graph, if

@@ -27,10 +27,10 @@ diameter-2 Moore graph of degree `57` (`IsMoore57 G`):
      via `A + 8 I ⪰ 0`).
    - `coclique_secondNeighborhood_le_399`: `α(Γ₂(v₀)) ≤ 399`.
    - `edge_subconstituent_delsarte_farkas`: exact rational `3584 / 9` 4-class Delsarte LP
-     Farkas identity and Delsarte eigenvalue inequalities (compared in `comparator.json`).
+     Farkas identity and dual-eigenmatrix Delsarte LP eigenvalue inequalities `Q a ≥ 0` (not Krein parameters; compared in `comparator.json`).
    - `edge_subconstituent_krein_exact_values`: separate library helper (outside
-     `comparator.json`) proving the exact rational Delsarte eigenvalue evaluations `(0, 0, 35 / 18)`
-     (and symmetric `0`) together with the five-coordinate primal sum `3584 / 9`.
+     `comparator.json`) proving the exact rational Delsarte LP eigenvalue evaluations `(0, 0, 35 / 18)`
+     (and symmetric `0`; linear forms `P_{h, i}/v_i`, not Krein parameters `q_{ij}^k`) together with the five-coordinate primal sum `3584 / 9`.
 2. **Bordered-PSD `≤ 400` Bound, Rational Block-PSD / Delsarte Eigenvalue Checks, & `48 × 48` Subgrid Rigidity:**
    - `terwilliger_bordered_psd_trace_le_400`: unconditional `X.trace ≤ 400` for every
      bordered rational PSD moment matrix `X` vanishing on edges of `G`.
@@ -245,7 +245,7 @@ theorem coclique_secondNeighborhood_le_399 {V : Type*} [Fintype V] [DecidableEq 
 
 /-- **Standalone 4-Class Delsarte LP Farkas Certificate on `R_{uv}` (`3584 / 9 = 398 + 2/9`):**
 Exact rational Farkas identity with dual weights `7/9` on `495 E_7` and `2/9` on `55 E_{-1}`,
-together with primal Delsarte eigenvalue inequalities at `(1, 0, 385, 55/9, 55/9)`. -/
+together with dual-eigenmatrix Delsarte LP eigenvalue inequalities `Q a ≥ 0` (not Krein parameters `q_{ij}^k ≥ 0`) at `(1, 0, 385, 55/9, 55/9)`. -/
 theorem edge_subconstituent_delsarte_farkas (a₂ a₃ : ℚ) :
     1 + a₂ + a₃ = (3584 / 9 : ℚ) -
       385 * (1 - a₂ / 495 - a₃ / 55) - (110 / 9) * (1 - a₂ / 55 + 27 * a₃ / 55) ∧
@@ -258,7 +258,7 @@ theorem edge_subconstituent_delsarte_farkas (a₂ a₃ : ℚ) :
 /-- **Exact Rational Delsarte Eigenvalue Evaluations (`0, 0, 35 / 18`) for the `R_{uv}` 4-Class Delsarte LP Primal Vector:**
 Complements `edge_subconstituent_delsarte_farkas` (preserved verbatim) by proving that the
 five primal coordinates `(1, 0, 385, 55/9, 55/9)` sum to `3584 / 9` and the explicit rational
-Delsarte eigenvalue constraints evaluate exactly to `0`, `0` (for both symmetric same-row/same-column
+Delsarte LP eigenvalue linear forms `Q a` (not association-scheme Krein parameters `q_{ij}^k`) evaluate exactly to `0`, `0` (for both symmetric same-row/same-column
 constraints), and `35 / 18`. -/
 theorem edge_subconstituent_krein_exact_values :
     (1 : ℚ) + 0 + 385 + 55 / 9 + 55 / 9 = 3584 / 9 ∧
