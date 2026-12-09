@@ -38,18 +38,27 @@
       "dossier_sha256": "434bd29c3eb74acec168babee0a3bff3a69fcb3e2816b44c14914cd052edf1c0"
     },
     {
+      "path": "MooreGraph57/Verify.lean",
+      "source_sha256": "a7969aa4020de397d9e013783219ff4a1637a980f620767f984a602eb5f8f885",
+      "source_lines": 566,
+      "reader_sha256": "a7969aa4020de397d9e013783219ff4a1637a980f620767f984a602eb5f8f885",
+      "reader_lines": 566,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "1e558aa45c3c51efc07b81e3131bf703155a7c97a759bdf68acc04c13198adf1"
+    },
+    {
       "path": "MooreGraph57/fidelity.json",
-      "source_sha256": "0f1551e87e3df772d1a726ed5670f3a6df6908464d2dd039b93bb45fb6eb8779",
-      "source_lines": 672,
-      "reader_sha256": "b1be390840390a2333d4b0b2a7a2c6de6b16fc012cbf225d0ca032da865b7adc",
+      "source_sha256": "d2726adb178f8732cd01853f25368168532a022a8879ad0856b71b844cae59a8",
+      "source_lines": 684,
+      "reader_sha256": "b0cac04df078a880c66974cbe093c3460afe5aedc2a4be9f7dda7564823dda63",
       "reader_lines": 587,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "MooreGraph57/receipt.json",
-      "source_sha256": "a2b691f8cdc8cfabe7a2d7a6f374d523dddc94d9018b3dde0cad47c4628b1987",
+      "source_sha256": "9225f21aa655e0e831651fe7a235d8b4b6b4cd6fe415b45b236678fb4a47b37b",
       "source_lines": 4962,
-      "reader_sha256": "ea243cd8c88366b49092dc370eaaf356dd4eedaf34d82527d53d42c523314806",
+      "reader_sha256": "cc39bbdee22ef1fca032050b220278d320d391908da316c90e7083bc77203989",
       "reader_lines": 4943,
       "summary": "standalone reader metadata export"
     },

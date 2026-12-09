@@ -11,12 +11,12 @@ public import MooreGraph57
 /-!
 # Pure-Kernel Axiom & Type Verification for `MooreGraph57`
 
-Checks `#check @...` and `#print axioms ...` on 100% of public declarations (265 total)
-across `MooreGraph57.Defs`, `MooreGraph57.Basic`, `MooreGraph57.WreathImprimitivity`,
-`MooreGraph57.SubgraphRigidity`, `MooreGraph57.BrauerAutomorphisms`,
-`MooreGraph57.BrauerTraceRank`, `MooreGraph57.Extensions`,
-`MooreGraph57.TableIdentities`, `MooreGraph57.FourCell`, and
-`MooreGraph57.SemiprimeCensus`.
+Checks `#check @...` and `#print axioms ...` on the 265 declarations explicitly listed in
+`MooreGraph57/Verify.lean` across `MooreGraph57.Defs`, `MooreGraph57.Basic`,
+`MooreGraph57.WreathImprimitivity`, `MooreGraph57.SubgraphRigidity`,
+`MooreGraph57.BrauerAutomorphisms`, `MooreGraph57.BrauerTraceRank`, `MooreGraph57.Extensions`,
+`MooreGraph57.TableIdentities`, `MooreGraph57.FourCell`, and `MooreGraph57.SemiprimeCensus`
+(additional public helper declarations live in `TableIdentitiesCore` and `SemiprimeCert`).
 -/
 
 -- === MooreGraph57.Basic (119 declarations) ===

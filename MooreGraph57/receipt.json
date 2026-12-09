@@ -3115,7 +3115,7 @@
   "spec_file": "Challenge.lean",
   "sanity_file": "MooreGraph57/Sanity.lean",
   "source_files": 15,
-  "sources_sha256": "c0cabd4ebf198b6d5b2d32b3f5f1c78e898a7956bb6e368d87bc5884ec4c0e65",
+  "sources_sha256": "3dbd8c41187685d480e8f4a22d0cb3741cc1f8eae6af96922adb71c682d46858",
   "per_file_sha256": {
     "MooreGraph57.lean": "ebb8314aa6a5f2ca875a28c1e7ba1a55daed9d64823eb7082a76f1e13fe48521",
     "MooreGraph57/Basic.lean": "c653dcd458df2c5be0cb8ffedd3bce7f057b4ef516ee27fe8768d394811b53e4",
@@ -3130,11 +3130,11 @@
     "MooreGraph57/SubgraphRigidity.lean": "61ddcbe5243ab78453ebb1505499486696d9803f48ed6b02436fa3e30be06f06",
     "MooreGraph57/TableIdentities.lean": "9565a1b9b028905b40204f738291cf4cf22af01ab41a2e84b7892178c4362cea",
     "MooreGraph57/TableIdentitiesCore.lean": "4cfffb000433e46a782ceb699d7031de572b5be25222f27d087e854dc94811f9",
-    "MooreGraph57/Verify.lean": "1e558aa45c3c51efc07b81e3131bf703155a7c97a759bdf68acc04c13198adf1",
+    "MooreGraph57/Verify.lean": "a7969aa4020de397d9e013783219ff4a1637a980f620767f984a602eb5f8f885",
     "MooreGraph57/WreathImprimitivity.lean": "598fac0b017ec82ec8e4267143fad21643b6fac66f9d95c2d0bc6859c039caaa"
   },
   "inputs_sha256": {
-    "MooreGraph57/Verify.lean": "1e558aa45c3c51efc07b81e3131bf703155a7c97a759bdf68acc04c13198adf1",
+    "MooreGraph57/Verify.lean": "a7969aa4020de397d9e013783219ff4a1637a980f620767f984a602eb5f8f885",
     "MooreGraph57.lean": "ebb8314aa6a5f2ca875a28c1e7ba1a55daed9d64823eb7082a76f1e13fe48521",
     "MooreGraph57/Basic.lean": "c653dcd458df2c5be0cb8ffedd3bce7f057b4ef516ee27fe8768d394811b53e4",
     "MooreGraph57/BrauerAutomorphisms.lean": "2d837a17651f21a84320b78656866ee9bf0a202cace1b0a710b6ae6b1d9e7d2e",
