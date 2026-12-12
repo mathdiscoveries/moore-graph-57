@@ -1100,11 +1100,13 @@ theorem nonregular_S3_sign_ambiguity :
       Equiv.Perm.sign_swap (by decide : (0 : Fin 3) ≠ 1)]
     rfl
 
-/-- **Residual Gauge Stabilizer Order `2 * ((q - 2)!)^2`:**
-In `S_q^{\mathrm{fib}} × S_q^{\mathrm{coord}}` (`q ≥ 2`), the subgroup of gauge pairs `(π, τ)`
-fixing the normalized anchor `P_{0, 1}(0) = 1` (either fixing both `(0, 1)` in fibers and
-coordinates, or simultaneously swapping `0 ↔ 1` in both) has exact cardinality
-`2 * ((q - 2)!)^2`. -/
+/-- **Explicit Anchor-Fixing / Simultaneous-Swap Gauge Subgroup Order `2 * ((q - 2)!)^2`:**
+In `S_q^{\mathrm{fib}} × S_q^{\mathrm{coord}}` (`q ≥ 2`), the explicit subgroup of gauge pairs
+`(π, τ)` that either fix both `(0, 1)` in fibers and coordinates or simultaneously swap
+`0 ↔ 1` in both has exact cardinality `2 * ((q - 2)!)^2`. (For `q ≥ 4`,
+`gauge_action_stabilizer_exact` identifies this subgroup with the full universal anchor
+stabilizer; at `q = 2` the full anchor stabilizer has order `4` while this subgroup has
+order `2`.) -/
 theorem gauge_stabilizer_card {q : ℕ} (hq : 2 ≤ q) :
     let z0 : Fin q := ⟨0, by omega⟩
     let z1 : Fin q := ⟨1, by omega⟩

@@ -752,9 +752,11 @@ theorem induced_regular_degree_sum_and_parity (hG : IsMoore57 G) {H : Finset V} 
     rw [this, mul_add, mul_comm H.card 57]
   omega
 
-/-- **Induced `r`-Regular PSD Upper Bound:** Every induced `r`-regular subgraph `H ⊆ Γ` (`0 ≤ r ≤ 56`)
-satisfies `|H| ≤ nPSD r`, strictly sharpening `400 + 50 r` for all `50 ≤ r ≤ 56`
-(`(2894, 2940, 2987, 3036, 3087, 3138, 3193)`). -/
+/-- **Combined Spectral, Complement Degree-Sum, & Handshaking-Parity Induced `r`-Regular Upper
+Bound:** Every induced `r`-regular subgraph `H ⊆ Γ` (`0 ≤ r ≤ 56`) satisfies `|H| ≤ nPSD r`.
+For `r ≤ 49` this is the linear spectral bound `400 + 50 r`; for `50 ≤ r ≤ 56`
+(`(2894, 2940, 2987, 3036, 3087, 3138, 3193)`), the complement degree-sum inequality (and at
+`r = 55` handshaking parity, reducing `3139` to `3138`) strictly sharpens `400 + 50 r`. -/
 theorem induced_regular_card_le_nPSD (hG : IsMoore57 G) {H : Finset V} {r : ℕ}
     (hr : r ≤ 56) (hreg : ∀ u ∈ H, (G.neighborFinset u ∩ H).card = r) :
     H.card ≤ nPSD r := by
@@ -776,7 +778,7 @@ theorem induced_regular_card_le_nPSD (hG : IsMoore57 G) {H : Finset V} {r : ℕ}
 
 /-- **Exact Combinatorial Upper Bound `n_max(56) ≤ 3192`:**
 Every induced `56`-regular subgraph `H ⊆ Γ` satisfies `|H| ≤ 3192`, strictly improving the
-2-cell PSD bound `3193`. -/
+complement degree-sum bound `3193`. -/
 theorem induced_56_regular_card_le_3192 (hG : IsMoore57 G) {H : Finset V}
     (hreg : ∀ u ∈ H, (G.neighborFinset u ∩ H).card = 56) :
     H.card ≤ 3192 := by

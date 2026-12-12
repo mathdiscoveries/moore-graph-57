@@ -107,7 +107,7 @@ def IsBalancedPartition {q : ℕ} {G : Type*} [Fintype G] [DecidableEq G]
 def InWreathProduct {q : ℕ} {G : Type*} [Group G] (block : Fin q → G)
     (σ : Equiv.Perm (Fin q)) : Prop :=
   ∃ g : G, ∀ a : Fin q, block (σ a) = block a * g
-/-- Exact rational PSD upper bound `n_PSD(r)` on the vertex count of an induced `r`-regular subgraph of a degree-57 Moore graph (`0 ≤ r ≤ 56`). -/
+/-- Combined spectral (`400 + 50 r`), complement degree-sum, and handshaking-parity upper bound `n_PSD(r)` on the vertex count of an induced `r`-regular subgraph of a degree-57 Moore graph (`0 ≤ r ≤ 56`; for `r = 50..56`, complement degree-sum counting and, at `r = 55`, handshaking parity sharpen `400 + 50 r`). -/
 def nPSD (r : ℕ) : ℕ :=
   if r ≤ 49 then 400 + 50 * r
   else if r = 50 then 2894

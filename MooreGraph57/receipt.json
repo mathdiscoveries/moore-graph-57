@@ -657,23 +657,23 @@
   "spec_file": "Challenge.lean",
   "sanity_file": "MooreGraph57/Sanity.lean",
   "source_files": 15,
-  "sources_sha256": "636a12b1b4d15cc2027cb84fe2ba7dc77afa325977271c8640b95615cad1a88d",
+  "sources_sha256": "155ca77d333dcea7010396a7ca5e80fb688665ba8239fbd7185bd9fa43c6aee8",
   "per_file_sha256": {
     "MooreGraph57.lean": "ebb8314aa6a5f2ca875a28c1e7ba1a55daed9d64823eb7082a76f1e13fe48521",
     "MooreGraph57/Basic.lean": "c653dcd458df2c5be0cb8ffedd3bce7f057b4ef516ee27fe8768d394811b53e4",
     "MooreGraph57/BrauerAutomorphisms.lean": "825c630e9fb064573f4afc9f372cac1a6cfed385001ee9783294f5e53751ee62",
     "MooreGraph57/BrauerTraceRank.lean": "0cb3b51b3de43ad12487eec951347dbab132e8cafb766db2fb0a92b327f99976",
-    "MooreGraph57/Defs.lean": "085b637ffab94654463197830335c5159a460188f14e3bebf507d9250bdf92a7",
+    "MooreGraph57/Defs.lean": "c8de1848e19f25aac2373a7effc8ef7435f36b41f13404e387893786e20f17ff",
     "MooreGraph57/Extensions.lean": "a728d07eba0d77b9f2d4c0d8249060ad113b744f5cff35bd9f656673d5ac8857",
     "MooreGraph57/FourCell.lean": "52224f800d7efb702f8038f1049a5c20dd9827c74353d33e41cedd6d7977acdd",
     "MooreGraph57/Sanity.lean": "7a37be99a91be9443ba529d5746da01cc58baebbfe5afa81a8b8b46a68d31d42",
     "MooreGraph57/SemiprimeCensus.lean": "06d663e03de52ff5b05ef9127eac2759e2c219efbc59b65bef9235207ca3a67d",
     "MooreGraph57/SemiprimeCert.lean": "b2700dbfa04b8c578a88f8fc07dbe81b6be5f286902545174db81d4870551b47",
-    "MooreGraph57/SubgraphRigidity.lean": "1e64f27f136c4b993afb35bfac7333106e0161a248adfed2b9499663f8083139",
+    "MooreGraph57/SubgraphRigidity.lean": "22c9f65f529e94da5c4408fe8a999e9d19b5381d73eff9c9ca60bd473746b0c1",
     "MooreGraph57/TableIdentities.lean": "9565a1b9b028905b40204f738291cf4cf22af01ab41a2e84b7892178c4362cea",
     "MooreGraph57/TableIdentitiesCore.lean": "4cfffb000433e46a782ceb699d7031de572b5be25222f27d087e854dc94811f9",
     "MooreGraph57/Verify.lean": "a7969aa4020de397d9e013783219ff4a1637a980f620767f984a602eb5f8f885",
-    "MooreGraph57/WreathImprimitivity.lean": "598fac0b017ec82ec8e4267143fad21643b6fac66f9d95c2d0bc6859c039caaa"
+    "MooreGraph57/WreathImprimitivity.lean": "7ee14c3e5143a48b201be8eb2b1fa4d7c99c0e11f826ca068a640719762883cc"
   },
   "inputs_sha256": {
     "MooreGraph57/Verify.lean": "a7969aa4020de397d9e013783219ff4a1637a980f620767f984a602eb5f8f885",
@@ -681,15 +681,15 @@
     "MooreGraph57/Basic.lean": "c653dcd458df2c5be0cb8ffedd3bce7f057b4ef516ee27fe8768d394811b53e4",
     "MooreGraph57/BrauerAutomorphisms.lean": "825c630e9fb064573f4afc9f372cac1a6cfed385001ee9783294f5e53751ee62",
     "MooreGraph57/BrauerTraceRank.lean": "0cb3b51b3de43ad12487eec951347dbab132e8cafb766db2fb0a92b327f99976",
-    "MooreGraph57/Defs.lean": "085b637ffab94654463197830335c5159a460188f14e3bebf507d9250bdf92a7",
+    "MooreGraph57/Defs.lean": "c8de1848e19f25aac2373a7effc8ef7435f36b41f13404e387893786e20f17ff",
     "MooreGraph57/Extensions.lean": "a728d07eba0d77b9f2d4c0d8249060ad113b744f5cff35bd9f656673d5ac8857",
     "MooreGraph57/FourCell.lean": "52224f800d7efb702f8038f1049a5c20dd9827c74353d33e41cedd6d7977acdd",
     "MooreGraph57/SemiprimeCensus.lean": "06d663e03de52ff5b05ef9127eac2759e2c219efbc59b65bef9235207ca3a67d",
     "MooreGraph57/SemiprimeCert.lean": "b2700dbfa04b8c578a88f8fc07dbe81b6be5f286902545174db81d4870551b47",
-    "MooreGraph57/SubgraphRigidity.lean": "1e64f27f136c4b993afb35bfac7333106e0161a248adfed2b9499663f8083139",
+    "MooreGraph57/SubgraphRigidity.lean": "22c9f65f529e94da5c4408fe8a999e9d19b5381d73eff9c9ca60bd473746b0c1",
     "MooreGraph57/TableIdentities.lean": "9565a1b9b028905b40204f738291cf4cf22af01ab41a2e84b7892178c4362cea",
     "MooreGraph57/TableIdentitiesCore.lean": "4cfffb000433e46a782ceb699d7031de572b5be25222f27d087e854dc94811f9",
-    "MooreGraph57/WreathImprimitivity.lean": "598fac0b017ec82ec8e4267143fad21643b6fac66f9d95c2d0bc6859c039caaa",
+    "MooreGraph57/WreathImprimitivity.lean": "7ee14c3e5143a48b201be8eb2b1fa4d7c99c0e11f826ca068a640719762883cc",
     "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
     "lake-manifest.json": "18ae600641d9ba1a92f4359baef1193cb41db8d2d89b78d17f91cb449ef46eab"
   },
@@ -2483,6 +2483,7 @@
   },
   "declarations_verified": 265,
   "axioms_stdout_sha256": "bb2efda73d63cc0658f351c2b1a4de1a83877a152eed1e8b7fe297458852e5c8",
+  "axioms_out": "MooreGraph57/axioms.out",
   "kernel_audit": {
     "ok": true,
     "theorem_types": {
@@ -5067,6 +5068,5 @@
         "proposition": "∃ (V : Type u_1) (inst : Fintype V) (inst_1 : DecidableEq V) (G : SimpleGraph V) (inst_2 : DecidableRel G.Adj) (_ : MooreGraph57.IsMoore57 G) (X : Matrix V V ℚ) (_ : ∀ (w : V → ℚ), 0 ≤ w ⬝ᵥ X.mulVec w) (_ : ∀ (u v : V), G.Adj u v → X u v = 0) (_ : X.trace ^ 2 ≤ ∑ u : V, ∑ v : V, X u v), True"
       }
     }
-  },
-  "axioms_out": "MooreGraph57/axioms.out"
+  }
 }
