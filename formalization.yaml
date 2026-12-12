@@ -118,7 +118,17 @@ sources:
     location: "Axioms 15(5) (2026), 332"
     relationship: background
     author_endorsement: not-contacted
-    note: "Contextual background establishing the cyclic C_56 derangement obstruction for depth-2 cross-branch matchings; motivated our independent wreath-product and Sylow-theoretic non-perfect block-group obstruction across all 28 nontrivial groups of order m >= 2 dividing 56 (which does not adapt their proof technique)."
+    note: "Contextual background establishing the cyclic C_56 derangement obstruction for depth-2 cross-branch matchings; subsequently extended by the same authors to all 13 regular/semiregular groups of order 56 in Mathematics 14(23) (2026), 4318 (doi:10.3390/math14234318). Our Lean 4 formalization independently proves the r = 1 case and extends to imprimitive wreath products S_r wr G (r >= 2), general q >= 3 with non-perfect G, and group-free half-fiber partitions."
+  - title: "A Moore Graph of Diameter 2 and Degree 57 Cannot Be Constructed Using a Group of Derangements"
+    authors:
+      - "Derek H. Smith"
+      - "Roberto Montemanni"
+    id: "https://doi.org/10.3390/math14234318"
+    type: paper
+    location: "Mathematics 14(23) (2026), 4318 (published 24 November 2026)"
+    relationship: independently-proves
+    author_endorsement: not-contacted
+    note: "Open-access PDF (13 pages) read in full on 2026-12-11. Proves that no diameter-2 degree-57 Moore graph can be constructed using any semiregular group of derangements of degree 56 (all 13 regular groups of order 56): Sections 2-5 reduce depth-2 branch/branch matchings to specified transversals in reduced Cayley tables (Propositions 1-2, Theorem 1); Section 6 runs GAP + HTS2/SBTS maximum-clique calculations across all 13 groups of order 56 with Proposition 3 and cyclic Theorem 2; Section 7 gives a self-contained analytical proof via abelianization G/G' (Lemma 1) and Burnside's p^a q^b theorem (Theorem 3, Example 1). Independently covers the r = 1 regular/semiregular case (|G| = 56, all 13 groups of order 56) of moore57_no_wreath_exists_dvd_56; our pure-kernel Lean 4 formalization independently proves that r = 1 case and extends beyond Smith and Montemanni (2026) to imprimitive wreath products S_r wr G with block size r >= 2 (the 15 proper-divisor block groups of orders m in {2, 4, 7, 8, 14, 28}), general degree q >= 3 with arbitrary non-perfect finite G (no_wreath_matching_exists_of_not_isPerfect), and group-free half-fiber imprimitivity obstructions (no_half_fiber_bipartition_exists, moore57_no_per_fiber_half_bipartition_exists)."
   - title: "Less is Moore"
     authors:
       - "Paul Stankovski Wagner"
@@ -146,6 +156,82 @@ sources:
     relationship: background
     author_endorsement: not-contacted
     note: "Classical uniqueness of the projective plane PG(2, 7) of order 7, cited as part of the Pierce-Hall uniqueness barrier (E2)."
+  - title: "Induced Subgraphs in Strongly Regular Graphs"
+    authors:
+      - "Kristína Kováčiková"
+    id: "https://arxiv.org/abs/1812.05353"
+    type: other
+    location: "PhD thesis, arXiv:1812.05353 (2018)"
+    relationship: independently-proves
+    author_endorsement: not-contacted
+    note: "Read in full (Moore.tex and triangle_free.tex). Establishes the computer-assisted order-7 congruence 49 | a_1(7) and induced subgraph obstructions for a hypothetical degree-57 Moore graph; moore57_automorphism_order7_49_343 independently proves the order-7, order-49, and order-343 obstructions in pure-kernel Lean 4."
+  - title: "Antipodal covering graphs"
+    authors:
+      - "A. Gardiner"
+    id: "https://doi.org/10.1016/0095-8956(74)90072-0"
+    type: paper
+    location: "J. Combin. Theory Ser. B 16(3) (1974), 255-273"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Metadata verified via Crossref; primary 1974 full text not directly consulted (secondary survey cross-check only; not cited as proof support). Background context for the antipodal 56-fold cover structure of the second subconstituent Gamma_2(v_0)."
+  - title: "Distance-Regular Graphs"
+    authors:
+      - "Andries E. Brouwer"
+      - "Arjeh M. Cohen"
+      - "Arnold Neumaier"
+    id: "https://doi.org/10.1007/978-3-642-74341-2"
+    type: book
+    location: "Springer-Verlag, Berlin (1989)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Metadata verified via Crossref; full monograph text not directly consulted (not cited as proof support). Standard background reference on distance-regular graphs and intersection arrays of Moore-graph subconstituents."
+  - title: "The nonexistence of rank three permutation groups of degree 3250 and subdegree 57"
+    authors:
+      - "Michael Aschbacher"
+    id: "https://doi.org/10.1016/0021-8693(71)90087-1"
+    type: paper
+    location: "J. Algebra 19(4) (1971), 538-540"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Metadata verified via Crossref; primary 1971 full text not directly consulted (not cited as proof support). Classical background result ruling out rank-3 automorphism groups on a degree-57 Moore graph."
+  - title: "On Moore graphs"
+    authors:
+      - "R. M. Damerell"
+    id: "https://doi.org/10.1017/S0305004100048015"
+    type: paper
+    location: "Math. Proc. Cambridge Philos. Soc. 74(2) (1973), 227-236"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Metadata verified via Crossref; primary 1973 full text not directly consulted (not cited as proof support). Classical background result showing nonexistence of nontrivial Moore graphs of diameter at least 3."
+  - title: "On Scott modules and p-permutation modules: an approach through the Brauer morphism"
+    authors:
+      - "Michel Broué"
+    id: "https://doi.org/10.1090/S0002-9939-1985-0773988-9"
+    type: paper
+    location: "Proc. Amer. Math. Soc. 93(3) (1985), 401-408"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Metadata verified via Crossref; primary 1985 full text not directly consulted (not cited as proof support). Background context for p-permutation lattices and the Brauer morphism in barrier E1."
+  - title: "Moore Graphs and Beyond: A survey of the Degree/Diameter Problem"
+    authors:
+      - "Mirka Miller"
+      - "Jozef Širáň"
+    id: "https://doi.org/10.37236/35"
+    type: paper
+    location: "Electron. J. Combin. (2013), Dynamic Survey DS14v2"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Metadata verified via Crossref; full survey text not directly consulted (not cited as proof support). Survey context for Moore graphs and the degree/diameter problem."
+  - title: "Potential Subgraphs of the Missing Moore Graph"
+    authors:
+      - "Derek H. Smith"
+      - "Roberto Montemanni"
+    id: "https://doi.org/10.3390/sym16121563"
+    type: paper
+    location: "Symmetry 16(12) (2024), 1563"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Metadata verified via Crossref; full text not directly consulted (not cited as proof support). Background study of potential subgraphs of a hypothetical degree-57 Moore graph."
 
 related_formalizations: []
 
