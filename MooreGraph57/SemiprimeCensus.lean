@@ -18,7 +18,7 @@ Pure-kernel Lean 4 certification of the complete `19`-semiprime displacement-pro
 across all `15` cyclic semiprimes `C_{pq}` (`p > q ∈ {3, 5, 7, 11, 13, 19}`) and all `4`
 non-abelian Frobenius semiprimes `F_{pq} = C_p ⋊ C_q` (`q ∣ p - 1`):
 
-- **12 cyclic semiprimes eliminated (`0` survivors):**
+- **12 cyclic semiprimes with zero admissible profiles under the supplied predicate (`0` survivors):**
   `C_21, C_33, C_39, C_57, C_65, C_95, C_77, C_91, C_133, C_143, C_209, C_247` (and every
   `(p, q) ∉ {(5, 3), (7, 5), (11, 5)}`).
 - **3 surviving cyclic semiprimes:**
@@ -204,7 +204,7 @@ private theorem primeProfile_19_iff {a0 a1 ef : ℕ} :
   · rintro ⟨rfl, rfl, rfl⟩
     exact Or.inr (Or.inr (Or.inr (Or.inr (Or.inr ⟨rfl, rfl, rfl, rfl⟩))))
 
-/-! ### Part 2: Elimination of All 12 Excluded Cyclic Semiprimes -/
+/-! ### Part 2: Zero Admissible Profiles for All 12 Excluded Cyclic Semiprimes Under the Supplied Predicate -/
 
 private theorem cyclic_elim_21 (px py pg : ℕ × ℕ × ℕ) :
     ¬ cyclicSemiprimeAdmissible 7 3 px py pg := by
@@ -1186,36 +1186,47 @@ namespace MooreGraph57
 
 open Finset
 
-/-- **Complete `19`-Semiprime Automorphism Displacement Census (`15` Cyclic `C_{pq}` & `4`
+/-- **Complete `19`-Semiprime Arithmetic Predicate Census (`15` Cyclic `C_{pq}` & `4`
 Non-Abelian Frobenius `F_{pq}` over `{3, 5, 7, 11, 13, 19}`):**
-Certifies unconditionally in pure-kernel Lean 4 the complete post-Ishida prime-profile,
-geodesically closed fixed-subgraph compatibility, Ramanujan-sum / Frobenius Schur
-character-integrality, Galois invariance, abelian orbit-disjointness, and odd-order `E_7 ⪰ 0`
-(`a_1(g) ≤ 500`) displacement-profile census across all `19` semiprime automorphism groups on a
-hypothetical degree-`57` Moore graph:
-1. **All `15` cyclic semiprimes `C_{pq}` (`p > q ∈ {3, 5, 7, 11, 13, 19}`):**
-   - All `12` eliminated cyclic pairs (`C_21, C_33, C_39, C_57, C_65, C_95, C_77, C_91, C_133,
-     C_143, C_209, C_247`) — and indeed every `(p, q) ∉ {(5, 3), (7, 5), (11, 5)}` — admit `0`
-     admissible displacement profiles.
-   - `C_15` (`p = 5, q = 3`) admits exactly `24` profiles before `a_1(g) ≤ 500` and exactly `17`
-     profiles after enforcing `a_1(g) ≤ 500`.
-   - `C_35` (`p = 7, q = 5`) collapses to the unique admissible profile
+Certifies unconditionally in pure-kernel Lean 4 all solutions to the supplied arithmetic
+predicates `cyclicSemiprimeAdmissible` and `frobeniusSemiprimeAdmissible` (encoding
+post-Ishida prime profiles, geodesically closed fixed-subgraph compatibility, Ramanujan-sum /
+Frobenius Schur character-integrality, Galois invariance, and abelian orbit-disjointness)
+across all `19` parameter pairs, plus the additional `a_1(g) ≤ 500` filter applied to the
+`24`-entry `C_15` list to obtain the `17`-entry `C_15` list (note: `a_1(g) ≤ 500` is NOT
+encoded inside `cyclicSemiprimeAdmissible` itself; the unfiltered `24`-entry `C_15` list
+includes profiles with `a_1(g) > 500`, such as `a_1(g) = 755`):
+1. **All `15` cyclic parameter pairs `(p, q)` (`p > q ∈ {3, 5, 7, 11, 13, 19}`):**
+   - All `12` pairs `(7, 3), (11, 3), (13, 3), (19, 3), (13, 5), (19, 5), (11, 7), (13, 7),
+     (19, 7), (13, 11), (19, 11), (19, 13)` (corresponding to `C_21, C_33, C_39, C_57, C_65,
+     C_95, C_77, C_91, C_133, C_143, C_209, C_247`) — and indeed every `(p, q) ∉ {(5, 3), (7, 5),
+     (11, 5)}` — admit `0` profiles satisfying `cyclicSemiprimeAdmissible`.
+   - `(5, 3)` (`C_15`) admits exactly `24` profiles satisfying `cyclicSemiprimeAdmissible` and
+     exactly `17` after enforcing `a_1(g) ≤ 500`.
+   - `(7, 5)` (`C_35`) collapses to the unique profile satisfying `cyclicSemiprimeAdmissible`:
      `px = (16, 147, 15), py = (50, 175, 175), pg = (1, 42, 0)` (count `1`, `42 ≤ 500`).
-   - `C_55` (`p = 11, q = 5`) collapses to the unique admissible profile
+   - `(11, 5)` (`C_55`) collapses to the unique profile satisfying `cyclicSemiprimeAdmissible`:
      `px = (5, 55, 5), py = (5, 385, 5), pg = (5, 55, 5)` (count `1`, `55 ≤ 500`).
-2. **All `4` non-abelian Frobenius semiprimes `F_{pq} = C_p ⋊ C_q` (`q ∣ p - 1`):**
+2. **All `4` non-abelian Frobenius parameter pairs (`q ∣ p - 1`):**
    - Only `(p, q) ∈ {(7, 3), (13, 3), (11, 5), (19, 3)}` (`F_21, F_39, F_55, F_57`) admit any
      profile satisfying `frobeniusSemiprimeAdmissible`.
-   - `F_21` (`p = 7, q = 3`) admits exactly `6` Schur-feasible profiles.
-   - `F_39` (`p = 13, q = 3`) collapses to the unique profile `px = (0, 65, 0), py = (10, 0, 15)`
-     (count `1`).
-   - `F_55` (`p = 11, q = 5`) admits exactly `19` Schur-feasible profiles.
-   - `F_57` (`p = 19, q = 3`) collapses to the unique profile `px = (1, 57, 0), py = (10, 0, 15)`
-     (count `1`).
+   - `(7, 3)` (`F_21`) admits exactly `6` admissible profiles.
+   - `(13, 3)` (`F_39`) collapses to the unique admissible profile
+     `px = (0, 65, 0), py = (10, 0, 15)` (count `1`).
+   - `(11, 5)` (`F_55`) admits exactly `19` admissible profiles.
+   - `(19, 3)` (`F_57`) collapses to the unique admissible profile
+     `px = (1, 57, 0), py = (10, 0, 15)` (count `1`).
 
-Certifies the complete `19`-group arithmetic and fixed-subgraph census directly; deriving the
-`p ∈ {11, 13, 19}` Ishida prime profiles and general `C_{pq}`/`F_{pq}` character-orthogonality
-identities from graph incidence on an arbitrary `IsMoore57 G` is a separate conditional step. -/
+This theorem enumerates solutions to the supplied arithmetic predicates unconditionally;
+graph-level theorems on `IsMoore57 G` separately prove the `C_65` exclusion
+(`no_commuting_order5_and_order13`), commuting `C_3 × P_25` exclusion
+(`no_commuting_order3_and_order25`), and `C_15` fixed-point counts and displacement ceilings
+(`c15_fixed_point_collapse`), while `c15_e7_cut_24_to_17` is an unconditional arithmetic filter
+cutting the `24` supplied `c15SchurAdmissible` candidates to `17` via `a_1(15) ≤ 500` (without
+a formalized bridge proving that automorphisms of `IsMoore57 G` satisfy `c15SchurAdmissible`).
+Deriving the `p ∈ {11, 13, 19}` Ishida prime profiles and general `C_{pq}`/`F_{pq}`
+character-orthogonality identities from graph incidence on an arbitrary `IsMoore57 G` remains
+outside this Lean formalization. -/
 theorem semiprime_19_displacement_census :
     (∀ (p q : ℕ) (px py pg : ℕ × ℕ × ℕ),
       cyclicSemiprimeAdmissible p q px py pg →

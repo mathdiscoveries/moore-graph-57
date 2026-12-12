@@ -6,22 +6,22 @@ project:
   description: >-
     Let Gamma be a hypothetical degree-57 Moore graph, srg(3250, 57, 0, 1)
     (existence open; Hoffman-Singleton, 1960). This Lean 4 + Mathlib package
-    proves 32 compared theorems (20 unconditional; 12 for any Gamma, if one exists).
-    Unconditionally, it proves Hoffman-Singleton, depth-2 matching extraction,
-    prime-order Brauer trace-rank, Petersen p = 3, 5 counterexamples, displacement
-    2-regularity, Frobenius disjointness, the 3584/9 Delsarte Farkas certificate
-    with Delsarte LP eigenvalue inequalities Q a >= 0 (not Krein parameters),
-    objective-400 block-PSD/Delsarte LP checks (no moment-matrix assembly),
-    C_15 cut (24 to 17), non-perfect wreath/half-fiber obstructions across all
-    28 nontrivial groups dividing 56, 2((q-2)!)^2 gauge stabilizer, 189 scheme
-    identities, 0..343 4-cell PSD scan (10,320 minors; fails 344..399), and
-    19-semiprime predicate census (12 of 15 cyclic cases have zero solutions to
-    the supplied arithmetic predicates; C_15 24 to 17; C_35/C_55 unique;
-    Frobenius 6, 1, 19, 1). Directly from IsMoore57 Gamma, graph-level
-    automorphism exclusions prove 343 nmid |Aut(Gamma)|, no C_49, no commuting
-    C_3 x P_25, and no C_65, plus a_1 <= 500, alpha(R_uv) <= 398, trace <= 400,
-    48x48 subgrid, forest/bipartite/packing, 343-intersection, n_max(56) = 3192,
-    and 9-coloring rigidity. https://mathdiscoveries.org/results/moore-graph-57
+    proves 32 compared theorems (29 main results [26 abstract claims] + 3
+    supporting lemmas/certificates; 33 tracked claims with 1 library helper;
+    265 declarations explicitly listed in Verify.lean): 20 unconditional
+    theorems (17 main [10 binder-bearing + 7 closed] + 3 supporting) and 12
+    conditional main results about any hypothetical degree-57 Moore graph
+    Gamma (what any such graph would have to satisfy, without implying one
+    exists). Unconditionally: Hoffman-Singleton, depth-2 matching extraction,
+    pure-Z Brauer trace-rank, Petersen counterexamples, displacement
+    2-regularity, Frobenius disjointness, 3584/9 Delsarte Farkas certificate
+    (Q a >= 0, not Krein), objective-400 block-PSD checks, C_15 cut, wreath
+    (extending Smith-Montemanni 2026 to r >= 2, general q) and half-fiber no-go
+    theorems, gauge stabilizer, 189 scheme identities, 0..343 4-cell PSD scan, and 19-semiprime predicate census. Conditional on
+    IsMoore57 Gamma: 343 nmid |Aut(Gamma)|, no C_49, C_3 x P_25, or C_65,
+    a_1 <= 500, alpha(R_uv) <= 398, trace <= 400, 48x48 subgrid,
+    forest/bipartite/packing, 343-intersection, n_max(56) = 3192, and
+    9-coloring rigidity. https://mathdiscoveries.org/results/moore-graph-57
   authors:
     - "Tyler B. Hughes"
   license: "Apache-2.0"
@@ -41,7 +41,7 @@ sources:
     location: "https://doi.org/10.5281/zenodo.24862891"
     relationship: formalizes
     author_endorsement: participated
-    note: "The companion paper and research reports (https://mathdiscoveries.org/results/moore-graph-57). This Lean 4 + Mathlib package formalizes 32 compared theorems (20 unconditional — 11 binder-bearing with non-vacuity witnesses and 9 closed — plus 12 for any degree-57 Moore graph, if one exists; 32/34 = 94.1% compared ledger claims exact): including the 3584/9 Delsarte Farkas identity and dual-eigenmatrix Delsarte LP eigenvalue inequalities Q a >= 0 (linear forms P_{h, i}/v_i, not association-scheme Krein parameters q_{ij}^k >= 0; exact rational evaluations (0, 0, 35/18) are proved in a separate internal library helper outside comparator.json), all 189 structure-constant equations [64 vertex, 125 edge], 189 eigenmatrix homomorphism equations, 41 valency-sum equations, all 10,320 principal minors and full quadratic-form PSD of the 0..343 4-cell compressed spectral matrices with strict failure on 344..399, and the 19-semiprime predicate census across the supplied cyclic and Frobenius admissibility predicates over {3, 5, 7, 11, 13, 19}; plus 12 conditional on the negation of Moore57Nonexistence inside the pure Lean 4 kernel (including the graph-level automorphism exclusions 343 nmid |Aut(Gamma)|, no C_49, no commuting C_3 and order-25 subgroup, and no C_65), while documenting the two remaining genuine irreducible literature barriers (E1 prime-power Brauer quotients, E2 Pierce-Hall PG(2, 7) uniqueness; zero compute-scale barriers remain after retiring E3) and open hardening debt in MooreGraph57/BARRIERS.md. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+    note: "The companion paper and research reports (https://mathdiscoveries.org/results/moore-graph-57). This Lean 4 + Mathlib package formalizes 32 compared theorems = 29 main results (26 abstract claims) plus 3 supporting lemmas/certificates (denom_factorizations, not_isPerfect_of_dvd_56, nonregular_S3_sign_ambiguity; not counted as main results), and 33 tracked claims total (adding 1 library helper edge_subconstituent_krein_exact_values outside comparator.json) across 265 verified declarations explicitly listed in MooreGraph57/Verify.lean. These 32 compared theorems split into 20 unconditional theorems (17 unconditional main results [10 binder-bearing theorems with separate witnesses + 7 closed pure-kernel certificates] + 3 unconditional supporting lemmas/certificates) and 12 conditional main results about a hypothetical degree-57 Moore graph Gamma (proving what any such graph would have to satisfy, without asserting or implying that Gamma exists; conditional on IsMoore57 G, equivalently on the negation of the registered open problem Moore57Nonexistence). Unconditional main certificates include the 3584/9 Delsarte Farkas identity and dual-eigenmatrix Delsarte LP eigenvalue inequalities Q a >= 0 (linear forms P_{h, i}/v_i, not association-scheme Krein parameters q_{ij}^k >= 0), all 189 structure-constant equations [64 vertex, 125 edge], 189 eigenmatrix homomorphism equations, 41 valency-sum equations, all 10,320 principal minors and full quadratic-form PSD of the 0..343 4-cell compressed spectral matrices with strict failure on 344..399, and the 19-semiprime predicate census across the supplied cyclic and Frobenius admissibility predicates over {3, 5, 7, 11, 13, 19}. Remaining irreducible literature barriers (E1 prime-power Brauer quotients, E2 Pierce-Hall PG(2, 7) uniqueness; zero compute-scale barriers) and remaining auxiliary derivations outside Lean are documented in MooreGraph57/BARRIERS.md. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
   - title: "On Moore graphs with diameters 2 and 3"
     authors:
       - "Alan J. Hoffman"
@@ -76,7 +76,7 @@ sources:
       - "Dmitrii V. Paduchikh"
     id: "https://www.mathnet.ru/eng/timm232"
     type: paper
-    location: "Proc. Steklov Inst. Math. 267, Suppl. 1 (2009), S149-S163; zbMATH 5621460"
+    location: "Proc. Steklov Inst. Math. 267, Suppl. 1 (2009), S149-S163; Zbl 1237.05134"
     relationship: independently-proves
     author_endorsement: not-contacted
     note: "Classical automorphism-order analysis of a degree-57 Moore graph (order-7, 49, and 343 obstructions independently proved in moore57_automorphism_order7_49_343)."
@@ -102,7 +102,7 @@ sources:
   - title: "Existence of a Moore graph of degree 57 is still open"
     authors:
       - "Vance Faber"
-      - "John Keegan"
+      - "Jonathan Keegan"
     id: "https://arxiv.org/abs/2210.09577"
     type: paper
     location: "arXiv:2210.09577v6 (2022)"
@@ -236,7 +236,7 @@ sources:
 related_formalizations: []
 
 status:
-  scope: "Lean 4 + Mathlib formalization (zero sorry in Solution.lean and library proofs, zero native_decide, standard axioms only) exposing 32 compared theorems across 265 declarations explicitly listed in MooreGraph57/Verify.lean (20 unconditional compared theorems — 11 binder-bearing with separate non-vacuity witnesses and 9 closed — plus 12 conditional, 32/34 = 94.1% compared ledger claims exact; an internal library helper outside comparator.json separately records the exact rational evaluations (0, 0, 35/18)): including the 3584/9 Delsarte Farkas certificate with dual-eigenmatrix Delsarte LP eigenvalue inequalities Q a >= 0 (linear forms P_{h, i}/v_i, not association-scheme Krein parameters q_{ij}^k >= 0), all 64 vertex- and 125 edge-subconstituent structure-constant identities, the 0..343 4-cell rational PSD scan covering all 10,320 principal minors, and the 19-semiprime predicate census over the supplied cyclic and Frobenius admissibility predicates on {3, 5, 7, 11, 13, 19}, and 12 theorems for any degree-57 Moore graph, if one exists (equivalently, conditional on the negation of the registered open problem MooreGraph57.Moore57Nonexistence, Hoffman and Singleton, 1960), each carrying a kernel-checked L <-> not Moore57Nonexistence receipt in MooreGraph57/Sanity.lean. Only two genuine irreducible literature barriers (E1, E2; zero compute-scale barriers) and open hardening debt remain outside Lean and are documented in MooreGraph57/BARRIERS.md."
+  scope: "Lean 4 + Mathlib formalization (zero sorry in Solution.lean and library proofs, zero native_decide, standard axioms only) covering 32 compared theorems = 29 main results (26 abstract claims) plus 3 supporting lemmas/certificates (denom_factorizations, not_isPerfect_of_dvd_56, nonregular_S3_sign_ambiguity; not counted as main results), 33 tracked claims total (adding 1 library helper edge_subconstituent_krein_exact_values outside comparator.json), and 265 verified declarations explicitly listed in MooreGraph57/Verify.lean. These 32 compared theorems split into 20 unconditional theorems (17 unconditional main results [10 binder-bearing theorems with separate witnesses + 7 closed pure-kernel certificates] + 3 unconditional supporting lemmas/certificates) and 12 conditional main results about a hypothetical degree-57 Moore graph Gamma (stating what any such graph would have to satisfy, without asserting or implying that Gamma exists; conditional on IsMoore57 G, equivalently on the negation of the registered open problem MooreGraph57.Moore57Nonexistence, Hoffman and Singleton, 1960, each carrying a kernel-checked L <-> not Moore57Nonexistence receipt in MooreGraph57/Sanity.lean). Unconditional certificates include the 3584/9 Delsarte Farkas certificate with dual-eigenmatrix Delsarte LP eigenvalue inequalities Q a >= 0 (linear forms P_{h, i}/v_i, not association-scheme Krein parameters q_{ij}^k >= 0), all 64 vertex- and 125 edge-subconstituent structure-constant identities, the 0..343 4-cell rational PSD scan covering all 10,320 principal minors, and the 19-semiprime predicate census over the supplied cyclic and Frobenius admissibility predicates on {3, 5, 7, 11, 13, 19}. Two genuine irreducible literature barriers (E1, E2; zero compute-scale barriers) and remaining auxiliary derivations outside Lean are documented in MooreGraph57/BARRIERS.md."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Quot.sound", "Classical.choice"]
@@ -246,23 +246,23 @@ automation:
     - method: agent
       models: []
       framework: "AI systems"
-      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with the Lean 4 kernel (lake build, Verify.lean) and local comparator tooling; individual AI model versions and session logs are unrecorded in this archive."
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model versions and session logs are unrecorded in this archive."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
         hardware: "cloud and local machines"
-      prompting_notes: "The human author selected the problem scope, built and operated the automated workflow, and curated the published repository; automated AI systems carried out mathematical discovery, proof drafting, Lean 4 formalization, and statement-fidelity checks, while local mechanical checking was performed by the Lean 4 kernel and local comparator tooling (independent mechanical verification takes place through the Palomar submission pipeline)."
+      prompting_notes: "The human author selected the problem scope, built and operated the automated workflow, and curated the published repository; automated AI systems carried out mathematical discovery, proof drafting, Lean 4 formalization, and statement-fidelity checks, while local mechanical checking was performed by the Lean 4 kernel and local comparator tooling (independent Palomar Comparator verification and automated editorial review are pending submission as a separate submission step)."
   spend_usd: "not tracked"
-  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build and Verify.lean axiom checks) and local comparator tooling performed local mechanical proof checking (independent mechanical verification takes place through the Palomar submission pipeline). Specific AI model names, versions, and prompt transcripts are unrecorded in this repository (models: []). No human mathematician has yet refereed the proof."
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are unrecorded in this repository (models: []). No human mathematician has yet refereed the proof."
 
 fidelity:
-  divergences: "Two genuine irreducible literature barriers (zero compute-scale barriers; former E3 retired into pure-kernel Lean 4 via four_cell_rational_psd_scan_0_to_343 and semiprime_19_displacement_census) plus open hardening debt lie outside the pure Lean 4 kernel and are recorded in MooreGraph57/BARRIERS.md: (1) existence/nonexistence of a degree-57 Moore graph (Moore57Nonexistence) is a registered open problem, so the 12 theorems hypothesized on IsMoore57 G hold for any degree-57 Moore graph, if one exists (equivalently, conditional on the negation of Moore57Nonexistence), with L <-> not Moore57Nonexistence receipts in MooreGraph57/Sanity.lean; (2) E1 general prime-power p^k (k >= 2) Brauer-quotient lattice theorem relies on Krull-Schmidt for Z_p P-lattices not yet in Mathlib (the prime-order p case is proved in pure-Z Lean 4); (3) E2 isomorphism of the order-7 projective plane at |C_1 cap C_2| = 343 to PG(2, 7) relies on classical uniqueness of Pierce (1953) and Hall (1953-1954) not yet in Mathlib (all incidence axioms, Q_343 equitability, and the 2793 anti-flag bijection are proved in Lean 4); and (4) open hardening debt covers assembling the checked block-PSD and scalar Delsarte eigenvalue witnesses in terwilliger_400_primal_barrier_witnesses into a full feasible rooted moment matrix, deriving the subconstituent eigenmatrices, 4-cell quotient entries, p in {11, 13, 19} Ishida prime profiles, and general C_{pq}/F_{pq} character-orthogonality identities from graph incidence on IsMoore57 G, and small finite auxiliary Python certificates (p = 7 8-cell intervals, C_7 x C_7 profiles, fixed 2-cell/9-cell checks, 50-vertex Hoffman-Singleton p = 5 witness, and Sidon/Petersen census). Each of the 32 compared theorems matches its stated scope."
+  divergences: "Two genuine irreducible literature barriers (zero compute-scale barriers; former E3 retired into pure-kernel Lean 4 via four_cell_rational_psd_scan_0_to_343 and semiprime_19_displacement_census) plus remaining auxiliary derivations outside Lean are recorded in MooreGraph57/BARRIERS.md: (1) existence/nonexistence of a degree-57 Moore graph (Moore57Nonexistence) is a registered open problem, so the 12 theorems hypothesized on IsMoore57 G are conditional statements about any hypothetical degree-57 Moore graph Gamma (without asserting or implying that such a graph exists; equivalently conditional on the negation of Moore57Nonexistence), with L <-> not Moore57Nonexistence receipts in MooreGraph57/Sanity.lean; (2) E1 general prime-power p^k (k >= 2) Brauer-quotient lattice theorem relies on Krull-Schmidt for Z_p P-lattices not yet in Mathlib (the prime-order p case is proved in pure-Z Lean 4); (3) E2 isomorphism of the order-7 projective plane at |C_1 cap C_2| = 343 to PG(2, 7) relies on classical uniqueness of Pierce (1953) and Hall (1953-1954) not yet in Mathlib (all incidence axioms, Q_343 equitability, and the 2793 anti-flag bijection are proved in Lean 4); and (4) remaining auxiliary derivations outside Lean cover assembling the checked block-PSD and scalar Delsarte eigenvalue witnesses in terwilliger_400_primal_barrier_witnesses into a full feasible rooted moment matrix, deriving the subconstituent eigenmatrices, 4-cell quotient entries, p in {11, 13, 19} Ishida prime profiles, and general C_{pq}/F_{pq} character-orthogonality identities from graph incidence on IsMoore57 G, and small finite auxiliary Python certificates (p = 7 8-cell intervals, C_7 x C_7 profiles, fixed 2-cell/9-cell checks, 50-vertex Hoffman-Singleton p = 5 witness, and Sidon/Petersen census). Each of the 32 compared theorems (29 main results + 3 supporting lemmas/certificates) matches its stated scope."
 
 review:
   status: agent-reviewed
   reviewers:
     - "AI systems (automated statement-fidelity assessment)"
-  notes: "Checked via MooreGraph57/Verify.lean (zero sorry in Solution.lean and audited library modules, zero native_decide, standard axioms only across 265 declarations explicitly listed in MooreGraph57/Verify.lean); Solution.lean is checked against Challenge.lean (which intentionally holds sorry placeholders per the Palomar Comparator interface) using comparator.json. An automated statement-fidelity assessment mapped the 32 formal Lean theorem statements against their informal mathematical statements; the pinned MooreGraph57/fidelity.json records the claim-mapping ledger, non-vacuity witness references, domain/quantifier signoffs (internal auditor session entries and raw verdicts are omitted from the public export). No human mathematician has yet refereed the proof."
+  notes: "Checked via MooreGraph57/Verify.lean (zero sorry in Solution.lean and audited library modules, zero native_decide, standard axioms only across 265 declarations explicitly listed in MooreGraph57/Verify.lean); Solution.lean is checked against Challenge.lean (which intentionally holds sorry placeholders per the Palomar Comparator interface) using comparator.json. An automated statement-fidelity assessment mapped the 32 formal Lean theorem statements against their informal mathematical statements; the pinned MooreGraph57/fidelity.json records the claim-mapping ledger, hypothesis-satisfiability witness references, domain/quantifier signoffs (internal auditor session entries and raw verdicts are omitted from the public export). No human mathematician has yet refereed the proof."
 
 alignment:
   namespace: "MooreGraph57"
@@ -288,11 +288,11 @@ alignment:
     - name: "c15_e7_cut_24_to_17"
       informal: "Exact C_15 E_7 spectral cut: 24 displacement pairs satisfy c15SchurAdmissible, and imposing a_1(15) <= 500 leaves exactly 17."
     - name: "no_wreath_matching_exists_of_not_isPerfect"
-      informal: "Universal non-perfect wreath-product obstruction: for q >= 3, r >= 1, non-perfect finite G, and balanced block partition, no Depth2MatchingSystem q lies in S_r wr G."
+      informal: "Universal non-perfect wreath-product obstruction extending Smith and Montemanni (Mathematics 14(23) (2026), 4318, doi:10.3390/math14234318): for general q >= 3, block size r >= 1 (including imprimitive r >= 2), non-perfect finite G, and balanced block partition, no Depth2MatchingSystem q lies in S_r wr G."
     - name: "not_isPerfect_of_dvd_56"
       informal: "Every finite group G of order dividing 56 with |G| >= 2 is not perfect."
     - name: "moore57_no_wreath_exists_dvd_56"
-      informal: "Elimination of all 28 nontrivial regular block groups of order m >= 2 dividing 56: no Depth2MatchingSystem 56 lies in S_(56/|G|) wr G."
+      informal: "Imprimitive wreath-product obstruction across all 28 nontrivial regular block groups of order m >= 2 dividing 56 (no Depth2MatchingSystem 56 lies in S_(56/|G|) wr G): independently proves in pure-kernel Lean 4 the r = 1 semiregular/regular group-of-derangements case (|G| = 56, 13 groups, established by Smith and Montemanni, Mathematics 14(23) (2026), 4318, doi:10.3390/math14234318, Theorem 3) and extends to block size r >= 2 across the 15 proper-divisor block groups of orders 2, 4, 7, 8, 14, 28."
     - name: "no_half_fiber_bipartition_exists"
       informal: "Group-free half-fiber imprimitivity no-go: for even q >= 4 and |B| = q/2, no Depth2MatchingSystem q preserves {B, B^c}."
     - name: "nonregular_S3_sign_ambiguity"

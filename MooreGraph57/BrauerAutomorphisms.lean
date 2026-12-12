@@ -73,9 +73,9 @@ obstruction theorems for any diameter-2 Moore graph of degree `57` (`IsMoore57 G
      `tr(P_x E_{-8}) = 1`, `tr(P_x E_7) = a_0(x) - 2`, and `a_1(x) = 7 a_0(x) + 35`.
    - Proves **computer-free elimination of `C_{49}`** (`no_order_49_aut`),
      **reduction of order-`49` subgroups to `|Fix(E)| = 2`** (`order_49_subgroup_fix_card_two`),
-     and **unconditional `343 = 7^3 ∤ |Aut(Γ)|`** (`no_subgroup_card_343`, `not_343_dvd_card_aut`).
+     and **`343 = 7^3 ∤ |Aut(Γ)|` for every `IsMoore57 G` (no assumption on `Aut(G)`)** (`no_subgroup_card_343`, `not_343_dvd_card_aut`).
 5. **$C_4$-Isolation, Odd-Order `a_1 ≤ 500`, & `p = 5, a_0 = 0, a_1 = 500` Equitability:**
-   - Proves every prime/odd-order displacement set `dispSet G g k` is strictly `2`-regular,
+   - Proves `dispSet G g k` strictly `2`-regular whenever `g ^ (2 * k)` fixes no vertex of it,
      `a_1(g) ≤ 500` for every odd-order automorphism `g`, and at `orderOf g = 5, a_0 = 0, a_1 = 500`,
      pins `|S_1| = |S_2| = 500`, `e(S_1, S_2) = 5000`, and exact equitable quotient matrix
      `[[2, 10, 45], [10, 2, 45], [10, 10, 37]]`.
@@ -3637,7 +3637,7 @@ theorem no_subgroup_card_343 {G : SimpleGraph V} [DecidableRel G.Adj] (hG : IsMo
     exact_mod_cast hq
   omega
 
-/-- **Unconditional `343 = 7^3 ∤ |Aut(Γ)|`:**
+/-- **`343 = 7^3 ∤ |Aut(Γ)|` for Every `IsMoore57 G` (No Assumption on `Aut(G)`):**
 For every degree-57 Moore graph `G`, `343` does not divide `|Aut(G)|`. -/
 theorem not_343_dvd_card_aut {G : SimpleGraph V} [DecidableRel G.Adj] (hG : IsMoore57 G) :
     ¬ 343 ∣ Nat.card (G ≃g G) := by

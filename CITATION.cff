@@ -2,7 +2,7 @@ cff-version: 1.2.0
 type: software
 message: "If you use or cite this Lean 4 formalization, please cite it using the metadata below."
 title: "Structural, Spectral, Imprimitivity, and Automorphism Obstructions for a Moore Graph of Degree 57"
-abstract: "Lean 4 + Mathlib formalization of 32 compared theorems (20 unconditional and 12 conditional) for a hypothetical degree-57 Moore graph. The 12 conditional theorems hold for any degree-57 Moore graph, if one exists (equivalently, conditional on the negation of Moore57Nonexistence). Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+abstract: "Lean 4 + Mathlib formalization of 32 compared theorems: 20 unconditional (17 main results + 3 supporting lemmas/certificates) and 12 conditional main results (29 main + 3 supporting overall) for a hypothetical degree-57 Moore graph. The 12 conditional theorems hold for any degree-57 Moore graph, if one exists (equivalently, conditional on the negation of Moore57Nonexistence). Generated and checked by AI systems. No human mathematician has yet refereed the proof."
 authors:
   - family-names: "Hughes"
     given-names: "Tyler B."

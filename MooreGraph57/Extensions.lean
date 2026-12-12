@@ -32,8 +32,8 @@ diameter-2 Moore graph of degree `57` (`IsMoore57 G`):
      `comparator.json`) proving the exact rational Delsarte LP eigenvalue evaluations `(0, 0, 35 / 18)`
      (and symmetric `0`; linear forms `P_{h, i}/v_i`, not Krein parameters `q_{ij}^k`) together with the five-coordinate primal sum `3584 / 9`.
 2. **Bordered-PSD `≤ 400` Bound, Rational Block-PSD / Delsarte Eigenvalue Checks, & `48 × 48` Subgrid Rigidity:**
-   - `terwilliger_bordered_psd_trace_le_400`: unconditional `X.trace ≤ 400` for every
-     bordered rational PSD moment matrix `X` vanishing on edges of `G`.
+   - `terwilliger_bordered_psd_trace_le_400`: `X.trace ≤ 400` for every `IsMoore57 G`
+     (no assumption on `Aut(G)`) and every bordered rational PSD moment matrix `X` vanishing on edges of `G`.
    - `terwilliger_400_primal_barrier_witnesses`: exact rational objective-`400` sums,
      block-PSD quadratic-form inequalities, and scalar Delsarte eigenvalue checks across both
      vertex-rooted and both edge-rooted branches (assembly into a full feasible rooted moment
@@ -268,11 +268,11 @@ theorem edge_subconstituent_krein_exact_values :
     (1 : ℚ) + (9 / 2970) * 385 + (-1 / 55) * (55 / 9) + (-1 / 55) * (55 / 9) = 35 / 18 := by
   refine ⟨?_, ?_, ?_, ?_, ?_⟩ <;> norm_num
 
-/-- **Unconditional Bordered-PSD / Terwilliger SDP Upper Bound `≤ 400`:**
+/-- **Bordered-PSD / Terwilliger SDP Upper Bound `≤ 400` for Every `IsMoore57 G` (No Assumption on `Aut(G)`):**
 For every rational PSD matrix `X : Matrix V V ℚ` (`∀ w, 0 ≤ wᵀ X w`) vanishing on all edges
 of `IsMoore57 G` and satisfying the bordered Schur-complement inequality
-`(tr X)^2 ≤ ∑_{u, v} X_{u v}`, we have `tr X ≤ 400` unconditionally (without assuming
-vertex-transitivity). -/
+`(tr X)^2 ≤ ∑_{u, v} X_{u v}`, we have `tr X ≤ 400` (for every `IsMoore57 G`, with no assumption on
+`Aut(G)` or vertex-transitivity). -/
 theorem terwilliger_bordered_psd_trace_le_400 {V : Type*} [Fintype V] [DecidableEq V]
     {G : SimpleGraph V} [DecidableRel G.Adj]
     (hG : IsMoore57 G) (X : Matrix V V ℚ)
@@ -837,7 +837,7 @@ private theorem comm_mul_pow {α : Type*} [Monoid α] {x y : α} (hcomm : x * y 
       _ = (x ^ n * x) * (y ^ n * y) := by simp [mul_assoc]
       _ = x ^ (n + 1) * y ^ (n + 1) := by rw [← pow_succ, ← pow_succ]
 
-/-- **`C_15` Unconditional Fixed-Point Collapse & Spectral Bounds:**
+/-- **`C_15` Fixed-Point Collapse & Spectral Bounds for Every `IsMoore57 G` (No Assumption on `Aut(G)`):**
 If `x, y : G ≃g G` commute with `orderOf x = 5` and `orderOf y = 3`, then:
 - `a_0(x) = 0`, `a_0(y) = 10`, `a_0(x * y) = 0`,
 - `orderOf (x * y) = 15`,
@@ -2220,7 +2220,8 @@ theorem moore57_spectral_and_hoffman_rigidity {V : Type*} [Fintype V] [Decidable
 /-- **Neighborhood Faithfulness & Order-`7` / `49` / `343` Automorphism Obstructions on `IsMoore57 G`:**
 Combines neighborhood faithfulness, order-`7` star-fixing & Brauer spectral traces,
 computer-free elimination of order-`49` automorphisms (`C_49`), reduction of order-`49`
-subgroups to `|Fix(E)| = 2`, and unconditional elimination of `343 = 7^3 ∤ |Aut(G)|`. -/
+subgroups to `|Fix(E)| = 2`, and elimination of `343 = 7^3 ∤ |Aut(G)|` for every `IsMoore57 G`
+(no assumption on `Aut(G)`). -/
 theorem moore57_automorphism_order7_49_343 {V : Type*} [Fintype V] [DecidableEq V]
     {G : SimpleGraph V} [DecidableRel G.Adj] (hG : IsMoore57 G) :
     (∀ (h : G ≃g G) (v₀ : V), h v₀ = v₀ → (∀ u ∈ G.neighborFinset v₀, h u = u) → h = 1) ∧
@@ -2270,8 +2271,8 @@ theorem moore57_odd_order_and_p5_equitability {V : Type*} [Fintype V] [Decidable
 
 /-- **Order-`3`, Order-`5`, `C_15`, Commuting Order-`3`/`25`, & `C_65` Obstructions on `IsMoore57 G`:**
 Combines order-`3` pinning (`a_0 = 10, a_1 = 0`), order-`5` trichotomy (`a_0 ∈ {0, 5, 50}`),
-unconditional `C_15` fixed-point collapse `(0, 10, 0)` with `a_1(5) ≤ 500, a_1(15) ≤ 500`,
-unconditional elimination of commuting order-`3` and order-`25` subgroups, and unconditional
+`C_15` fixed-point collapse `(0, 10, 0)` with `a_1(5) ≤ 500, a_1(15) ≤ 500` for every `IsMoore57 G`
+(no assumption on `Aut(G)`), elimination of commuting order-`3` and order-`25` subgroups, and
 elimination of `C_65`. -/
 theorem moore57_c15_c65_automorphism_obstructions {V : Type*} [Fintype V] [DecidableEq V]
     {G : SimpleGraph V} [DecidableRel G.Adj] (hG : IsMoore57 G) :

@@ -2,8 +2,8 @@
   "schema_version": 2,
   "target": "MooreGraph57",
   "spec_module": "Challenge",
-  "sources_sha256": "3dbd8c41187685d480e8f4a22d0cb3741cc1f8eae6af96922adb71c682d46858",
-  "scope": "32 compared theorems in Challenge.lean/comparator.json: 20 unconditional theorems (11 binder-bearing, each with a separate non-vacuity witness, and 9 closed statements) and 12 theorems about any degree-57 Moore graph, conditional on the negation of the registered open problem Moore57Nonexistence, each with a kernel-checked receipt that its hypothesis is equivalent to that negation. 1 internal constant-arithmetic helper lemma (edge_subconstituent_krein_exact_values) is retained pure-kernel in the library outside comparator.json. MooreGraph57/Verify.lean explicitly lists and checks 265 declarations (additional public helper declarations live in TableIdentitiesCore.lean and SemiprimeCert.lean). The claims listed in this file are 32 exact compared claims + 2 unformalized external literature barriers (E1, E2) = 34 ledger claims.",
+  "sources_sha256": "636a12b1b4d15cc2027cb84fe2ba7dc77afa325977271c8640b95615cad1a88d",
+  "scope": "32 compared theorems in Challenge.lean/comparator.json = 29 main + 3 supporting, split as 20 unconditional (17 unconditional main + 3 unconditional supporting: C03 denom_factorizations, C13 not_isPerfect_of_dvd_56, C16 nonregular_S3_sign_ambiguity) + 12 conditional main (C22-C33, each hypothesized on IsMoore57 G and holding for every IsMoore57 G with no assumption on Aut(G); conditional on the negation of the registered open problem Moore57Nonexistence). Of the 20 unconditional theorems, 11 are binder-bearing (10 main + supporting C13) and 9 are closed statements (7 main + supporting C03, C16). MooreGraph57/Sanity.lean gives 11 ordinary hypothesis-satisfiability witnesses (exists-binders-True, SF-247) for the 11 binder-bearing unconditional theorems, and 12 kernel-checked receipts that each conditional theorem's hypothesis proposition L is equivalent to not Moore57Nonexistence. C09 is intentionally absent from C01..C33: former C09, MooreGraph57.edge_subconstituent_krein_exact_values (MooreGraph57/Extensions.lean), is retained as a pure-kernel internal constant-arithmetic library helper outside comparator.json (pruned from the compared list per Class G2, not counted among the 32 compared theorems; documented in the informal claim ledger and listed with in_main false in the paper trust-boundary). is_main follows papers/moore-graph-57/draft3/trust-boundary.json in_main: true on the 29 main compared claims, false on C03, C13, C16, E1 and E2. MooreGraph57/Verify.lean explicitly lists and checks 265 declarations (additional public helper declarations live in TableIdentitiesCore.lean and SemiprimeCert.lean). Ledger: 32 exact compared claims + 2 unformalized external literature barriers (E1, E2) = 34 claims.",
   "external_hypotheses": [],
   "out_of_scope_note": "Two claims are outside Lean as external literature barriers: E1, the general prime-power Brauer-quotient lattice theorem (Krull-Schmidt for p-permutation lattices and Brauer quotients are not in Mathlib; the prime-order case is C05), and E2, uniqueness of the order-7 projective plane as PG(2, 7) (not in Mathlib; all incidence axioms are C31). No compute-scale barrier remains: the former barrier E3 is retired into C21 (19-semiprime census), with its 4-cell scan in C20. Open hardening debt: assembling a rooted Terwilliger moment matrix (C10); deriving from IsMoore57 G the supplied scheme arrays (C18, C19), the 4-cell quotient entries (C20), and the semiprime profile inputs of C21 (the p in {11, 13, 19} profiles, the fixed-edge pairings and orbit-counting bounds of the p = 5 and p = 7 profiles, the fixed-subgraph shape list, and the C_pq/F_pq character-orthogonality identities); and small auxiliary rational certificates checked outside Lean. Moore57Nonexistence itself is neither proved nor refuted.",
   "open_problems": [
@@ -21,7 +21,7 @@
       "lean_theorem": "MooreGraph57.hoffman_singleton_degree",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": false,
+      "is_main": true,
       "lean_statement_sha256": "3c0cbaad7d0f9ecc4fe81e6def13ca527fb9e8794450d7295c6a2945816e9d28",
       "nonvacuous_witness": "MooreGraph57.Sanity.nonvac_hoffman_singleton_degree"
     },
@@ -31,7 +31,7 @@
       "lean_theorem": "MooreGraph57.exists_depth2MatchingSystem_of_isMooreGraph",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": false,
+      "is_main": true,
       "lean_statement_sha256": "e1e2616dc0836235074e025119b5ce5d33e779aec90c04b08b987a632139c65a",
       "nonvacuous_witness": "MooreGraph57.Sanity.nonvac_exists_depth2MatchingSystem_of_isMooreGraph"
     },
@@ -51,7 +51,7 @@
       "lean_theorem": "MooreGraph57.exists_petersen_p3_p5_brauer_counterexamples",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": false,
+      "is_main": true,
       "lean_statement_sha256": "e7bb9a19bdb14f166193710bcb64f5f05ae73081501ff3d8e42405248f063dbc",
       "nonvacuous_witness": ""
     },
@@ -61,7 +61,7 @@
       "lean_theorem": "MooreGraph57.prime_order_brauer_trace_rank",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": false,
+      "is_main": true,
       "lean_statement_sha256": "b8b614ebcee5e42d76d5189f1e246075995cc91eaac17f3a5570dd8d11938558",
       "nonvacuous_witness": "MooreGraph57.Sanity.nonvac_prime_order_brauer_trace_rank"
     },
@@ -71,7 +71,7 @@
       "lean_theorem": "MooreGraph57.dispSet_two_regular",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": false,
+      "is_main": true,
       "lean_statement_sha256": "3ba79684b003b264156c110ec6765a3c574ff7a2b427209ac0ecb4fe6d0c1dd0",
       "nonvacuous_witness": "MooreGraph57.Sanity.nonvac_dispSet_two_regular"
     },
@@ -81,7 +81,7 @@
       "lean_theorem": "MooreGraph57.frobenius_all_four_disjoint",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": false,
+      "is_main": true,
       "lean_statement_sha256": "74b8eb077f401f16226d8579853e76b389e0fcc80c4601eddaa7730f251588a5",
       "nonvacuous_witness": "MooreGraph57.Sanity.nonvac_frobenius_all_four_disjoint"
     },
@@ -91,7 +91,7 @@
       "lean_theorem": "MooreGraph57.edge_subconstituent_delsarte_farkas",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": false,
+      "is_main": true,
       "lean_statement_sha256": "2faff88e907711bae3813244d276c09f48f7b0ab56f4ee95134cc3b823fdc9f8",
       "nonvacuous_witness": "MooreGraph57.Sanity.nonvac_edge_subconstituent_delsarte_farkas"
     },
@@ -101,7 +101,7 @@
       "lean_theorem": "MooreGraph57.terwilliger_400_primal_barrier_witnesses",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": false,
+      "is_main": true,
       "lean_statement_sha256": "abd4e36687f34397a0faa09e0a12ea855703f989a2e8fbdad96d195e19befa4a",
       "nonvacuous_witness": ""
     },
@@ -111,7 +111,7 @@
       "lean_theorem": "MooreGraph57.c15_e7_cut_24_to_17",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": false,
+      "is_main": true,
       "lean_statement_sha256": "7480364c7bc78a74a6e166e461eda97b7385ec217819191a727e77032f0c1f14",
       "nonvacuous_witness": ""
     },
@@ -121,7 +121,7 @@
       "lean_theorem": "MooreGraph57.no_wreath_matching_exists_of_not_isPerfect",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": false,
+      "is_main": true,
       "lean_statement_sha256": "8a22aa995cb67bb790fe4acab959edbf9d8c72ca707e45338936d523bebdff57",
       "nonvacuous_witness": "MooreGraph57.Sanity.nonvac_no_wreath_matching_exists_of_not_isPerfect"
     },
@@ -151,7 +151,7 @@
       "lean_theorem": "MooreGraph57.no_half_fiber_bipartition_exists",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": false,
+      "is_main": true,
       "lean_statement_sha256": "1c0fc742a791f638938abd8eeb77c5aad58f6c82d9c2b72696c9608b3a291893",
       "nonvacuous_witness": "MooreGraph57.Sanity.nonvac_no_half_fiber_bipartition_exists"
     },
@@ -171,7 +171,7 @@
       "lean_theorem": "MooreGraph57.gauge_action_stabilizer_exact",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": false,
+      "is_main": true,
       "lean_statement_sha256": "8374d5e0de0bdd9595cf228fc6f041bf65dd96116fba3d6a248c6e788bcc9b9d",
       "nonvacuous_witness": "MooreGraph57.Sanity.nonvac_gauge_action_stabilizer_exact"
     },
@@ -181,7 +181,7 @@
       "lean_theorem": "MooreGraph57.vertexSubconstituent_scheme_structure_identities",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": false,
+      "is_main": true,
       "lean_statement_sha256": "e5e22245937f543354af204054c93db3928ea05a47b393d3fd697736874cfd00",
       "nonvacuous_witness": ""
     },
@@ -191,7 +191,7 @@
       "lean_theorem": "MooreGraph57.edgeSubconstituent_scheme_structure_identities",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": false,
+      "is_main": true,
       "lean_statement_sha256": "b7bac1f5774b9751e3fada838b3df720e4d0988020afe3fff258d091397d2509",
       "nonvacuous_witness": ""
     },
@@ -221,7 +221,7 @@
       "lean_theorem": "MooreGraph57.moore57_spectral_and_hoffman_rigidity",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": false,
+      "is_main": true,
       "lean_statement_sha256": "77eb0e61c323b0a4da81ec5f7c88aa2b872a7a35f73f2e68e8e8910f4a06ceaf",
       "nonvacuous_witness": "",
       "nonvacuity_class": "conditional-on-open-problem",
@@ -247,7 +247,7 @@
       "lean_theorem": "MooreGraph57.moore57_odd_order_and_p5_equitability",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": false,
+      "is_main": true,
       "lean_statement_sha256": "83fda370123860b2ea2083a94904e433f108efe3f2baced15b2d6961d09aadb5",
       "nonvacuous_witness": "",
       "nonvacuity_class": "conditional-on-open-problem",
@@ -260,7 +260,7 @@
       "lean_theorem": "MooreGraph57.moore57_c15_c65_automorphism_obstructions",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": false,
+      "is_main": true,
       "lean_statement_sha256": "96bbbdef7c766daca9b5c21bf6673a57ece63910e21243c64251d6af65c056a5",
       "nonvacuous_witness": "",
       "nonvacuity_class": "conditional-on-open-problem",
@@ -286,7 +286,7 @@
       "lean_theorem": "MooreGraph57.coclique_secondNeighborhood_le_399",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": false,
+      "is_main": true,
       "lean_statement_sha256": "f07c5fad4596ac42761ab3b84077e7626eb2c2b8183fe4a79fe0e8c54269f328",
       "nonvacuous_witness": "",
       "nonvacuity_class": "conditional-on-open-problem",
@@ -312,7 +312,7 @@
       "lean_theorem": "MooreGraph57.moore57_edge_disjoint_400_coclique_rigidity",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": false,
+      "is_main": true,
       "lean_statement_sha256": "484e1fcdd12195b69b8471b0882c506e3e239a5067d7c308c46118bed106d1fd",
       "nonvacuous_witness": "",
       "nonvacuity_class": "conditional-on-open-problem",
@@ -325,7 +325,7 @@
       "lean_theorem": "MooreGraph57.moore57_subgraph_and_packing_bounds",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": false,
+      "is_main": true,
       "lean_statement_sha256": "1e1466220b074c6d50aba6f45a725e19fec22bd68d0d1d6c1235cce9c05903cf",
       "nonvacuous_witness": "",
       "nonvacuity_class": "conditional-on-open-problem",
@@ -338,7 +338,7 @@
       "lean_theorem": "MooreGraph57.moore57_coclique_343_rigidity",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": false,
+      "is_main": true,
       "lean_statement_sha256": "8dcc7c67f6a18d6e2eed738d418e06f54a4f8a504337fd6c2f1a5a8040497da8",
       "nonvacuous_witness": "",
       "nonvacuity_class": "conditional-on-open-problem",
@@ -351,7 +351,7 @@
       "lean_theorem": "MooreGraph57.moore57_regular_and_coloring_rigidity",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": false,
+      "is_main": true,
       "lean_statement_sha256": "9ccedc75b74590c951b0a2b43489e40df05144eafeb4427b5908aa93e851833e",
       "nonvacuous_witness": "",
       "nonvacuity_class": "conditional-on-open-problem",
@@ -364,7 +364,7 @@
       "lean_theorem": "MooreGraph57.moore57_no_per_fiber_half_bipartition_exists",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": false,
+      "is_main": true,
       "lean_statement_sha256": "0f18d2bdc4319d597aa65d0286dad3570da8c48b7bbc11072ad70d2309acfd3d",
       "nonvacuous_witness": "",
       "nonvacuity_class": "conditional-on-open-problem",
@@ -583,5 +583,6 @@
       "declaration": "MooreGraph57.vertexSchemeP",
       "justification": "The formal specification lines 185-193: the declaration has codomain ℤ and contains no binary subtraction. The minus signs are the negative ℤ entries -1, -55, -7 and -8 of the first eigenmatrix, written as integer literals."
     }
-  ]
+  ],
+  "shipped_source_files": 15
 }

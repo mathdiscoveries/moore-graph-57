@@ -4,38 +4,81 @@
   "files": [
     {
       "path": "Challenge.lean",
-      "source_sha256": "0ba3de0e0203b7797047dab8263c3377764a36113ee7eeda3328a8d9f9c061f9",
+      "source_sha256": "d0665ef2e65c3de40723ea817015fcb3404cd78d30f2c36b9b735944a134d3ac",
       "source_lines": 874,
-      "reader_sha256": "0ba3de0e0203b7797047dab8263c3377764a36113ee7eeda3328a8d9f9c061f9",
+      "reader_sha256": "d0665ef2e65c3de40723ea817015fcb3404cd78d30f2c36b9b735944a134d3ac",
       "reader_lines": 874,
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
-      "dossier_sha256": "69e66666abba507655676c7e1a9846ddd89d48d99f7b38c9ccecc4687afd3509"
+      "dossier_sha256": "1bac385f9215564f61246dd7894dddbe2a4eccac0e12efa5c2674bbd63fac65e",
+      "dossier_code_sha256": "ed35e3648560fd2c798b2dd581b2f3dd212a0c9c2800bd069f8470affe20e943",
+      "dossier_sha256s": [
+        "1bac385f9215564f61246dd7894dddbe2a4eccac0e12efa5c2674bbd63fac65e",
+        "69e66666abba507655676c7e1a9846ddd89d48d99f7b38c9ccecc4687afd3509"
+      ]
     },
     {
-      "path": "MooreGraph57/BARRIERS.md",
-      "source_sha256": "dcfbd06335c0f566bc0c78f2c67528872fe099ec75e31b45abf7bd3e733b8244",
-      "source_lines": 58,
-      "reader_sha256": "a1eb2fd80c3ec84f00bcfbd9fb01e41cd59ff38f76db5c6cc4e1c99cb25c0f13",
-      "reader_lines": 58,
-      "summary": "standalone reader metadata export"
+      "path": "MooreGraph57/Basic.lean",
+      "source_sha256": "c653dcd458df2c5be0cb8ffedd3bce7f057b4ef516ee27fe8768d394811b53e4",
+      "source_lines": 1280,
+      "reader_sha256": "c653dcd458df2c5be0cb8ffedd3bce7f057b4ef516ee27fe8768d394811b53e4",
+      "reader_lines": 1280,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "4517cbd856f5d0805074a79b7bf558ed6fc6c9682deb7b7a26052e11d963581d",
+      "dossier_code_sha256": "7fd734a4dd7edc84b0e76d9b835f4366793f37c52ac6523ae1fc6da00b8f8694"
+    },
+    {
+      "path": "MooreGraph57/BrauerAutomorphisms.lean",
+      "source_sha256": "825c630e9fb064573f4afc9f372cac1a6cfed385001ee9783294f5e53751ee62",
+      "source_lines": 4084,
+      "reader_sha256": "825c630e9fb064573f4afc9f372cac1a6cfed385001ee9783294f5e53751ee62",
+      "reader_lines": 4084,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "123f730ab6baaf1112ec4f9b4564acc9a6e489609d91a1e5927b386021ff9b87",
+      "dossier_code_sha256": "9a29816f6c076bb0ade64544122fee82c51b7445a789161b84b96c82d52dc602",
+      "dossier_sha256s": [
+        "123f730ab6baaf1112ec4f9b4564acc9a6e489609d91a1e5927b386021ff9b87",
+        "2d837a17651f21a84320b78656866ee9bf0a202cace1b0a710b6ae6b1d9e7d2e"
+      ]
     },
     {
       "path": "MooreGraph57/Extensions.lean",
-      "source_sha256": "c5ad4129408b565f4ec2c0ceb7af90dc0e7c24570d28b1b20932ec425d660059",
-      "source_lines": 2409,
-      "reader_sha256": "c5ad4129408b565f4ec2c0ceb7af90dc0e7c24570d28b1b20932ec425d660059",
-      "reader_lines": 2409,
+      "source_sha256": "a728d07eba0d77b9f2d4c0d8249060ad113b744f5cff35bd9f656673d5ac8857",
+      "source_lines": 2410,
+      "reader_sha256": "a728d07eba0d77b9f2d4c0d8249060ad113b744f5cff35bd9f656673d5ac8857",
+      "reader_lines": 2410,
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
-      "dossier_sha256": "8b3ab0673cb9c34d558dde02553f04e8f0585f6d0d99b1ff5b70689f8582262b"
+      "dossier_sha256": "8b3ab0673cb9c34d558dde02553f04e8f0585f6d0d99b1ff5b70689f8582262b",
+      "dossier_code_sha256": "e9b2a2c6b30298431a9bce1ad5efec7050ae9bb121a468a33d6e9a6aefb22409"
     },
     {
       "path": "MooreGraph57/Sanity.lean",
-      "source_sha256": "864e9bf7c2a7cec98cc38805f65e45fb03fb575b18e1743d1ea060accbceb89a",
+      "source_sha256": "7a37be99a91be9443ba529d5746da01cc58baebbfe5afa81a8b8b46a68d31d42",
       "source_lines": 769,
-      "reader_sha256": "864e9bf7c2a7cec98cc38805f65e45fb03fb575b18e1743d1ea060accbceb89a",
+      "reader_sha256": "7a37be99a91be9443ba529d5746da01cc58baebbfe5afa81a8b8b46a68d31d42",
       "reader_lines": 769,
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
-      "dossier_sha256": "434bd29c3eb74acec168babee0a3bff3a69fcb3e2816b44c14914cd052edf1c0"
+      "dossier_sha256": "434bd29c3eb74acec168babee0a3bff3a69fcb3e2816b44c14914cd052edf1c0",
+      "dossier_code_sha256": "46152b269385aa9f6c29ec87c484d948e4bf88765961d4583d8c4bc08164ad4e"
+    },
+    {
+      "path": "MooreGraph57/SemiprimeCensus.lean",
+      "source_sha256": "06d663e03de52ff5b05ef9127eac2759e2c219efbc59b65bef9235207ca3a67d",
+      "source_lines": 1264,
+      "reader_sha256": "06d663e03de52ff5b05ef9127eac2759e2c219efbc59b65bef9235207ca3a67d",
+      "reader_lines": 1264,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "1c56354b63c2c53bfa9d1ef1e72b29f320d34fb693e80f06efa4c4c1e0959e3a",
+      "dossier_code_sha256": "9d8326d6cef6c36d58985187fb3b3c1ad0f2aba1858ea670e4a5991154f31f83"
+    },
+    {
+      "path": "MooreGraph57/SubgraphRigidity.lean",
+      "source_sha256": "1e64f27f136c4b993afb35bfac7333106e0161a248adfed2b9499663f8083139",
+      "source_lines": 1228,
+      "reader_sha256": "1e64f27f136c4b993afb35bfac7333106e0161a248adfed2b9499663f8083139",
+      "reader_lines": 1228,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "61ddcbe5243ab78453ebb1505499486696d9803f48ed6b02436fa3e30be06f06",
+      "dossier_code_sha256": "0982c3af9b7b2192fa749f318d9d430a8da2d06c0d3c85958d3464ceb00e8bdb"
     },
     {
       "path": "MooreGraph57/Verify.lean",
@@ -44,31 +87,40 @@
       "reader_sha256": "a7969aa4020de397d9e013783219ff4a1637a980f620767f984a602eb5f8f885",
       "reader_lines": 566,
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
-      "dossier_sha256": "1e558aa45c3c51efc07b81e3131bf703155a7c97a759bdf68acc04c13198adf1"
+      "dossier_sha256": "1e558aa45c3c51efc07b81e3131bf703155a7c97a759bdf68acc04c13198adf1",
+      "dossier_code_sha256": "8812d21b3fa8aca7aaa793a9b3446da14d0fadf9f25a459aa5c62eea8ca41018"
     },
     {
       "path": "MooreGraph57/fidelity.json",
-      "source_sha256": "d2726adb178f8732cd01853f25368168532a022a8879ad0856b71b844cae59a8",
-      "source_lines": 684,
-      "reader_sha256": "b0cac04df078a880c66974cbe093c3460afe5aedc2a4be9f7dda7564823dda63",
-      "reader_lines": 587,
-      "summary": "standalone reader metadata export"
+      "source_sha256": "07b6a622c33ec58b0746609547ff6923edf5b0c7239f26411e4ad21fc0d4c4f1",
+      "source_lines": 699,
+      "reader_sha256": "86dfad12f7f4a93746a56285bbf6c14ef8edb286d646294dbc3d127d532cdfd5",
+      "reader_lines": 588,
+      "summary": "standalone reader metadata export; shipped source digests recomputed"
     },
     {
       "path": "MooreGraph57/receipt.json",
-      "source_sha256": "9225f21aa655e0e831651fe7a235d8b4b6b4cd6fe415b45b236678fb4a47b37b",
-      "source_lines": 4962,
-      "reader_sha256": "cc39bbdee22ef1fca032050b220278d320d391908da316c90e7083bc77203989",
-      "reader_lines": 4943,
+      "source_sha256": "2c308472f0f1bf23634e56ee81c1ee90e9f0b8ab8d5b1bbfec9ad1ed43f55eec",
+      "source_lines": 5524,
+      "reader_sha256": "572fddfcdeea918654ada2dfba6a7b2cc29024c5404ee7ab257bb5fec55ba17b",
+      "reader_lines": 5072,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "README.md",
-      "source_sha256": "9539f49e4a20722cd01fe4bf5a57379e1050d3a75341733d3c9069c1c3d93c68",
-      "source_lines": 80,
-      "reader_sha256": "bb0364dfca26651c6f0f793c7b3596f5fa62429f8f9a9bcc2e772ca3c53294fb",
-      "reader_lines": 82,
+      "source_sha256": "e6c6ac418060c5dc6980ecc01c22c4579e3a0fcfce1ef9bcb43b61a99b8a9378",
+      "source_lines": 89,
+      "reader_sha256": "4bad0bb432d7a3eecc3a35faa65394da69da445ea48f85b05555fc3c30464934",
+      "reader_lines": 91,
       "summary": "reader checksum note added"
+    },
+    {
+      "path": "formalization.yaml",
+      "source_sha256": "465e346d360c3b696884c59702777b7326b80b8651560533bfa6560d60f9ec4b",
+      "source_lines": 333,
+      "reader_sha256": "a6562c58c6b75b43b2d0acacf3223cc55242a6d99fd1a85073d5576783e61c75",
+      "reader_lines": 333,
+      "summary": "standalone reader metadata export"
     }
   ]
 }

@@ -6,7 +6,7 @@
     }
   ],
   "title": "Structural, Spectral, Imprimitivity, and Automorphism Obstructions for a Moore Graph of Degree 57",
-  "description": "Lean 4 + Mathlib formalization exposing 32 compared theorems (32/34 exact: 20 unconditional — 11 binder-bearing with separate non-vacuity witnesses and 9 closed — including the 3584/9 Delsarte Farkas identity and dual-eigenmatrix Delsarte LP eigenvalue inequalities Q a >= 0 [linear forms P_{h, i}/v_i, not association-scheme Krein parameters q_{ij}^k >= 0], all 189 structure-constant equations [64 vertex, 125 edge], 189 eigenmatrix homomorphism equations, 41 valency-sum equations, all 10,320 principal minors and full quadratic-form PSD of the 0..343 4-cell compressed spectral scan, and the 19-semiprime predicate census across the supplied cyclic C_{pq} and Frobenius F_{pq} admissibility predicates over {3, 5, 7, 11, 13, 19}; plus 12 for any degree-57 Moore graph, if one exists — equivalently, conditional on the negation of the registered open problem Moore57Nonexistence) across 265 declarations explicitly listed in MooreGraph57/Verify.lean covering spectral idempotents, pure-Z prime-order Brauer trace-rank, wreath-product and half-fiber imprimitivity no-go theorems, exact gauge stabilizer, subgraph and 9-coloring rigidity, edge-subconstituent and bordered-PSD <= 400 bounds with rational block-PSD and scalar Delsarte LP eigenvalue checks (without assembling a full feasible rooted moment matrix), and automorphism obstructions including 343 nmid |Aut(Gamma)| (zero sorry in Solution.lean and library proofs, zero native_decide, standard axioms only). Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
+  "description": "Lean 4 + Mathlib formalization covering 32 compared theorems = 29 main results (26 abstract claims) plus 3 supporting lemmas/certificates (denom_factorizations, not_isPerfect_of_dvd_56, nonregular_S3_sign_ambiguity; not counted as main results), and 33 tracked claims total (adding 1 library helper outside comparator.json), across 265 verified declarations explicitly listed in MooreGraph57/Verify.lean (zero sorry in Solution.lean and library proofs, zero native_decide, standard axioms only). Twenty of the 32 compared theorems are unconditional (17 unconditional main results [10 binder-bearing theorems with separate witnesses + 7 closed pure-kernel certificates] plus 3 unconditional supporting lemmas/certificates), covering the Hoffman-Singleton degree theorem, depth-2 matching extraction, Petersen p = 3 and p = 5 counterexamples, the pure-Z prime-order Brauer trace-rank theorem, the general wreath-product and half-fiber imprimitivity no-go theorems (independently proving in Lean 4 the r = 1 regular/semiregular group-of-derangements case of Smith and Montemanni, Mathematics 14(23) (2026), 4318, doi:10.3390/math14234318, and extending to imprimitive S_r wr G for r >= 2, general q >= 3 with non-perfect G, and group-free half-fiber bounds), the exact gauge stabilizer, the 3584/9 Delsarte Farkas identity and dual-eigenmatrix Delsarte LP eigenvalue inequalities Q a >= 0 (not association-scheme Krein parameters), all 189 structure-constant equations (64 vertex, 125 edge), 189 eigenmatrix homomorphism equations, 41 valency-sum equations, all 10,320 principal minors and full quadratic-form PSD of the 0..343 4-cell compressed spectral scan, rational block-PSD and scalar Delsarte LP eigenvalue checks at objective 400 (without assembling a full feasible rooted moment matrix), and the 19-semiprime predicate census over {3, 5, 7, 11, 13, 19}. The remaining 12 main results are conditional statements about a hypothetical degree-57 Moore graph Gamma (proving what any such graph would have to satisfy, without asserting or implying that Gamma exists; conditional on IsMoore57 G, equivalently on the negation of the registered open problem Moore57Nonexistence), covering spectral idempotents, the graph-specific per-fiber half-bipartition obstruction, subgraph and 9-coloring rigidity, edge-subconstituent rigidity and the bordered-PSD trace bound <= 400 (tr X <= 400), and automorphism obstructions including 343 nmid |Aut(Gamma)|. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
   "upload_type": "software",
   "access_right": "open",
   "license": "apache-2.0",
@@ -58,6 +58,11 @@
       "resource_type": "publication-article"
     },
     {
+      "identifier": "https://doi.org/10.3390/math14234318",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
       "identifier": "arXiv:2610.04815",
       "relation": "references",
       "resource_type": "publication-preprint"
@@ -69,6 +74,46 @@
     },
     {
       "identifier": "10.2307/2031829",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "arXiv:1812.05353",
+      "relation": "references",
+      "resource_type": "publication-thesis"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/0095-8956(74)90072-0",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/978-3-642-74341-2",
+      "relation": "references",
+      "resource_type": "publication-book"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/0021-8693(71)90087-1",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1017/S0305004100048015",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1090/S0002-9939-1985-0773988-9",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.37236/35",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.3390/sym16121563",
       "relation": "references",
       "resource_type": "publication-article"
     }

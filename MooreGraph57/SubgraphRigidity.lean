@@ -38,8 +38,8 @@ and chromatic/regular-subgraph theorems for any diameter-2 Moore graph of degree
 3. **Disjoint `400`-Coclique Packing Bound (`t ≤ 7`):**
    - At most `7` pairwise disjoint `400`-cocliques exist in `Γ` (`t = 8` ruled out via
      `8 × 8 = 64 > 57`).
-4. **Sharp `343` Coclique Intersection Gap & $\operatorname{PG}(2, 7)$
-   Anti-Flag Boundary Rigidity:**
+4. **Coclique Intersection Upper Bound (`≤ 343`) & Order-7 Projective Plane
+   Equality-Case Anti-Flag Boundary Rigidity:**
    - For any two distinct `400`-cocliques `C₁ ≠ C₂`, proves `|C₁ ∩ C₂| ≤ 343 = 7^3`
      (eliminating all `56` sizes `344..399`).
    - At equality `|C₁ ∩ C₂| = 343` (`S = C₁ ∩ C₂, X = C₁ \ C₂, Y = C₂ \ C₁, W = (C₁ ∪ C₂)ᶜ`),
@@ -345,7 +345,7 @@ theorem coclique_400_inter_le_343 (hG : IsMoore57 G) {C₁ C₂ : Finset V}
     exact Finset.card_le_card hsub
   omega
 
-/-- **Projective Plane $\operatorname{PG}(2, 7)$ Incidence Axioms at
+/-- **Order-7 Projective Plane Incidence Axioms at
 `|C₁ ∩ C₂| = 343`:** When two `400`-cocliques meet in `343` vertices, `X = C₁ \ C₂` (`57`
 points) and `Y = C₂ \ C₁` (`57` lines) form an `8`-regular projective plane incidence
 structure: every pair of distinct points in `X` has a unique common neighbor in `Y`, and

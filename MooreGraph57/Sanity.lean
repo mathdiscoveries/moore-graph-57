@@ -11,9 +11,9 @@ public import MooreGraph57
 import Mathlib.Tactic
 
 /-!
-# Non-Vacuity Witnesses, Conditional Open-Problem Receipts, and Definition Tests (`MooreGraph57.Sanity`)
+# Hypothesis-Satisfiability Witnesses, Conditional Open-Problem Receipts, and Definition Tests (`MooreGraph57.Sanity`)
 
-1. **Ordinary `∃ …, True` non-vacuity witnesses** for every binder-bearing unconditional
+1. **Ordinary `∃ …, True` hypothesis-satisfiability witnesses** for every binder-bearing unconditional
    compared theorem in `Challenge.lean` (`11` theorems; the remaining `9` unconditional
    theorems are closed statements with `0` leading binders).
 2. **Conditional open-problem receipts `L ↔ ¬ Moore57Nonexistence`** for all `12` compared
@@ -32,7 +32,7 @@ namespace MooreGraph57.Sanity
 
 open MooreGraph57 Finset Matrix SimpleGraph
 
-/-! ## Section 1: Ordinary Non-Vacuity Witnesses (11 Binder-Bearing Unconditional Theorems) -/
+/-! ## Section 1: Ordinary Hypothesis-Satisfiability Witnesses (11 Binder-Bearing Unconditional Theorems) -/
 
 theorem nonvac_hoffman_singleton_degree :
     ∃ (V : Type) (_ : Fintype V) (H : SimpleGraph V) (_ : DecidableRel H.Adj)
