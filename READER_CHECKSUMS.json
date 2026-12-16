@@ -259,10 +259,10 @@
     },
     {
       "path": "MooreGraph57/receipt.json",
-      "source_sha256": "47379a8901c6dd896f6a12ceb3e59458151d5bfe6cf32f184ddafa6442308134",
-      "source_lines": 5683,
-      "reader_sha256": "499fe0308a172e9e005f9924f5276e96f0f5393a9ceb39cddc46d423b7a232ef",
-      "reader_lines": 5224,
+      "source_sha256": "08b9b52fb2aea1f2c8b8401dd9fe8c1f47438dc38a65def259dfde2995ea54aa",
+      "source_lines": 5695,
+      "reader_sha256": "4b67b7b0b34ac2b7f7346dd35e76dfaa944a7ccb5005d9b620c33b520f9a83f5",
+      "reader_lines": 5225,
       "summary": "standalone reader metadata export"
     },
     {
