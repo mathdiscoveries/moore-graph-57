@@ -1,7 +1,8 @@
 {
   "status": "PASS",
   "verify_file": "MooreGraph57/Verify.lean",
-  "print_axioms_statements": 265,
+  "declarations_verified": 271,
+  "axioms_stdout_sha256": "e6452a39463648bdcc83eb9e9f74ee68ba9305d4445ca190ed17ee2cef9157cb",
   "kernel_bound": true,
   "spec_footguns": [
     {
@@ -172,18 +173,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 231,
-      "kind": "nat_truncating_sub",
-      "declaration": "MooreGraph57.edgeSchemeP",
-      "snippet": "if i.val = 0 then 1 else if i.val = 1 then 7 else if i.val = 2 then -6 else if i.val = 3 then -1 else -1",
-      "details": [],
-      "sources": [
-        "static"
-      ]
-    },
-    {
-      "file": "Challenge.lean",
-      "line": 511,
+      "line": 550,
       "kind": "division_operator",
       "declaration": "MooreGraph57.edge_subconstituent_delsarte_farkas",
       "snippet": "1 + a₂ + a₃ = (3584 / 9 : ℚ) -",
@@ -198,7 +188,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 451,
+      "line": 469,
       "kind": "nat_truncating_sub",
       "declaration": "MooreGraph57.exists_depth2MatchingSystem_of_isMooreGraph",
       "snippet": "∃ (eQ : Fin (k - 1) ≃ { u : V // u ∈ (G.neighborFinset v₀).erase v₁ })",
@@ -212,7 +202,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 469,
+      "line": 487,
       "kind": "division_operator",
       "declaration": "MooreGraph57.exists_petersen_p3_p5_brauer_counterexamples",
       "snippet": "(1 / 6 : ℚ) • ((4 : ℚ) • (1 : Matrix (Fin 10) (Fin 10) ℚ) +",
@@ -227,7 +217,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 470,
+      "line": 488,
       "kind": "nat_truncating_sub",
       "declaration": "MooreGraph57.exists_petersen_p3_p5_brauer_counterexamples",
       "snippet": "(2 : ℚ) • @adjQ (Fin 10) G hD - allOnes (Fin 10))",
@@ -352,7 +342,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 596,
+      "line": 635,
       "kind": "nat_truncating_sub",
       "declaration": "MooreGraph57.gauge_action_stabilizer_exact",
       "snippet": "2 * ((q - 2).factorial) ^ 2",
@@ -394,7 +384,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 721,
+      "line": 760,
       "kind": "junk_value_api",
       "declaration": "MooreGraph57.moore57_automorphism_order7_49_343",
       "api": "Nat.card",
@@ -423,7 +413,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 718,
+      "line": 757,
       "kind": "nat_truncating_sub",
       "declaration": "MooreGraph57.moore57_automorphism_order7_49_343",
       "snippet": "(permMatrix x * E7 G).trace = (a0 x : ℚ) - 2 ∧",
@@ -434,7 +424,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 753,
+      "line": 792,
       "kind": "junk_value_api",
       "declaration": "MooreGraph57.moore57_c15_c65_automorphism_obstructions",
       "api": "Nat.card",
@@ -449,7 +439,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 569,
+      "line": 608,
       "kind": "division_operator",
       "declaration": "MooreGraph57.moore57_no_wreath_exists_dvd_56",
       "snippet": "(block : Fin 56 → G) (hbal : IsBalancedPartition block (56 / Fintype.card G)) :",
@@ -464,7 +454,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 574,
+      "line": 613,
       "kind": "division_operator",
       "declaration": "MooreGraph57.no_half_fiber_bipartition_exists",
       "snippet": "(B : Finset (Fin q)) (hB : B.card = q / 2) :",
@@ -479,7 +469,33 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 522,
+      "line": 508,
+      "kind": "division_operator",
+      "declaration": "MooreGraph57.petersenGraph_p3_p5_brauer_counterexamples",
+      "snippet": "(1 / 6 : ℚ) • ((4 : ℚ) • (1 : Matrix (Fin 10) (Fin 10) ℚ) +",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 509,
+      "kind": "nat_truncating_sub",
+      "declaration": "MooreGraph57.petersenGraph_p3_p5_brauer_counterexamples",
+      "snippet": "(2 : ℚ) • adjQ petersenGraph - allOnes (Fin 10))",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 561,
       "kind": "division_operator",
       "declaration": "MooreGraph57.terwilliger_400_primal_barrier_witnesses",
       "snippet": "(0 : ℚ) ≤ (399 / 3192) * (1 - 6 / 55 - 392 / 440) ∧",
@@ -494,21 +510,10 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 522,
+      "line": 561,
       "kind": "nat_truncating_sub",
       "declaration": "MooreGraph57.terwilliger_400_primal_barrier_witnesses",
       "snippet": "(0 : ℚ) ≤ (399 / 3192) * (1 - 6 / 55 - 392 / 440) ∧",
-      "details": [],
-      "sources": [
-        "static"
-      ]
-    },
-    {
-      "file": "Challenge.lean",
-      "line": 189,
-      "kind": "nat_truncating_sub",
-      "declaration": "MooreGraph57.vertexSchemeP",
-      "snippet": "if i.val = 0 then 1 else if i.val = 1 then 55 else if i.val = 2 then -1 else -55",
       "details": [],
       "sources": [
         "static"
@@ -521,11 +526,11 @@
     "schema_version": 2,
     "strict": true,
     "kernel_bound": true,
-    "total_claims": 34,
-    "exact_lean_claims": 32,
-    "lean_coverage_pct": 94.1,
+    "total_claims": 35,
+    "exact_lean_claims": 33,
+    "lean_coverage_pct": 94.3,
     "counts_by_fidelity": {
-      "exact": 32,
+      "exact": 33,
       "weaker": 0,
       "different": 0,
       "unformalized": 2
@@ -536,20 +541,20 @@
         "claim_id": "E1",
         "fidelity": "unformalized",
         "outside_lean_class": "external_literature_not_in_mathlib",
-        "outside_lean_barrier": "Mathlib (v4.35.0) has no Krull-Schmidt theory for p-permutation Z_p P-lattices and no Brauer quotient M(P) construction (Broue; Bouc; Thevenaz), so the general p^k (k >= 2) Brauer-quotient lattice theorem cannot be stated or proved from library foundations; the prime-order case is proved as C05."
+        "outside_lean_barrier": "Unformalized in this package. For general prime powers p^k with k ≥ 2 and general p-groups P, the Broué, Bouc and Thévenaz theory needs Krull–Schmidt decomposition for p-permutation ℤ_p P-lattices and the Brauer quotients M(P). The package records these developments as absent from Mathlib v4.35.0. C05 formalizes the prime-order trace–rank result."
       },
       {
         "claim_id": "E2",
         "fidelity": "unformalized",
         "outside_lean_class": "external_literature_not_in_mathlib",
-        "outside_lean_barrier": "Mathlib (v4.35.0) has no classification or uniqueness theorem for finite projective planes of order 7 (Pierce 1953; Hall 1953-1954), so the isomorphism of the order-7 plane (X, Y) with PG(2, 7) cannot be derived; all incidence axioms, Q_343 equitability and the 2793 anti-flag bijection are proved as C31."
+        "outside_lean_barrier": "Unformalized in this package. Identifying the incidence plane (X, Y) at intersection 343 with PG(2, 7) requires classical uniqueness of finite projective planes of order 7 (Pierce 1953 and Hall 1953–1954). The package records this classification as absent from Mathlib v4.35.0. C31 formalizes the incidence axioms, Q_{343} equitability and the bijection with 2793 anti-flags."
       }
     ],
     "nonvacuity_counts": {
-      "witnessed": 11,
+      "witnessed": 10,
       "conditional-on-open-problem": 12,
       "unbound": 0,
-      "inapplicable": 9
+      "inapplicable": 11
     },
     "conditional_claims": [
       {
@@ -653,1837 +658,6 @@
       "MooreGraph57.Moore57Nonexistence"
     ]
   },
-  "target": "MooreGraph57",
-  "spec_file": "Challenge.lean",
-  "sanity_file": "MooreGraph57/Sanity.lean",
-  "source_files": 15,
-  "sources_sha256": "155ca77d333dcea7010396a7ca5e80fb688665ba8239fbd7185bd9fa43c6aee8",
-  "per_file_sha256": {
-    "MooreGraph57.lean": "ebb8314aa6a5f2ca875a28c1e7ba1a55daed9d64823eb7082a76f1e13fe48521",
-    "MooreGraph57/Basic.lean": "c653dcd458df2c5be0cb8ffedd3bce7f057b4ef516ee27fe8768d394811b53e4",
-    "MooreGraph57/BrauerAutomorphisms.lean": "825c630e9fb064573f4afc9f372cac1a6cfed385001ee9783294f5e53751ee62",
-    "MooreGraph57/BrauerTraceRank.lean": "0cb3b51b3de43ad12487eec951347dbab132e8cafb766db2fb0a92b327f99976",
-    "MooreGraph57/Defs.lean": "c8de1848e19f25aac2373a7effc8ef7435f36b41f13404e387893786e20f17ff",
-    "MooreGraph57/Extensions.lean": "a728d07eba0d77b9f2d4c0d8249060ad113b744f5cff35bd9f656673d5ac8857",
-    "MooreGraph57/FourCell.lean": "52224f800d7efb702f8038f1049a5c20dd9827c74353d33e41cedd6d7977acdd",
-    "MooreGraph57/Sanity.lean": "7a37be99a91be9443ba529d5746da01cc58baebbfe5afa81a8b8b46a68d31d42",
-    "MooreGraph57/SemiprimeCensus.lean": "06d663e03de52ff5b05ef9127eac2759e2c219efbc59b65bef9235207ca3a67d",
-    "MooreGraph57/SemiprimeCert.lean": "b2700dbfa04b8c578a88f8fc07dbe81b6be5f286902545174db81d4870551b47",
-    "MooreGraph57/SubgraphRigidity.lean": "22c9f65f529e94da5c4408fe8a999e9d19b5381d73eff9c9ca60bd473746b0c1",
-    "MooreGraph57/TableIdentities.lean": "9565a1b9b028905b40204f738291cf4cf22af01ab41a2e84b7892178c4362cea",
-    "MooreGraph57/TableIdentitiesCore.lean": "4cfffb000433e46a782ceb699d7031de572b5be25222f27d087e854dc94811f9",
-    "MooreGraph57/Verify.lean": "a7969aa4020de397d9e013783219ff4a1637a980f620767f984a602eb5f8f885",
-    "MooreGraph57/WreathImprimitivity.lean": "7ee14c3e5143a48b201be8eb2b1fa4d7c99c0e11f826ca068a640719762883cc"
-  },
-  "inputs_sha256": {
-    "MooreGraph57/Verify.lean": "a7969aa4020de397d9e013783219ff4a1637a980f620767f984a602eb5f8f885",
-    "MooreGraph57.lean": "ebb8314aa6a5f2ca875a28c1e7ba1a55daed9d64823eb7082a76f1e13fe48521",
-    "MooreGraph57/Basic.lean": "c653dcd458df2c5be0cb8ffedd3bce7f057b4ef516ee27fe8768d394811b53e4",
-    "MooreGraph57/BrauerAutomorphisms.lean": "825c630e9fb064573f4afc9f372cac1a6cfed385001ee9783294f5e53751ee62",
-    "MooreGraph57/BrauerTraceRank.lean": "0cb3b51b3de43ad12487eec951347dbab132e8cafb766db2fb0a92b327f99976",
-    "MooreGraph57/Defs.lean": "c8de1848e19f25aac2373a7effc8ef7435f36b41f13404e387893786e20f17ff",
-    "MooreGraph57/Extensions.lean": "a728d07eba0d77b9f2d4c0d8249060ad113b744f5cff35bd9f656673d5ac8857",
-    "MooreGraph57/FourCell.lean": "52224f800d7efb702f8038f1049a5c20dd9827c74353d33e41cedd6d7977acdd",
-    "MooreGraph57/SemiprimeCensus.lean": "06d663e03de52ff5b05ef9127eac2759e2c219efbc59b65bef9235207ca3a67d",
-    "MooreGraph57/SemiprimeCert.lean": "b2700dbfa04b8c578a88f8fc07dbe81b6be5f286902545174db81d4870551b47",
-    "MooreGraph57/SubgraphRigidity.lean": "22c9f65f529e94da5c4408fe8a999e9d19b5381d73eff9c9ca60bd473746b0c1",
-    "MooreGraph57/TableIdentities.lean": "9565a1b9b028905b40204f738291cf4cf22af01ab41a2e84b7892178c4362cea",
-    "MooreGraph57/TableIdentitiesCore.lean": "4cfffb000433e46a782ceb699d7031de572b5be25222f27d087e854dc94811f9",
-    "MooreGraph57/WreathImprimitivity.lean": "7ee14c3e5143a48b201be8eb2b1fa4d7c99c0e11f826ca068a640719762883cc",
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "18ae600641d9ba1a92f4359baef1193cb41db8d2d89b78d17f91cb449ef46eab"
-  },
-  "per_file_code_signatures": {
-    "MooreGraph57.lean": {
-      "code_sha256": "9390194ffca9e5c970e1bc5b1090943bb0cfa4daf99d0f4763f5134879643cc8",
-      "code_lines": 11,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "MooreGraph57/Basic.lean": {
-      "code_sha256": "55f11b8a24942f8c87c4ead5299627a9676143e39f1dc3d5c264ec37a65a3c9e",
-      "code_lines": 1020,
-      "doc_slots": [
-        [
-          22,
-          false,
-          "mod_doc"
-        ],
-        [
-          25,
-          false,
-          "mod_doc"
-        ],
-        [
-          28,
-          false,
-          "decl_doc"
-        ],
-        [
-          32,
-          false,
-          "decl_doc"
-        ],
-        [
-          40,
-          false,
-          "decl_doc"
-        ],
-        [
-          53,
-          false,
-          "decl_doc"
-        ],
-        [
-          62,
-          false,
-          "decl_doc"
-        ],
-        [
-          115,
-          false,
-          "decl_doc"
-        ],
-        [
-          121,
-          false,
-          "decl_doc"
-        ],
-        [
-          129,
-          false,
-          "decl_doc"
-        ],
-        [
-          131,
-          false,
-          "decl_doc"
-        ],
-        [
-          135,
-          false,
-          "decl_doc"
-        ],
-        [
-          138,
-          false,
-          "decl_doc"
-        ],
-        [
-          155,
-          false,
-          "mod_doc"
-        ],
-        [
-          156,
-          false,
-          "decl_doc"
-        ],
-        [
-          163,
-          false,
-          "decl_doc"
-        ],
-        [
-          181,
-          false,
-          "decl_doc"
-        ],
-        [
-          192,
-          false,
-          "decl_doc"
-        ],
-        [
-          199,
-          false,
-          "decl_doc"
-        ],
-        [
-          218,
-          false,
-          "mod_doc"
-        ],
-        [
-          258,
-          false,
-          "decl_doc"
-        ],
-        [
-          282,
-          false,
-          "decl_doc"
-        ],
-        [
-          314,
-          false,
-          "decl_doc"
-        ],
-        [
-          415,
-          false,
-          "decl_doc"
-        ],
-        [
-          442,
-          false,
-          "decl_doc"
-        ],
-        [
-          448,
-          false,
-          "decl_doc"
-        ],
-        [
-          453,
-          false,
-          "decl_doc"
-        ],
-        [
-          459,
-          false,
-          "decl_doc"
-        ],
-        [
-          466,
-          false,
-          "mod_doc"
-        ],
-        [
-          468,
-          false,
-          "decl_doc"
-        ],
-        [
-          484,
-          false,
-          "decl_doc"
-        ],
-        [
-          516,
-          false,
-          "decl_doc"
-        ],
-        [
-          548,
-          false,
-          "decl_doc"
-        ],
-        [
-          570,
-          false,
-          "decl_doc"
-        ],
-        [
-          602,
-          false,
-          "decl_doc"
-        ],
-        [
-          605,
-          false,
-          "decl_doc"
-        ],
-        [
-          608,
-          false,
-          "decl_doc"
-        ],
-        [
-          619,
-          false,
-          "decl_doc"
-        ],
-        [
-          630,
-          false,
-          "decl_doc"
-        ],
-        [
-          636,
-          false,
-          "decl_doc"
-        ],
-        [
-          639,
-          false,
-          "decl_doc"
-        ],
-        [
-          642,
-          false,
-          "decl_doc"
-        ],
-        [
-          648,
-          false,
-          "decl_doc"
-        ],
-        [
-          674,
-          false,
-          "decl_doc"
-        ],
-        [
-          693,
-          false,
-          "decl_doc"
-        ],
-        [
-          711,
-          false,
-          "decl_doc"
-        ],
-        [
-          736,
-          false,
-          "mod_doc"
-        ],
-        [
-          738,
-          false,
-          "decl_doc"
-        ],
-        [
-          750,
-          false,
-          "decl_doc"
-        ],
-        [
-          755,
-          false,
-          "decl_doc"
-        ],
-        [
-          768,
-          false,
-          "decl_doc"
-        ],
-        [
-          774,
-          false,
-          "decl_doc"
-        ],
-        [
-          788,
-          false,
-          "decl_doc"
-        ],
-        [
-          794,
-          false,
-          "decl_doc"
-        ],
-        [
-          808,
-          false,
-          "decl_doc"
-        ],
-        [
-          829,
-          false,
-          "decl_doc"
-        ],
-        [
-          830,
-          false,
-          "decl_doc"
-        ],
-        [
-          912,
-          false,
-          "decl_doc"
-        ],
-        [
-          920,
-          false,
-          "decl_doc"
-        ],
-        [
-          928,
-          false,
-          "decl_doc"
-        ],
-        [
-          937,
-          false,
-          "decl_doc"
-        ],
-        [
-          955,
-          false,
-          "decl_doc"
-        ],
-        [
-          961,
-          false,
-          "decl_doc"
-        ],
-        [
-          966,
-          false,
-          "decl_doc"
-        ],
-        [
-          980,
-          false,
-          "decl_doc"
-        ],
-        [
-          1006,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "MooreGraph57/BrauerAutomorphisms.lean": {
-      "code_sha256": "974f0d8c8e9e4ce75547ca14a097359790af859c0e3a193672f558bfc64157eb",
-      "code_lines": 3743,
-      "doc_slots": [
-        [
-          36,
-          false,
-          "mod_doc"
-        ],
-        [
-          39,
-          false,
-          "mod_doc"
-        ],
-        [
-          145,
-          false,
-          "decl_doc"
-        ],
-        [
-          151,
-          false,
-          "decl_doc"
-        ],
-        [
-          158,
-          false,
-          "decl_doc"
-        ],
-        [
-          166,
-          false,
-          "mod_doc"
-        ],
-        [
-          167,
-          false,
-          "decl_doc"
-        ],
-        [
-          367,
-          false,
-          "decl_doc"
-        ],
-        [
-          453,
-          false,
-          "decl_doc"
-        ],
-        [
-          602,
-          false,
-          "decl_doc"
-        ],
-        [
-          638,
-          false,
-          "decl_doc"
-        ],
-        [
-          687,
-          false,
-          "decl_doc"
-        ],
-        [
-          905,
-          false,
-          "decl_doc"
-        ],
-        [
-          1018,
-          false,
-          "mod_doc"
-        ],
-        [
-          1019,
-          false,
-          "decl_doc"
-        ],
-        [
-          1053,
-          false,
-          "decl_doc"
-        ],
-        [
-          1059,
-          false,
-          "decl_doc"
-        ],
-        [
-          1079,
-          false,
-          "decl_doc"
-        ],
-        [
-          1173,
-          false,
-          "decl_doc"
-        ],
-        [
-          1192,
-          false,
-          "decl_doc"
-        ],
-        [
-          1242,
-          false,
-          "decl_doc"
-        ],
-        [
-          1286,
-          false,
-          "decl_doc"
-        ],
-        [
-          1345,
-          false,
-          "decl_doc"
-        ],
-        [
-          2068,
-          false,
-          "mod_doc"
-        ],
-        [
-          2070,
-          false,
-          "decl_doc"
-        ],
-        [
-          2073,
-          false,
-          "decl_doc"
-        ],
-        [
-          2082,
-          false,
-          "decl_doc"
-        ],
-        [
-          2090,
-          false,
-          "decl_doc"
-        ],
-        [
-          2211,
-          false,
-          "decl_doc"
-        ],
-        [
-          2293,
-          false,
-          "decl_doc"
-        ],
-        [
-          2334,
-          false,
-          "decl_doc"
-        ],
-        [
-          2537,
-          false,
-          "decl_doc"
-        ],
-        [
-          2603,
-          false,
-          "decl_doc"
-        ],
-        [
-          2671,
-          false,
-          "mod_doc"
-        ],
-        [
-          2673,
-          false,
-          "decl_doc"
-        ],
-        [
-          2765,
-          false,
-          "decl_doc"
-        ],
-        [
-          2850,
-          false,
-          "decl_doc"
-        ],
-        [
-          3053,
-          false,
-          "decl_doc"
-        ],
-        [
-          3272,
-          false,
-          "decl_doc"
-        ],
-        [
-          3351,
-          false,
-          "decl_doc"
-        ],
-        [
-          3359,
-          false,
-          "mod_doc"
-        ],
-        [
-          3361,
-          false,
-          "decl_doc"
-        ],
-        [
-          3402,
-          false,
-          "decl_doc"
-        ],
-        [
-          3430,
-          false,
-          "decl_doc"
-        ],
-        [
-          3614,
-          false,
-          "mod_doc"
-        ],
-        [
-          3616,
-          false,
-          "decl_doc"
-        ],
-        [
-          3700,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "MooreGraph57/BrauerTraceRank.lean": {
-      "code_sha256": "671b6e98797e0913230607fca1feb87dd57bd425a9b76162c86f89ee5fb1a3c8",
-      "code_lines": 16,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          6,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "MooreGraph57/Defs.lean": {
-      "code_sha256": "91ef37d7b4dbb6df857418db6db5888e2f57771547717da0bdda3c341cc9c104",
-      "code_lines": 385,
-      "doc_slots": [
-        [
-          26,
-          false,
-          "mod_doc"
-        ],
-        [
-          29,
-          false,
-          "mod_doc"
-        ],
-        [
-          29,
-          false,
-          "decl_doc"
-        ],
-        [
-          35,
-          false,
-          "decl_doc"
-        ],
-        [
-          37,
-          false,
-          "decl_doc"
-        ],
-        [
-          40,
-          false,
-          "decl_doc"
-        ],
-        [
-          44,
-          false,
-          "decl_doc"
-        ],
-        [
-          46,
-          false,
-          "decl_doc"
-        ],
-        [
-          48,
-          false,
-          "decl_doc"
-        ],
-        [
-          50,
-          false,
-          "decl_doc"
-        ],
-        [
-          52,
-          false,
-          "decl_doc"
-        ],
-        [
-          54,
-          false,
-          "decl_doc"
-        ],
-        [
-          56,
-          false,
-          "decl_doc"
-        ],
-        [
-          58,
-          false,
-          "decl_doc"
-        ],
-        [
-          60,
-          false,
-          "decl_doc"
-        ],
-        [
-          62,
-          false,
-          "decl_doc"
-        ],
-        [
-          65,
-          false,
-          "decl_doc"
-        ],
-        [
-          67,
-          false,
-          "decl_doc"
-        ],
-        [
-          77,
-          false,
-          "decl_doc"
-        ],
-        [
-          80,
-          false,
-          "decl_doc"
-        ],
-        [
-          83,
-          false,
-          "decl_doc"
-        ],
-        [
-          92,
-          false,
-          "decl_doc"
-        ],
-        [
-          94,
-          false,
-          "decl_doc"
-        ],
-        [
-          96,
-          false,
-          "decl_doc"
-        ],
-        [
-          99,
-          false,
-          "decl_doc"
-        ],
-        [
-          101,
-          false,
-          "decl_doc"
-        ],
-        [
-          103,
-          false,
-          "decl_doc"
-        ],
-        [
-          107,
-          false,
-          "decl_doc"
-        ],
-        [
-          111,
-          false,
-          "decl_doc"
-        ],
-        [
-          136,
-          false,
-          "decl_doc"
-        ],
-        [
-          141,
-          false,
-          "decl_doc"
-        ],
-        [
-          146,
-          false,
-          "decl_doc"
-        ],
-        [
-          155,
-          false,
-          "decl_doc"
-        ],
-        [
-          172,
-          false,
-          "decl_doc"
-        ],
-        [
-          178,
-          false,
-          "decl_doc"
-        ],
-        [
-          184,
-          false,
-          "decl_doc"
-        ],
-        [
-          195,
-          false,
-          "decl_doc"
-        ],
-        [
-          220,
-          false,
-          "decl_doc"
-        ],
-        [
-          225,
-          false,
-          "decl_doc"
-        ],
-        [
-          241,
-          false,
-          "decl_doc"
-        ],
-        [
-          245,
-          false,
-          "decl_doc"
-        ],
-        [
-          285,
-          false,
-          "decl_doc"
-        ],
-        [
-          298,
-          false,
-          "decl_doc"
-        ],
-        [
-          326,
-          false,
-          "decl_doc"
-        ],
-        [
-          334,
-          false,
-          "decl_doc"
-        ],
-        [
-          340,
-          false,
-          "decl_doc"
-        ],
-        [
-          371,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "MooreGraph57/Extensions.lean": {
-      "code_sha256": "4e1ad4b782dc57e92d981afa2f83eeac6d9c55844de1d8139e0f095f794071a2",
-      "code_lines": 2141,
-      "doc_slots": [
-        [
-          8,
-          false,
-          "mod_doc"
-        ],
-        [
-          11,
-          false,
-          "mod_doc"
-        ],
-        [
-          32,
-          false,
-          "decl_doc"
-        ],
-        [
-          78,
-          false,
-          "decl_doc"
-        ],
-        [
-          149,
-          false,
-          "decl_doc"
-        ],
-        [
-          158,
-          false,
-          "decl_doc"
-        ],
-        [
-          167,
-          false,
-          "decl_doc"
-        ],
-        [
-          175,
-          false,
-          "decl_doc"
-        ],
-        [
-          182,
-          false,
-          "decl_doc"
-        ],
-        [
-          241,
-          false,
-          "decl_doc"
-        ],
-        [
-          279,
-          false,
-          "decl_doc"
-        ],
-        [
-          418,
-          false,
-          "mod_doc"
-        ],
-        [
-          453,
-          false,
-          "decl_doc"
-        ],
-        [
-          523,
-          false,
-          "decl_doc"
-        ],
-        [
-          559,
-          false,
-          "decl_doc"
-        ],
-        [
-          604,
-          false,
-          "decl_doc"
-        ],
-        [
-          685,
-          false,
-          "decl_doc"
-        ],
-        [
-          705,
-          false,
-          "decl_doc"
-        ],
-        [
-          925,
-          false,
-          "decl_doc"
-        ],
-        [
-          1028,
-          false,
-          "decl_doc"
-        ],
-        [
-          1192,
-          false,
-          "decl_doc"
-        ],
-        [
-          1255,
-          false,
-          "mod_doc"
-        ],
-        [
-          1283,
-          false,
-          "decl_doc"
-        ],
-        [
-          1362,
-          false,
-          "decl_doc"
-        ],
-        [
-          1683,
-          false,
-          "decl_doc"
-        ],
-        [
-          1918,
-          false,
-          "mod_doc"
-        ],
-        [
-          1919,
-          false,
-          "decl_doc"
-        ],
-        [
-          1929,
-          false,
-          "decl_doc"
-        ],
-        [
-          1936,
-          false,
-          "decl_doc"
-        ],
-        [
-          1942,
-          false,
-          "decl_doc"
-        ],
-        [
-          1948,
-          false,
-          "decl_doc"
-        ],
-        [
-          1960,
-          false,
-          "decl_doc"
-        ],
-        [
-          1985,
-          false,
-          "decl_doc"
-        ],
-        [
-          2009,
-          false,
-          "decl_doc"
-        ],
-        [
-          2026,
-          false,
-          "decl_doc"
-        ],
-        [
-          2044,
-          false,
-          "decl_doc"
-        ],
-        [
-          2062,
-          false,
-          "decl_doc"
-        ],
-        [
-          2082,
-          false,
-          "decl_doc"
-        ],
-        [
-          2111,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "MooreGraph57/FourCell.lean": {
-      "code_sha256": "9d4362f23d69254af24c72d81e9964f9f106d1cb0dd1c4a178edf0731cacb425",
-      "code_lines": 522,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          111,
-          false,
-          "mod_doc"
-        ],
-        [
-          161,
-          false,
-          "mod_doc"
-        ],
-        [
-          211,
-          false,
-          "mod_doc"
-        ],
-        [
-          416,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "MooreGraph57/Sanity.lean": {
-      "code_sha256": "75393761c5a11f094a3afa375dd7823c58e3eefa93d2389ce10162d0731328f7",
-      "code_lines": 579,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          6,
-          false,
-          "mod_doc"
-        ],
-        [
-          136,
-          false,
-          "mod_doc"
-        ],
-        [
-          254,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "MooreGraph57/SemiprimeCensus.lean": {
-      "code_sha256": "ddb20af0cc067246915c3c4e11fbe706cdcb472a0f9a3f876992e7f5f73b6d12",
-      "code_lines": 1124,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ],
-        [
-          7,
-          false,
-          "mod_doc"
-        ],
-        [
-          50,
-          false,
-          "mod_doc"
-        ],
-        [
-          151,
-          false,
-          "mod_doc"
-        ],
-        [
-          389,
-          false,
-          "mod_doc"
-        ],
-        [
-          797,
-          false,
-          "mod_doc"
-        ],
-        [
-          1090,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "MooreGraph57/SemiprimeCert.lean": {
-      "code_sha256": "7568463ebabee20eaad0f497823d131e68c1cb91eb94104cddc333e601da5a2b",
-      "code_lines": 347,
-      "doc_slots": [
-        [
-          1,
-          false,
-          "mod_doc"
-        ],
-        [
-          3,
-          false,
-          "decl_doc"
-        ],
-        [
-          6,
-          false,
-          "decl_doc"
-        ],
-        [
-          10,
-          false,
-          "decl_doc"
-        ],
-        [
-          14,
-          false,
-          "decl_doc"
-        ],
-        [
-          21,
-          false,
-          "decl_doc"
-        ],
-        [
-          23,
-          false,
-          "decl_doc"
-        ],
-        [
-          25,
-          false,
-          "decl_doc"
-        ],
-        [
-          27,
-          false,
-          "decl_doc"
-        ],
-        [
-          30,
-          false,
-          "decl_doc"
-        ],
-        [
-          33,
-          false,
-          "decl_doc"
-        ],
-        [
-          36,
-          false,
-          "decl_doc"
-        ],
-        [
-          117,
-          false,
-          "mod_doc"
-        ],
-        [
-          242,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "MooreGraph57/SubgraphRigidity.lean": {
-      "code_sha256": "a721df9c3d163e001c40e6710eac86ac30c1cad8aba6d7a29246fbab73bf8e0b",
-      "code_lines": 1073,
-      "doc_slots": [
-        [
-          13,
-          false,
-          "mod_doc"
-        ],
-        [
-          18,
-          false,
-          "decl_doc"
-        ],
-        [
-          66,
-          false,
-          "decl_doc"
-        ],
-        [
-          80,
-          false,
-          "decl_doc"
-        ],
-        [
-          110,
-          false,
-          "decl_doc"
-        ],
-        [
-          116,
-          false,
-          "decl_doc"
-        ],
-        [
-          134,
-          false,
-          "decl_doc"
-        ],
-        [
-          147,
-          false,
-          "decl_doc"
-        ],
-        [
-          192,
-          false,
-          "decl_doc"
-        ],
-        [
-          208,
-          false,
-          "decl_doc"
-        ],
-        [
-          260,
-          false,
-          "decl_doc"
-        ],
-        [
-          335,
-          false,
-          "decl_doc"
-        ],
-        [
-          531,
-          false,
-          "decl_doc"
-        ],
-        [
-          600,
-          false,
-          "decl_doc"
-        ],
-        [
-          637,
-          false,
-          "decl_doc"
-        ],
-        [
-          655,
-          false,
-          "decl_doc"
-        ],
-        [
-          789,
-          false,
-          "decl_doc"
-        ],
-        [
-          825,
-          false,
-          "decl_doc"
-        ],
-        [
-          945,
-          false,
-          "decl_doc"
-        ],
-        [
-          965,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "MooreGraph57/TableIdentities.lean": {
-      "code_sha256": "b130733e9e15d68f822297f6d9d9c7cdd27d07e034ec418d711ca116a3f0ca3d",
-      "code_lines": 132,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ],
-        [
-          63,
-          false,
-          "decl_doc"
-        ],
-        [
-          97,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "MooreGraph57/TableIdentitiesCore.lean": {
-      "code_sha256": "47b421142734bcd20a24041b27ba4d530347bc52b84305b29002b1279f61ef43",
-      "code_lines": 229,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          5,
-          false,
-          "decl_doc"
-        ],
-        [
-          8,
-          false,
-          "decl_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ],
-        [
-          19,
-          false,
-          "mod_doc"
-        ],
-        [
-          114,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "MooreGraph57/Verify.lean": {
-      "code_sha256": "d84d83436ab36aff443a3816fd933e4651bde9efce1f004e853560e796b33f09",
-      "code_lines": 532,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "MooreGraph57/WreathImprimitivity.lean": {
-      "code_sha256": "c49fe982a5f2b318bd39028bb10a355fbd348957572c1e0dd91f0b22f0014ccf",
-      "code_lines": 1057,
-      "doc_slots": [
-        [
-          19,
-          false,
-          "mod_doc"
-        ],
-        [
-          22,
-          false,
-          "mod_doc"
-        ],
-        [
-          29,
-          false,
-          "decl_doc"
-        ],
-        [
-          60,
-          false,
-          "decl_doc"
-        ],
-        [
-          243,
-          false,
-          "mod_doc"
-        ],
-        [
-          244,
-          false,
-          "decl_doc"
-        ],
-        [
-          454,
-          false,
-          "decl_doc"
-        ],
-        [
-          477,
-          false,
-          "decl_doc"
-        ],
-        [
-          490,
-          false,
-          "decl_doc"
-        ],
-        [
-          504,
-          false,
-          "mod_doc"
-        ],
-        [
-          505,
-          false,
-          "decl_doc"
-        ],
-        [
-          514,
-          false,
-          "decl_doc"
-        ],
-        [
-          523,
-          false,
-          "decl_doc"
-        ],
-        [
-          565,
-          false,
-          "decl_doc"
-        ],
-        [
-          596,
-          false,
-          "decl_doc"
-        ],
-        [
-          627,
-          false,
-          "decl_doc"
-        ],
-        [
-          768,
-          false,
-          "decl_doc"
-        ],
-        [
-          785,
-          false,
-          "decl_doc"
-        ],
-        [
-          796,
-          false,
-          "decl_doc"
-        ],
-        [
-          802,
-          false,
-          "decl_doc"
-        ],
-        [
-          838,
-          false,
-          "decl_doc"
-        ],
-        [
-          934,
-          false,
-          "mod_doc"
-        ],
-        [
-          935,
-          false,
-          "decl_doc"
-        ],
-        [
-          946,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    }
-  },
-  "config_sha256": {
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "18ae600641d9ba1a92f4359baef1193cb41db8d2d89b78d17f91cb449ef46eab",
-    "lakefile.toml": "ff03ce61b42deb99ec8ed3c0ab54ae9b91cd550f7d7344f6adab74593be7063d"
-  },
-  "allow_native_decide": false,
-  "audit": {
-    "ok": true
-  },
-  "sanity": {
-    "ok": true,
-    "file": "Sanity.lean",
-    "spec_file": "Challenge.lean",
-    "theorems": [
-      "MooreGraph57.Sanity.sanity_vertexSchemeP_pos",
-      "MooreGraph57.Sanity.sanity_vertexSchemeP_neg",
-      "MooreGraph57.Sanity.sanity_a0_pos",
-      "MooreGraph57.Sanity.sanity_moore57PrimeProfile_neg",
-      "MooreGraph57.Sanity.sanity_vertexSchemePijk_pos",
-      "MooreGraph57.Sanity.nonvac_moore57_no_wreath_exists_dvd_56",
-      "MooreGraph57.Sanity.cond_moore57_automorphism_order7_49_343",
-      "MooreGraph57.Sanity.cond_moore57_regular_and_coloring_rigidity",
-      "MooreGraph57.Sanity.nonvac_edge_subconstituent_delsarte_farkas",
-      "MooreGraph57.Sanity.sanity_IsCoclique_pos",
-      "MooreGraph57.Sanity.sanity_N7_pos",
-      "MooreGraph57.Sanity.sanity_fourCellEdges_pos",
-      "MooreGraph57.Sanity.sanity_fourCellGram_pos",
-      "MooreGraph57.Sanity.sanity_edgeSchemeP_pos",
-      "MooreGraph57.Sanity.sanity_cyclicSchurMultsOk_neg",
-      "MooreGraph57.Sanity.sanity_frobeniusSemiprimeAdmissible_pos",
-      "MooreGraph57.Sanity.sanity_fourCellSize_neg",
-      "MooreGraph57.Sanity.cond_moore57_c15_c65_automorphism_obstructions",
-      "MooreGraph57.Sanity.sanity_IsBalancedPartition_pos",
-      "MooreGraph57.Sanity.sanity_E57_neg",
-      "MooreGraph57.Sanity.nonvac_hoffman_singleton_degree",
-      "MooreGraph57.Sanity.sanity_IsBalancedPartition_neg",
-      "MooreGraph57.Sanity.sanity_IsSymmDerangementFamily_pos",
-      "MooreGraph57.Sanity.nonvac_gauge_action_stabilizer_exact",
-      "MooreGraph57.Sanity.sanity_edgeSchemePijk_neg",
-      "MooreGraph57.Sanity.sanity_cyclicSchurMultsOk_pos",
-      "MooreGraph57.Sanity.sanity_nPSD_pos",
-      "MooreGraph57.Sanity.sanity_dispSet_pos",
-      "MooreGraph57.Sanity.sanity_Depth2MatchingSystem_pos",
-      "MooreGraph57.Sanity.nonvac_prime_order_brauer_trace_rank",
-      "MooreGraph57.Sanity.sanity_fourCellPrincipalMinor_neg",
-      "MooreGraph57.Sanity.sanity_IsSymmDerangementFamily_neg",
-      "MooreGraph57.Sanity.sanity_nPSD_neg",
-      "MooreGraph57.Sanity.nonvac_exists_depth2MatchingSystem_of_isMooreGraph",
-      "MooreGraph57.Sanity.sanity_c15SchurAdmissible_neg",
-      "MooreGraph57.Sanity.sanity_InWreathProduct_neg",
-      "MooreGraph57.Sanity.sanity_cyclicSemiprimeAdmissible_pos",
-      "MooreGraph57.Sanity.cond_coclique_edge_subconstituent_le_398",
-      "MooreGraph57.Sanity.sanity_fourCellSize_pos",
-      "MooreGraph57.Sanity.sanity_Nm8_neg",
-      "MooreGraph57.Sanity.sanity_Em8_neg",
-      "MooreGraph57.Sanity.cond_terwilliger_bordered_psd_trace_le_400",
-      "MooreGraph57.Sanity.sanity_edgesBetween_neg",
-      "MooreGraph57.Sanity.sanity_allOnes_neg",
-      "MooreGraph57.Sanity.sanity_Nm8_pos",
-      "MooreGraph57.Sanity.sanity_vertexSchemeVal_neg",
-      "MooreGraph57.Sanity.cond_moore57_odd_order_and_p5_equitability",
-      "MooreGraph57.Sanity.sanity_InWreathProduct_pos",
-      "MooreGraph57.Sanity.sanity_Fix_pos",
-      "MooreGraph57.Sanity.sanity_gaugeAct_neg",
-      "MooreGraph57.Sanity.cond_moore57_edge_disjoint_400_coclique_rigidity",
-      "MooreGraph57.Sanity.sanity_Em8_pos",
-      "MooreGraph57.Sanity.sanity_permMat_neg",
-      "MooreGraph57.Sanity.sanity_a0_neg",
-      "MooreGraph57.Sanity.sanity_IsMooreGraph_neg",
-      "MooreGraph57.Sanity.sanity_permMat_pos",
-      "MooreGraph57.Sanity.sanity_IsMoore57_pos",
-      "MooreGraph57.Sanity.sanity_vertexSchemeMult_pos",
-      "MooreGraph57.Sanity.nonvac_no_half_fiber_bipartition_exists",
-      "MooreGraph57.Sanity.sanity_vertexSchemePijk_neg",
-      "MooreGraph57.Sanity.sanity_edgeSchemeMult_pos",
-      "MooreGraph57.Sanity.sanity_edgeSchemeP_neg",
-      "MooreGraph57.Sanity.sanity_fourCellPrincipalMinor_pos",
-      "MooreGraph57.Sanity.sanity_vertexSchemeMult_neg",
-      "MooreGraph57.Sanity.sanity_edgeSchemeVal_neg",
-      "MooreGraph57.Sanity.sanity_edgeSubconstituent_pos",
-      "MooreGraph57.Sanity.cond_moore57_coclique_343_rigidity",
-      "MooreGraph57.Sanity.sanity_frobeniusSemiprimeAdmissible_neg",
-      "MooreGraph57.Sanity.sanity_E7_neg",
-      "MooreGraph57.Sanity.sanity_allOnes_pos",
-      "MooreGraph57.Sanity.sanity_adjQ_neg",
-      "MooreGraph57.Sanity.sanity_edgesBetween_pos",
-      "MooreGraph57.Sanity.sanity_a1_neg",
-      "MooreGraph57.Sanity.sanity_a1_pos",
-      "MooreGraph57.Sanity.sanity_fixedSubgraphCompat_neg",
-      "MooreGraph57.Sanity.sanity_E57_pos",
-      "MooreGraph57.Sanity.sanity_edgeSchemeVal_pos",
-      "MooreGraph57.Sanity.sanity_fourCellEdges_neg",
-      "MooreGraph57.Sanity.sanity_permMatrix_pos",
-      "MooreGraph57.Sanity.nonvac_frobenius_all_four_disjoint",
-      "MooreGraph57.Sanity.sanity_vertexSchemeVal_pos",
-      "MooreGraph57.Sanity.sanity_frobeniusSchurMultsOk_neg",
-      "MooreGraph57.Sanity.sanity_N7_neg",
-      "MooreGraph57.Sanity.sanity_fixedSubgraphCompat_pos",
-      "MooreGraph57.Sanity.sanity_edgeSchemeMult_neg",
-      "MooreGraph57.Sanity.sanity_dispSet_neg",
-      "MooreGraph57.Sanity.sanity_IsCoclique_neg",
-      "MooreGraph57.Sanity.sanity_fourCellGram_neg",
-      "MooreGraph57.Sanity.sanity_gaugeAct_pos",
-      "MooreGraph57.Sanity.sanity_IsZpIntegralMat_pos",
-      "MooreGraph57.Sanity.cond_moore57_no_per_fiber_half_bipartition_exists",
-      "MooreGraph57.Sanity.sanity_c15SchurAdmissible_pos",
-      "MooreGraph57.Sanity.sanity_permMatrix_neg",
-      "MooreGraph57.Sanity.cond_coclique_secondNeighborhood_le_399",
-      "MooreGraph57.Sanity.sanity_frobeniusSchurMultsOk_pos",
-      "MooreGraph57.Sanity.sanity_adjQ_pos",
-      "MooreGraph57.Sanity.nonvac_dispSet_two_regular",
-      "MooreGraph57.Sanity.sanity_Fix_neg",
-      "MooreGraph57.Sanity.nonvac_no_wreath_matching_exists_of_not_isPerfect",
-      "MooreGraph57.Sanity.nonvac_not_isPerfect_of_dvd_56",
-      "MooreGraph57.Sanity.sanity_IsMooreGraph_pos",
-      "MooreGraph57.Sanity.sanity_Depth2MatchingSystem_neg",
-      "MooreGraph57.Sanity.cond_moore57_subgraph_and_packing_bounds",
-      "MooreGraph57.Sanity.sanity_edgeSubconstituent_neg",
-      "MooreGraph57.Sanity.sanity_cyclicSemiprimeAdmissible_neg",
-      "MooreGraph57.Sanity.sanity_E7_pos",
-      "MooreGraph57.Sanity.sanity_moore57PrimeProfile_pos",
-      "MooreGraph57.Sanity.sanity_IsMoore57_neg",
-      "MooreGraph57.Sanity.sanity_IsZpIntegralMat_neg",
-      "MooreGraph57.Sanity.cond_moore57_spectral_and_hoffman_rigidity",
-      "MooreGraph57.Sanity.sanity_edgeSchemePijk_pos"
-    ],
-    "nonvacuous_witnesses": 11,
-    "positive_tests": 44,
-    "negative_tests": 44,
-    "errors": []
-  },
-  "conditional_on_open_problem": {
-    "class": "conditional-on-open-problem",
-    "claims": [
-      {
-        "claim_id": "C22",
-        "lean_theorem": "MooreGraph57.moore57_spectral_and_hoffman_rigidity",
-        "conditional_witness": "MooreGraph57.Sanity.cond_moore57_spectral_and_hoffman_rigidity",
-        "open_problem": "MooreGraph57.Moore57Nonexistence",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "C23",
-        "lean_theorem": "MooreGraph57.moore57_automorphism_order7_49_343",
-        "conditional_witness": "MooreGraph57.Sanity.cond_moore57_automorphism_order7_49_343",
-        "open_problem": "MooreGraph57.Moore57Nonexistence",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "C24",
-        "lean_theorem": "MooreGraph57.moore57_odd_order_and_p5_equitability",
-        "conditional_witness": "MooreGraph57.Sanity.cond_moore57_odd_order_and_p5_equitability",
-        "open_problem": "MooreGraph57.Moore57Nonexistence",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "C25",
-        "lean_theorem": "MooreGraph57.moore57_c15_c65_automorphism_obstructions",
-        "conditional_witness": "MooreGraph57.Sanity.cond_moore57_c15_c65_automorphism_obstructions",
-        "open_problem": "MooreGraph57.Moore57Nonexistence",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "C26",
-        "lean_theorem": "MooreGraph57.coclique_edge_subconstituent_le_398",
-        "conditional_witness": "MooreGraph57.Sanity.cond_coclique_edge_subconstituent_le_398",
-        "open_problem": "MooreGraph57.Moore57Nonexistence",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "C27",
-        "lean_theorem": "MooreGraph57.coclique_secondNeighborhood_le_399",
-        "conditional_witness": "MooreGraph57.Sanity.cond_coclique_secondNeighborhood_le_399",
-        "open_problem": "MooreGraph57.Moore57Nonexistence",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "C28",
-        "lean_theorem": "MooreGraph57.terwilliger_bordered_psd_trace_le_400",
-        "conditional_witness": "MooreGraph57.Sanity.cond_terwilliger_bordered_psd_trace_le_400",
-        "open_problem": "MooreGraph57.Moore57Nonexistence",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "C29",
-        "lean_theorem": "MooreGraph57.moore57_edge_disjoint_400_coclique_rigidity",
-        "conditional_witness": "MooreGraph57.Sanity.cond_moore57_edge_disjoint_400_coclique_rigidity",
-        "open_problem": "MooreGraph57.Moore57Nonexistence",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "C30",
-        "lean_theorem": "MooreGraph57.moore57_subgraph_and_packing_bounds",
-        "conditional_witness": "MooreGraph57.Sanity.cond_moore57_subgraph_and_packing_bounds",
-        "open_problem": "MooreGraph57.Moore57Nonexistence",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "C31",
-        "lean_theorem": "MooreGraph57.moore57_coclique_343_rigidity",
-        "conditional_witness": "MooreGraph57.Sanity.cond_moore57_coclique_343_rigidity",
-        "open_problem": "MooreGraph57.Moore57Nonexistence",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "C32",
-        "lean_theorem": "MooreGraph57.moore57_regular_and_coloring_rigidity",
-        "conditional_witness": "MooreGraph57.Sanity.cond_moore57_regular_and_coloring_rigidity",
-        "open_problem": "MooreGraph57.Moore57Nonexistence",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "C33",
-        "lean_theorem": "MooreGraph57.moore57_no_per_fiber_half_bipartition_exists",
-        "conditional_witness": "MooreGraph57.Sanity.cond_moore57_no_per_fiber_half_bipartition_exists",
-        "open_problem": "MooreGraph57.Moore57Nonexistence",
-        "kernel_bound": true
-      }
-    ],
-    "open_problems": [
-      {
-        "lean_def": "MooreGraph57.Moore57Nonexistence",
-        "statement": "¬∃ (W : Type) (hF : Fintype W) (H : SimpleGraph W) (hD : DecidableRel H.Adj), MooreGraph57.IsMoore57 H",
-        "statement_sha256": "4378766c6e02f17e1f65add1f0f52633449714356f626741343f7d7b487a5026"
-      }
-    ]
-  },
-  "declarations_verified": 265,
-  "axioms_stdout_sha256": "bb2efda73d63cc0658f351c2b1a4de1a83877a152eed1e8b7fe297458852e5c8",
-  "axioms_out": "MooreGraph57/axioms.out",
   "kernel_audit": {
     "ok": true,
     "theorem_types": {
@@ -2751,18 +925,29 @@
       "MooreGraph57.edgeSubconstituent_scheme_structure_identities": "And (Eq (Finset.univ.sum fun t => MooreGraph57.edgeSchemeVal t) 3136)   (And (Eq (Finset.univ.sum fun h => MooreGraph57.edgeSchemeMult h) 3136)     (And       (∀ (i j t : Fin 5),         And (Int.instLEInt.le 0 (MooreGraph57.edgeSchemePijk i j t))           (And (Eq (MooreGraph57.edgeSchemePijk i j t) (MooreGraph57.edgeSchemePijk j i t))             (Eq               (Finset.univ.sum fun h =>                 instHMul.hMul                   (instHMul.hMul (instHMul.hMul (MooreGraph57.edgeSchemeMult h) (MooreGraph57.edgeSchemeP h i))                     (MooreGraph57.edgeSchemeP h j))                   (MooreGraph57.edgeSchemeP h t))               (instHMul.hMul (instHMul.hMul 3136 (MooreGraph57.edgeSchemeVal t)) (MooreGraph57.edgeSchemePijk i j t)))))       (And         (∀ (h i j : Fin 5),           Eq (instHMul.hMul (MooreGraph57.edgeSchemeP h i) (MooreGraph57.edgeSchemeP h j))             (Finset.univ.sum fun t => instHMul.hMul (MooreGraph57.edgeSchemePijk i j t) (MooreGraph57.edgeSchemeP h t)))         (∀ (i j : Fin 5),           Eq (Finset.univ.sum fun t => instHMul.hMul (MooreGraph57.edgeSchemePijk i j t) (MooreGraph57.edgeSchemeVal t))             (instHMul.hMul (MooreGraph57.edgeSchemeVal i) (MooreGraph57.edgeSchemeVal j))))))",
       "MooreGraph57.fourCellPrincipalMinor": "(Fin 4 → Fin 4 → Int) → Fin 15 → Int",
       "MooreGraph57.four_cell_rational_psd_scan_0_to_343": "And   (∀ (t : Int),     And (Eq (Finset.univ.sum fun i => MooreGraph57.fourCellSize t i) 3250)       (And (∀ (i j : Fin 4), Eq (MooreGraph57.fourCellEdges t i j) (MooreGraph57.fourCellEdges t j i))         (And           (∀ (i : Fin 4),             Eq (Finset.univ.sum fun j => MooreGraph57.fourCellEdges t i j)               (instHMul.hMul 57 (MooreGraph57.fourCellSize t i)))           (And             (∀ (i j : Fin 4),               Eq (MooreGraph57.fourCellGram t 400 50 (-1) i j) (MooreGraph57.fourCellGram t 400 50 (-1) j i))             (And               (∀ (i j : Fin 4),                 Eq (MooreGraph57.fourCellGram t 455 (-65) 1 i j) (MooreGraph57.fourCellGram t 455 (-65) 1 j i))               (And (∀ (i : Fin 4), Eq (Finset.univ.sum fun j => MooreGraph57.fourCellGram t 400 50 (-1) i j) 0)                 (∀ (i : Fin 4), Eq (Finset.univ.sum fun j => MooreGraph57.fourCellGram t 455 (-65) 1 i j) 0)))))))   (And     (∀ (t : Fin 344) (k : Fin 15),       And         (Int.instLEInt.le 0 (MooreGraph57.fourCellPrincipalMinor (MooreGraph57.fourCellGram t.val.cast 400 50 (-1)) k))         (Int.instLEInt.le 0 (MooreGraph57.fourCellPrincipalMinor (MooreGraph57.fourCellGram t.val.cast 455 (-65) 1) k)))     (And       (∀ (t : Fin 344) (x : Fin 4 → Rat),         And           (Rat.instLE.le 0             (Finset.univ.sum fun i =>               Finset.univ.sum fun j =>                 instHMul.hMul (instHMul.hMul (x i) (MooreGraph57.fourCellGram t.val.cast 400 50 (-1) i j).cast) (x j)))           (Rat.instLE.le 0             (Finset.univ.sum fun i =>               Finset.univ.sum fun j =>                 instHMul.hMul (instHMul.hMul (x i) (MooreGraph57.fourCellGram t.val.cast 455 (-65) 1 i j).cast) (x j))))       (∀ (t : Int),         Int.instLEInt.le 344 t →           Int.instLEInt.le t 399 →             And (Int.instLTInt.lt (MooreGraph57.fourCellPrincipalMinor (MooreGraph57.fourCellGram t 455 (-65) 1) 6) 0)               (Exists fun x =>                 Rat.instLT.lt                   (Finset.univ.sum fun i =>                     Finset.univ.sum fun j =>                       instHMul.hMul (instHMul.hMul (x i) (MooreGraph57.fourCellGram t 455 (-65) 1 i j).cast) (x j))                   0))))",
-      "MooreGraph57.semiprime_19_displacement_census": "And   (∀ (p q : Nat) (px py pg : Prod Nat (Prod Nat Nat)),     MooreGraph57.cyclicSemiprimeAdmissible p q px py pg →       Or (And (Eq p 5) (Eq q 3)) (Or (And (Eq p 7) (Eq q 5)) (And (Eq p 11) (Eq q 5))))   (And     (Exists fun S15_24 =>       Exists fun S15_17 =>         And (Eq S15_24.card 24)           (And (Eq S15_17.card 17)             (And               (∀ (t : Prod (Prod Nat (Prod Nat Nat)) (Prod (Prod Nat (Prod Nat Nat)) (Prod Nat (Prod Nat Nat)))),                 Iff (MooreGraph57.cyclicSemiprimeAdmissible 5 3 t.fst t.snd.fst t.snd.snd)                   (SetLike.instMembership.mem S15_24 t))               (∀ (t : Prod (Prod Nat (Prod Nat Nat)) (Prod (Prod Nat (Prod Nat Nat)) (Prod Nat (Prod Nat Nat)))),                 Iff                   (And (MooreGraph57.cyclicSemiprimeAdmissible 5 3 t.fst t.snd.fst t.snd.snd)                     (instLENat.le t.snd.snd.snd.fst 500))                   (SetLike.instMembership.mem S15_17 t)))))     (And       (∀ (px py pg : Prod Nat (Prod Nat Nat)),         Iff (MooreGraph57.cyclicSemiprimeAdmissible 7 5 px py pg)           (And (Eq px { fst := 16, snd := { fst := 147, snd := 15 } })             (And (Eq py { fst := 50, snd := { fst := 175, snd := 175 } })               (Eq pg { fst := 1, snd := { fst := 42, snd := 0 } }))))       (And         (∀ (px py pg : Prod Nat (Prod Nat Nat)),           Iff (MooreGraph57.cyclicSemiprimeAdmissible 11 5 px py pg)             (And (Eq px { fst := 5, snd := { fst := 55, snd := 5 } })               (And (Eq py { fst := 5, snd := { fst := 385, snd := 5 } })                 (Eq pg { fst := 5, snd := { fst := 55, snd := 5 } }))))         (And           (∀ (p q : Nat) (px py : Prod Nat (Prod Nat Nat)),             MooreGraph57.frobeniusSemiprimeAdmissible p q px py →               Or (And (Eq p 7) (Eq q 3))                 (Or (And (Eq p 13) (Eq q 3)) (Or (And (Eq p 11) (Eq q 5)) (And (Eq p 19) (Eq q 3)))))           (And             (Exists fun SF21 =>               And (Eq SF21.card 6)                 (∀ (t : Prod (Prod Nat (Prod Nat Nat)) (Prod Nat (Prod Nat Nat))),                   Iff (MooreGraph57.frobeniusSemiprimeAdmissible 7 3 t.fst t.snd) (SetLike.instMembership.mem SF21 t)))             (And               (∀ (px py : Prod Nat (Prod Nat Nat)),                 Iff (MooreGraph57.frobeniusSemiprimeAdmissible 13 3 px py)                   (And (Eq px { fst := 0, snd := { fst := 65, snd := 0 } })                     (Eq py { fst := 10, snd := { fst := 0, snd := 15 } })))               (And                 (Exists fun SF55 =>                   And (Eq SF55.card 19)                     (∀ (t : Prod (Prod Nat (Prod Nat Nat)) (Prod Nat (Prod Nat Nat))),                       Iff (MooreGraph57.frobeniusSemiprimeAdmissible 11 5 t.fst t.snd)                         (SetLike.instMembership.mem SF55 t)))                 (∀ (px py : Prod Nat (Prod Nat Nat)),                   Iff (MooreGraph57.frobeniusSemiprimeAdmissible 19 3 px py)                     (And (Eq px { fst := 1, snd := { fst := 57, snd := 0 } })                       (Eq py { fst := 10, snd := { fst := 0, snd := 15 } }))))))))))"
+      "MooreGraph57.semiprime_19_displacement_census": "And   (∀ (p q : Nat) (px py pg : Prod Nat (Prod Nat Nat)),     MooreGraph57.cyclicSemiprimeAdmissible p q px py pg →       Or (And (Eq p 5) (Eq q 3)) (Or (And (Eq p 7) (Eq q 5)) (And (Eq p 11) (Eq q 5))))   (And     (Exists fun S15_24 =>       Exists fun S15_17 =>         And (Eq S15_24.card 24)           (And (Eq S15_17.card 17)             (And               (∀ (t : Prod (Prod Nat (Prod Nat Nat)) (Prod (Prod Nat (Prod Nat Nat)) (Prod Nat (Prod Nat Nat)))),                 Iff (MooreGraph57.cyclicSemiprimeAdmissible 5 3 t.fst t.snd.fst t.snd.snd)                   (SetLike.instMembership.mem S15_24 t))               (∀ (t : Prod (Prod Nat (Prod Nat Nat)) (Prod (Prod Nat (Prod Nat Nat)) (Prod Nat (Prod Nat Nat)))),                 Iff                   (And (MooreGraph57.cyclicSemiprimeAdmissible 5 3 t.fst t.snd.fst t.snd.snd)                     (instLENat.le t.snd.snd.snd.fst 500))                   (SetLike.instMembership.mem S15_17 t)))))     (And       (∀ (px py pg : Prod Nat (Prod Nat Nat)),         Iff (MooreGraph57.cyclicSemiprimeAdmissible 7 5 px py pg)           (And (Eq px { fst := 16, snd := { fst := 147, snd := 15 } })             (And (Eq py { fst := 50, snd := { fst := 175, snd := 175 } })               (Eq pg { fst := 1, snd := { fst := 42, snd := 0 } }))))       (And         (∀ (px py pg : Prod Nat (Prod Nat Nat)),           Iff (MooreGraph57.cyclicSemiprimeAdmissible 11 5 px py pg)             (And (Eq px { fst := 5, snd := { fst := 55, snd := 5 } })               (And (Eq py { fst := 5, snd := { fst := 385, snd := 5 } })                 (Eq pg { fst := 5, snd := { fst := 55, snd := 5 } }))))         (And           (∀ (p q : Nat) (px py : Prod Nat (Prod Nat Nat)),             MooreGraph57.frobeniusSemiprimeAdmissible p q px py →               Or (And (Eq p 7) (Eq q 3))                 (Or (And (Eq p 13) (Eq q 3)) (Or (And (Eq p 11) (Eq q 5)) (And (Eq p 19) (Eq q 3)))))           (And             (Exists fun SF21 =>               And (Eq SF21.card 6)                 (∀ (t : Prod (Prod Nat (Prod Nat Nat)) (Prod Nat (Prod Nat Nat))),                   Iff (MooreGraph57.frobeniusSemiprimeAdmissible 7 3 t.fst t.snd) (SetLike.instMembership.mem SF21 t)))             (And               (∀ (px py : Prod Nat (Prod Nat Nat)),                 Iff (MooreGraph57.frobeniusSemiprimeAdmissible 13 3 px py)                   (And (Eq px { fst := 0, snd := { fst := 65, snd := 0 } })                     (Eq py { fst := 10, snd := { fst := 0, snd := 15 } })))               (And                 (Exists fun SF55 =>                   And (Eq SF55.card 19)                     (∀ (t : Prod (Prod Nat (Prod Nat Nat)) (Prod Nat (Prod Nat Nat))),                       Iff (MooreGraph57.frobeniusSemiprimeAdmissible 11 5 t.fst t.snd)                         (SetLike.instMembership.mem SF55 t)))                 (∀ (px py : Prod Nat (Prod Nat Nat)),                   Iff (MooreGraph57.frobeniusSemiprimeAdmissible 19 3 px py)                     (And (Eq px { fst := 1, snd := { fst := 57, snd := 0 } })                       (Eq py { fst := 10, snd := { fst := 0, snd := 15 } }))))))))))",
+      "MooreGraph57.petersenGraph": "SimpleGraph (Fin 10)",
+      "MooreGraph57.PetersenBrauerFacts": "(G : SimpleGraph (Fin 10)) → [DecidableRel G.Adj] → Prop",
+      "MooreGraph57.petersen_brauerFacts": "MooreGraph57.PetersenBrauerFacts MooreGraph57.Petersen",
+      "MooreGraph57.petersenGraph_eq_Petersen": "Eq MooreGraph57.petersenGraph MooreGraph57.Petersen",
+      "MooreGraph57.petersenBrauerFacts_of_eq": "∀ (G : SimpleGraph (Fin 10)) [hD : DecidableRel G.Adj], Eq G MooreGraph57.Petersen → MooreGraph57.PetersenBrauerFacts G",
+      "MooreGraph57.petersenGraph_p3_p5_brauer_counterexamples": "And (MooreGraph57.IsMooreGraph MooreGraph57.petersenGraph 3)   (And     (Exists fun g3 =>       have E1 :=         instHSMul.hSMul (1 / 6)           (instHSub.hSub             (instHAdd.hAdd (instHSMul.hSMul 4 1) (instHSMul.hSMul 2 (MooreGraph57.adjQ MooreGraph57.petersenGraph)))             (MooreGraph57.allOnes (Fin 10)));       And (Eq (orderOf g3) 3)         (And (Eq (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul E1 E1) E1)           (And (Not (MooreGraph57.IsZpIntegralMat 3 E1))             (And (Eq (MooreGraph57.a0 g3) 1)               (And (Eq (MooreGraph57.a1 MooreGraph57.petersenGraph g3) 0)                 (Eq (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul (MooreGraph57.permMatrix g3) E1).trace (-1)))))))     (Exists fun g5 =>       have Em2 :=         instHSMul.hSMul (1 / 15)           (instHAdd.hAdd             (instHSub.hSub (instHSMul.hSMul 5 1) (instHSMul.hSMul 5 (MooreGraph57.adjQ MooreGraph57.petersenGraph)))             (MooreGraph57.allOnes (Fin 10)));       And (Eq (orderOf g5) 5)         (And (Eq (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul Em2 Em2) Em2)           (And (Not (MooreGraph57.IsZpIntegralMat 5 Em2))             (And (Eq (MooreGraph57.a0 g5) 0)               (And (Eq (MooreGraph57.a1 MooreGraph57.petersenGraph g5) 5)                 (Eq (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul (MooreGraph57.permMatrix g5) Em2).trace                   (-1))))))))"
     },
+    "verify_axiom_queries_count": 271,
     "trusted_definition_surface": [
       "MooreGraph57.Depth2MatchingSystem.P (MooreGraph57.Defs)",
       "MooreGraph57.coprime_ker_splitting._proof_1 (MooreGraph57.BrauerAutomorphisms)",
       "MooreGraph57.gauge_stabilizer_card._proof_2 (MooreGraph57.WreathImprimitivity)",
       "MooreGraph57.gauge_stabilizer_card._proof_4 (MooreGraph57.WreathImprimitivity)",
+      "MooreGraph57.petersenGraph._proof_1 (MooreGraph57.PetersenWitness)",
+      "MooreGraph57.petersenGraph.match_1 (MooreGraph57.PetersenWitness)",
       "MooreGraph57.prime_order_splitting_data._proof_1 (MooreGraph57.BrauerAutomorphisms)",
       "MooreGraph57.trace_mul_idemp_eq_trace_restrict._proof_1 (MooreGraph57.BrauerAutomorphisms)"
     ],
-    "custom_definition_count": 6,
-    "spec_comparator_checked": 80,
+    "custom_definition_count": 8,
+    "spec_comparator_checked": 83,
+    "spec_comparator_theorems_checked": 33,
+    "spec_comparator_definitions_checked": 50,
     "spec_mismatches": []
   },
   "kernel_fidelity": {
@@ -2774,6 +959,7 @@
       "MooreGraph57.exists_depth2MatchingSystem_of_isMooreGraph": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj] {k : ℕ}, MooreGraph57.IsMooreGraph G k → ∀ (v₀ v₁ : V), G.Adj v₀ v₁ → ∃ (eQ : Fin (k - 1) ≃ ↥((G.neighborFinset v₀).erase v₁)) (eF1 : Fin (k - 1) ≃ ↥((G.neighborFinset v₁).erase v₀)) (coord : Fin (k - 1) → Fin (k - 1) → V) (M : MooreGraph57.Depth2MatchingSystem (k - 1)), (∀ (x a : Fin (k - 1)), G.Adj (↑(eQ x)) (coord x a) ∧ G.Adj (coord x a) ↑(eF1 a)) ∧ ∀ (x y : Fin (k - 1)), x ≠ y → ∀ (a b : Fin (k - 1)), G.Adj (coord x a) (coord y b) ↔ (M.P x y) a = b",
       "MooreGraph57.denom_factorizations": "750 = 2 * 3 * 5 ^ 3 ∧ 975 = 3 * 5 ^ 2 * 13 ∧ 3250 = 2 * 5 ^ 3 * 13 ∧ Nat.gcd 750 975 = 75",
       "MooreGraph57.exists_petersen_p3_p5_brauer_counterexamples": "∃ (G : SimpleGraph (Fin 10)) (hD : DecidableRel G.Adj),\n  MooreGraph57.IsMooreGraph G 3 ∧\n    (∃ (g3 : G ≃g G),\n        have E1 := (1 / 6) • (4 • 1 + 2 • MooreGraph57.adjQ G - MooreGraph57.allOnes (Fin 10));\n        orderOf g3 = 3 ∧ E1 * E1 = E1 ∧ ¬MooreGraph57.IsZpIntegralMat 3 E1 ∧ MooreGraph57.a0 g3 = 1 ∧ MooreGraph57.a1 G g3 = 0 ∧ (MooreGraph57.permMatrix g3 * E1).trace = -1) ∧\n      ∃ (g5 : G ≃g G),\n        have Em2 := (1 / 15) • (5 • 1 - 5 • MooreGraph57.adjQ G + MooreGraph57.allOnes (Fin 10));\n        orderOf g5 = 5 ∧ Em2 * Em2 = Em2 ∧ ¬MooreGraph57.IsZpIntegralMat 5 Em2 ∧ MooreGraph57.a0 g5 = 0 ∧ MooreGraph57.a1 G g5 = 5 ∧ (MooreGraph57.permMatrix g5 * Em2).trace = -1",
+      "MooreGraph57.petersenGraph_p3_p5_brauer_counterexamples": "MooreGraph57.IsMooreGraph MooreGraph57.petersenGraph 3 ∧\n  (∃ (g3 : MooreGraph57.petersenGraph ≃g MooreGraph57.petersenGraph),\n      have E1 := (1 / 6) • (4 • 1 + 2 • MooreGraph57.adjQ MooreGraph57.petersenGraph - MooreGraph57.allOnes (Fin 10));\n      orderOf g3 = 3 ∧ E1 * E1 = E1 ∧ ¬MooreGraph57.IsZpIntegralMat 3 E1 ∧ MooreGraph57.a0 g3 = 1 ∧ MooreGraph57.a1 MooreGraph57.petersenGraph g3 = 0 ∧ (MooreGraph57.permMatrix g3 * E1).trace = -1) ∧\n    ∃ (g5 : MooreGraph57.petersenGraph ≃g MooreGraph57.petersenGraph),\n      have Em2 := (1 / 15) • (5 • 1 - 5 • MooreGraph57.adjQ MooreGraph57.petersenGraph + MooreGraph57.allOnes (Fin 10));\n      orderOf g5 = 5 ∧ Em2 * Em2 = Em2 ∧ ¬MooreGraph57.IsZpIntegralMat 5 Em2 ∧ MooreGraph57.a0 g5 = 0 ∧ MooreGraph57.a1 MooreGraph57.petersenGraph g5 = 5 ∧ (MooreGraph57.permMatrix g5 * Em2).trace = -1",
       "MooreGraph57.prime_order_brauer_trace_rank": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (σ : Equiv.Perm V) {p : ℕ} [hp : Fact (Nat.Prime p)], σ ^ p = 1 → ∀ (E : Matrix V V ℚ), E * E = E → (∀ (u v : V), E (σ u) (σ v) = E u v) → ∀ (D : ℕ), 0 < D → ¬p ∣ D → ∀ (N : Matrix V V ℤ), (∀ (u v : V), ↑D * E u v = ↑(N u v)) → (MooreGraph57.permMat σ * E).trace = ↑(Matrix.of fun (u v : { x : V // σ x = x }) => ↑(N ↑u ↑v)).rank",
       "MooreGraph57.dispSet_two_regular": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj] {d : ℕ}, MooreGraph57.IsMooreGraph G d → ∀ (g : G ≃g G) (k : ℕ), (∀ u ∈ MooreGraph57.dispSet G g k, (g ^ (2 * k)) u ≠ u) → ∀ u ∈ MooreGraph57.dispSet G g k, (G.neighborFinset u ∩ MooreGraph57.dispSet G g k).card = 2",
       "MooreGraph57.frobenius_all_four_disjoint": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj] {d : ℕ}, MooreGraph57.IsMooreGraph G d → ∀ (x y : G ≃g G) {p r : ℕ}, p = 7 ∧ (r % 7 = 2 ∨ r % 7 = 4) ∨ p = 13 ∧ (r % 13 = 3 ∨ r % 13 = 9) ∨ p = 19 ∧ (r % 19 = 7 ∨ r % 19 = 11) ∨ p = 11 ∧ (r % 11 = 3 ∨ r % 11 = 4 ∨ r % 11 = 5 ∨ r % 11 = 9) → x ^ p = 1 → y * x * y⁻¹ = x ^ r → ∀ (k : ℕ), Disjoint (MooreGraph57.Fix y) (MooreGraph57.dispSet G x k)",
@@ -2808,6 +994,7 @@
       "MooreGraph57.exists_depth2MatchingSystem_of_isMooreGraph": "e1e2616dc0836235074e025119b5ce5d33e779aec90c04b08b987a632139c65a",
       "MooreGraph57.denom_factorizations": "65d8d758b539a36d3e04b064a93e071e8e0bbd9244fb00ff9c4422337504c34d",
       "MooreGraph57.exists_petersen_p3_p5_brauer_counterexamples": "e7bb9a19bdb14f166193710bcb64f5f05ae73081501ff3d8e42405248f063dbc",
+      "MooreGraph57.petersenGraph_p3_p5_brauer_counterexamples": "5220b86b5037ccc6fd0ea1d5ef198c5c15e1751378e7c279b156d020eff9e28b",
       "MooreGraph57.prime_order_brauer_trace_rank": "b8b614ebcee5e42d76d5189f1e246075995cc91eaac17f3a5570dd8d11938558",
       "MooreGraph57.dispSet_two_regular": "3ba79684b003b264156c110ec6765a3c574ff7a2b427209ac0ecb4fe6d0c1dd0",
       "MooreGraph57.frobenius_all_four_disjoint": "74b8eb077f401f16226d8579853e76b389e0fcc80c4601eddaa7730f251588a5",
@@ -2842,6 +1029,7 @@
       "MooreGraph57.exists_depth2MatchingSystem_of_isMooreGraph": 10,
       "MooreGraph57.denom_factorizations": 0,
       "MooreGraph57.exists_petersen_p3_p5_brauer_counterexamples": 0,
+      "MooreGraph57.petersenGraph_p3_p5_brauer_counterexamples": 0,
       "MooreGraph57.prime_order_brauer_trace_rank": 15,
       "MooreGraph57.dispSet_two_regular": 12,
       "MooreGraph57.frobenius_all_four_disjoint": 15,
@@ -2871,11 +1059,47 @@
       "MooreGraph57.moore57_regular_and_coloring_rigidity": 6,
       "MooreGraph57.moore57_no_per_fiber_half_bipartition_exists": 7
     },
+    "witness_coverage": {
+      "MooreGraph57.hoffman_singleton_degree": "required",
+      "MooreGraph57.exists_depth2MatchingSystem_of_isMooreGraph": "required",
+      "MooreGraph57.denom_factorizations": "inapplicable",
+      "MooreGraph57.exists_petersen_p3_p5_brauer_counterexamples": "inapplicable",
+      "MooreGraph57.petersenGraph_p3_p5_brauer_counterexamples": "inapplicable",
+      "MooreGraph57.prime_order_brauer_trace_rank": "required",
+      "MooreGraph57.dispSet_two_regular": "required",
+      "MooreGraph57.frobenius_all_four_disjoint": "required",
+      "MooreGraph57.edge_subconstituent_delsarte_farkas": "inapplicable",
+      "MooreGraph57.terwilliger_400_primal_barrier_witnesses": "inapplicable",
+      "MooreGraph57.c15_e7_cut_24_to_17": "inapplicable",
+      "MooreGraph57.no_wreath_matching_exists_of_not_isPerfect": "required",
+      "MooreGraph57.not_isPerfect_of_dvd_56": "required",
+      "MooreGraph57.moore57_no_wreath_exists_dvd_56": "required",
+      "MooreGraph57.no_half_fiber_bipartition_exists": "required",
+      "MooreGraph57.nonregular_S3_sign_ambiguity": "inapplicable",
+      "MooreGraph57.gauge_action_stabilizer_exact": "required",
+      "MooreGraph57.vertexSubconstituent_scheme_structure_identities": "inapplicable",
+      "MooreGraph57.edgeSubconstituent_scheme_structure_identities": "inapplicable",
+      "MooreGraph57.four_cell_rational_psd_scan_0_to_343": "inapplicable",
+      "MooreGraph57.semiprime_19_displacement_census": "inapplicable",
+      "MooreGraph57.moore57_spectral_and_hoffman_rigidity": "required",
+      "MooreGraph57.moore57_automorphism_order7_49_343": "required",
+      "MooreGraph57.moore57_odd_order_and_p5_equitability": "required",
+      "MooreGraph57.moore57_c15_c65_automorphism_obstructions": "required",
+      "MooreGraph57.coclique_edge_subconstituent_le_398": "required",
+      "MooreGraph57.coclique_secondNeighborhood_le_399": "required",
+      "MooreGraph57.terwilliger_bordered_psd_trace_le_400": "required",
+      "MooreGraph57.moore57_edge_disjoint_400_coclique_rigidity": "required",
+      "MooreGraph57.moore57_subgraph_and_packing_bounds": "required",
+      "MooreGraph57.moore57_coclique_343_rigidity": "required",
+      "MooreGraph57.moore57_regular_and_coloring_rigidity": "required",
+      "MooreGraph57.moore57_no_per_fiber_half_bipartition_exists": "required"
+    },
     "nonvacuity": {
       "MooreGraph57.hoffman_singleton_degree": "∃ (V : Type u_1) (inst : Fintype V) (H : SimpleGraph V) (inst_1 : DecidableRel H.Adj) (d : ℕ) (_ : MooreGraph57.IsMooreGraph H d) (_ : 2 ≤ d), True",
       "MooreGraph57.exists_depth2MatchingSystem_of_isMooreGraph": "∃ (V : Type u_1) (inst : Fintype V) (inst_1 : DecidableEq V) (G : SimpleGraph V) (inst_2 : DecidableRel G.Adj) (k : ℕ) (_ : MooreGraph57.IsMooreGraph G k) (v₀ : V) (v₁ : V) (_ : G.Adj v₀ v₁), True",
       "MooreGraph57.denom_factorizations": "True",
       "MooreGraph57.exists_petersen_p3_p5_brauer_counterexamples": "True",
+      "MooreGraph57.petersenGraph_p3_p5_brauer_counterexamples": "True",
       "MooreGraph57.prime_order_brauer_trace_rank": "∃ (V : Type u_1) (inst : Fintype V) (inst_1 : DecidableEq V) (σ : Equiv.Perm V) (p : ℕ) (_ : Fact (Nat.Prime p)) (_ : σ ^ p = 1) (E : Matrix V V ℚ) (_ : E * E = E) (_ : ∀ (u v : V), E (σ u) (σ v) = E u v) (D : ℕ) (_ : 0 < D) (_ : ¬p ∣ D) (N : Matrix V V ℤ) (_ : ∀ (u v : V), ↑D * E u v = ↑(N u v)), True",
       "MooreGraph57.dispSet_two_regular": "∃ (V : Type u_1) (inst : Fintype V) (inst_1 : DecidableEq V) (G : SimpleGraph V) (inst_2 : DecidableRel G.Adj) (d : ℕ) (_ : MooreGraph57.IsMooreGraph G d) (g : G ≃g G) (k : ℕ) (_ : ∀ u ∈ MooreGraph57.dispSet G g k, (g ^ (2 * k)) u ≠ u) (u : V) (_ : u ∈ MooreGraph57.dispSet G g k), True",
       "MooreGraph57.frobenius_all_four_disjoint": "∃ (V : Type u_1) (inst : Fintype V) (inst_1 : DecidableEq V) (G : SimpleGraph V) (inst_2 : DecidableRel G.Adj) (d : ℕ) (_ : MooreGraph57.IsMooreGraph G d) (x : G ≃g G) (y : G ≃g G) (p : ℕ) (r : ℕ) (_ : p = 7 ∧ (r % 7 = 2 ∨ r % 7 = 4) ∨ p = 13 ∧ (r % 13 = 3 ∨ r % 13 = 9) ∨ p = 19 ∧ (r % 19 = 7 ∨ r % 19 = 11) ∨ p = 11 ∧ (r % 11 = 3 ∨ r % 11 = 4 ∨ r % 11 = 5 ∨ r % 11 = 9)) (_ : x ^ p = 1) (_ : y * x * y⁻¹ = x ^ r) (k : ℕ), True",
@@ -2914,9 +1138,7 @@
         "MooreGraph57.Sanity.nonvac_dispSet_two_regular"
       ],
       "MooreGraph57.edgeSubconstituent_scheme_structure_identities": [],
-      "MooreGraph57.edge_subconstituent_delsarte_farkas": [
-        "MooreGraph57.Sanity.nonvac_edge_subconstituent_delsarte_farkas"
-      ],
+      "MooreGraph57.edge_subconstituent_delsarte_farkas": [],
       "MooreGraph57.exists_depth2MatchingSystem_of_isMooreGraph": [
         "MooreGraph57.Sanity.nonvac_exists_depth2MatchingSystem_of_isMooreGraph"
       ],
@@ -2953,6 +1175,7 @@
       "MooreGraph57.not_isPerfect_of_dvd_56": [
         "MooreGraph57.Sanity.nonvac_not_isPerfect_of_dvd_56"
       ],
+      "MooreGraph57.petersenGraph_p3_p5_brauer_counterexamples": [],
       "MooreGraph57.prime_order_brauer_trace_rank": [
         "MooreGraph57.Sanity.nonvac_prime_order_brauer_trace_rank"
       ],
@@ -2974,6 +1197,7 @@
       "MooreGraph57.IsZpIntegralMat",
       "MooreGraph57.allOnes",
       "MooreGraph57.adjQ",
+      "MooreGraph57.petersenGraph",
       "MooreGraph57.permMat",
       "MooreGraph57.c15SchurAdmissible",
       "MooreGraph57.InWreathProduct",
@@ -3021,6 +1245,7 @@
       "MooreGraph57.IsZpIntegralMat",
       "MooreGraph57.allOnes",
       "MooreGraph57.adjQ",
+      "MooreGraph57.petersenGraph",
       "MooreGraph57.permMat",
       "MooreGraph57.c15SchurAdmissible",
       "MooreGraph57.InWreathProduct",
@@ -3333,6 +1558,17 @@
         "details": [
           "HDiv.hDiv",
           "HDiv.hDiv at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "MooreGraph57.petersenGraph_p3_p5_brauer_counterexamples",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat"
         ],
         "source": "kernel"
       },
@@ -4361,6 +2597,20 @@
           "Quot.sound"
         ],
         "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MooreGraph57.petersenGraph"
+        ],
+        "name": "MooreGraph57.Sanity.sanity_petersenGraph_neg",
+        "statement": "¬MooreGraph57.petersenGraph.Adj 0 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
         "class": "affirmative",
         "constants": [
           "MooreGraph57.a1",
@@ -4572,6 +2822,20 @@
         ],
         "name": "MooreGraph57.Sanity.sanity_gaugeAct_pos",
         "statement": "MooreGraph57.gaugeAct 1 1 (fun (x x_1 : Fin 2) => 1) 0 1 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MooreGraph57.petersenGraph"
+        ],
+        "name": "MooreGraph57.Sanity.sanity_petersenGraph_pos",
+        "statement": "MooreGraph57.petersenGraph.Adj 0 1"
       },
       {
         "axioms": [
@@ -4936,6 +3200,7 @@
         "MooreGraph57.Sanity.sanity_nPSD_pos",
         "MooreGraph57.Sanity.sanity_permMat_pos",
         "MooreGraph57.Sanity.sanity_permMatrix_pos",
+        "MooreGraph57.Sanity.sanity_petersenGraph_pos",
         "MooreGraph57.Sanity.sanity_vertexSchemeMult_pos",
         "MooreGraph57.Sanity.sanity_vertexSchemeP_pos",
         "MooreGraph57.Sanity.sanity_vertexSchemePijk_pos",
@@ -4982,6 +3247,7 @@
         "MooreGraph57.Sanity.sanity_nPSD_neg",
         "MooreGraph57.Sanity.sanity_permMat_neg",
         "MooreGraph57.Sanity.sanity_permMatrix_neg",
+        "MooreGraph57.Sanity.sanity_petersenGraph_neg",
         "MooreGraph57.Sanity.sanity_vertexSchemeMult_neg",
         "MooreGraph57.Sanity.sanity_vertexSchemeP_neg",
         "MooreGraph57.Sanity.sanity_vertexSchemePijk_neg",
@@ -5068,5 +3334,1891 @@
         "proposition": "∃ (V : Type u_1) (inst : Fintype V) (inst_1 : DecidableEq V) (G : SimpleGraph V) (inst_2 : DecidableRel G.Adj) (_ : MooreGraph57.IsMoore57 G) (X : Matrix V V ℚ) (_ : ∀ (w : V → ℚ), 0 ≤ w ⬝ᵥ X.mulVec w) (_ : ∀ (u v : V), G.Adj u v → X u v = 0) (_ : X.trace ^ 2 ≤ ∑ u : V, ∑ v : V, X u v), True"
       }
     }
+  },
+  "target": "MooreGraph57",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "MooreGraph57/Sanity.lean",
+  "source_files": 16,
+  "sources_sha256": "d405567b1282157acb20b42ba35c974be9097dacc02b421f462000869c9abc79",
+  "per_file_sha256": {
+    "MooreGraph57.lean": "e80f31d30862e91855eaca48c8587c90f32376394fd66c3147731d165902abba",
+    "MooreGraph57/Basic.lean": "915af0a6d11db2e13610e09e4a4d0abe2db8fe36df4186102ded01775a07629c",
+    "MooreGraph57/BrauerAutomorphisms.lean": "6e950f8efc760419b29465c6a383064e4764b9a635ec2ad8c145fd7457212a8f",
+    "MooreGraph57/BrauerTraceRank.lean": "0cb3b51b3de43ad12487eec951347dbab132e8cafb766db2fb0a92b327f99976",
+    "MooreGraph57/Defs.lean": "c8de1848e19f25aac2373a7effc8ef7435f36b41f13404e387893786e20f17ff",
+    "MooreGraph57/Extensions.lean": "528b7e7a921e3b76545b6673fe77f9bb2104074a2f32164d0b9f30346208139d",
+    "MooreGraph57/FourCell.lean": "2794a87adfeb5381448a26416368bc6fb3d8f11b57cc7663ad50f7ca309fbbb0",
+    "MooreGraph57/PetersenWitness.lean": "ad01f8913d345dd87524bfc345daa2604cc2c4752558aa687aa2efb410d2ce17",
+    "MooreGraph57/Sanity.lean": "08ce7f0fb43235ab4089b9d133eb7344f61ea0b6f42df5f5a0aea5a5621757bb",
+    "MooreGraph57/SemiprimeCensus.lean": "a48baff9fbee69588fd01d20fd9a7d16d3199341e21285b265d9e30eb218673c",
+    "MooreGraph57/SemiprimeCert.lean": "b2700dbfa04b8c578a88f8fc07dbe81b6be5f286902545174db81d4870551b47",
+    "MooreGraph57/SubgraphRigidity.lean": "634e2bed874dc12cf84e9413321299ad9e89478b0f8bd7022eea72a8b37bd85d",
+    "MooreGraph57/TableIdentities.lean": "e7d3ad2f71455c29dc64897dfc163ce41649a7b2995e237e9d45848f0ebff895",
+    "MooreGraph57/TableIdentitiesCore.lean": "4cfffb000433e46a782ceb699d7031de572b5be25222f27d087e854dc94811f9",
+    "MooreGraph57/Verify.lean": "a852e88af4a9e34937692bbb1a377bcb87547c7b7d5df655736d7a4e87e4723a",
+    "MooreGraph57/WreathImprimitivity.lean": "1eb9609a3001fcb9744ea67466cefcbb8374cc19fc22045d916fcd09b242c5ca"
+  },
+  "inputs_sha256": {
+    "MooreGraph57/Verify.lean": "a852e88af4a9e34937692bbb1a377bcb87547c7b7d5df655736d7a4e87e4723a",
+    "MooreGraph57.lean": "e80f31d30862e91855eaca48c8587c90f32376394fd66c3147731d165902abba",
+    "MooreGraph57/Basic.lean": "915af0a6d11db2e13610e09e4a4d0abe2db8fe36df4186102ded01775a07629c",
+    "MooreGraph57/BrauerAutomorphisms.lean": "6e950f8efc760419b29465c6a383064e4764b9a635ec2ad8c145fd7457212a8f",
+    "MooreGraph57/BrauerTraceRank.lean": "0cb3b51b3de43ad12487eec951347dbab132e8cafb766db2fb0a92b327f99976",
+    "MooreGraph57/Defs.lean": "c8de1848e19f25aac2373a7effc8ef7435f36b41f13404e387893786e20f17ff",
+    "MooreGraph57/Extensions.lean": "528b7e7a921e3b76545b6673fe77f9bb2104074a2f32164d0b9f30346208139d",
+    "MooreGraph57/FourCell.lean": "2794a87adfeb5381448a26416368bc6fb3d8f11b57cc7663ad50f7ca309fbbb0",
+    "MooreGraph57/PetersenWitness.lean": "ad01f8913d345dd87524bfc345daa2604cc2c4752558aa687aa2efb410d2ce17",
+    "MooreGraph57/SemiprimeCensus.lean": "a48baff9fbee69588fd01d20fd9a7d16d3199341e21285b265d9e30eb218673c",
+    "MooreGraph57/SemiprimeCert.lean": "b2700dbfa04b8c578a88f8fc07dbe81b6be5f286902545174db81d4870551b47",
+    "MooreGraph57/SubgraphRigidity.lean": "634e2bed874dc12cf84e9413321299ad9e89478b0f8bd7022eea72a8b37bd85d",
+    "MooreGraph57/TableIdentities.lean": "e7d3ad2f71455c29dc64897dfc163ce41649a7b2995e237e9d45848f0ebff895",
+    "MooreGraph57/TableIdentitiesCore.lean": "4cfffb000433e46a782ceb699d7031de572b5be25222f27d087e854dc94811f9",
+    "MooreGraph57/WreathImprimitivity.lean": "1eb9609a3001fcb9744ea67466cefcbb8374cc19fc22045d916fcd09b242c5ca",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "18ae600641d9ba1a92f4359baef1193cb41db8d2d89b78d17f91cb449ef46eab"
+  },
+  "per_file_code_signatures": {
+    "MooreGraph57.lean": {
+      "code_sha256": "d6b1e61a2f5b5fd1e2cfdd6eac43ab21446b02ef8403724ff4c4ded952ef30e0",
+      "code_lines": 12,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "MooreGraph57/Basic.lean": {
+      "code_sha256": "14d10595d4f7240a0463430e49c0258f2c0fb11a019fe5f74ea3b7d70c5743be",
+      "code_lines": 1029,
+      "doc_slots": [
+        [
+          31,
+          false,
+          "mod_doc"
+        ],
+        [
+          34,
+          false,
+          "mod_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          71,
+          false,
+          "decl_doc"
+        ],
+        [
+          124,
+          false,
+          "decl_doc"
+        ],
+        [
+          130,
+          false,
+          "decl_doc"
+        ],
+        [
+          138,
+          false,
+          "decl_doc"
+        ],
+        [
+          140,
+          false,
+          "decl_doc"
+        ],
+        [
+          144,
+          false,
+          "decl_doc"
+        ],
+        [
+          147,
+          false,
+          "decl_doc"
+        ],
+        [
+          164,
+          false,
+          "mod_doc"
+        ],
+        [
+          165,
+          false,
+          "decl_doc"
+        ],
+        [
+          172,
+          false,
+          "decl_doc"
+        ],
+        [
+          190,
+          false,
+          "decl_doc"
+        ],
+        [
+          201,
+          false,
+          "decl_doc"
+        ],
+        [
+          208,
+          false,
+          "decl_doc"
+        ],
+        [
+          227,
+          false,
+          "mod_doc"
+        ],
+        [
+          267,
+          false,
+          "decl_doc"
+        ],
+        [
+          291,
+          false,
+          "decl_doc"
+        ],
+        [
+          323,
+          false,
+          "decl_doc"
+        ],
+        [
+          424,
+          false,
+          "decl_doc"
+        ],
+        [
+          451,
+          false,
+          "decl_doc"
+        ],
+        [
+          457,
+          false,
+          "decl_doc"
+        ],
+        [
+          462,
+          false,
+          "decl_doc"
+        ],
+        [
+          468,
+          false,
+          "decl_doc"
+        ],
+        [
+          475,
+          false,
+          "mod_doc"
+        ],
+        [
+          477,
+          false,
+          "decl_doc"
+        ],
+        [
+          493,
+          false,
+          "decl_doc"
+        ],
+        [
+          525,
+          false,
+          "decl_doc"
+        ],
+        [
+          557,
+          false,
+          "decl_doc"
+        ],
+        [
+          579,
+          false,
+          "decl_doc"
+        ],
+        [
+          611,
+          false,
+          "decl_doc"
+        ],
+        [
+          614,
+          false,
+          "decl_doc"
+        ],
+        [
+          617,
+          false,
+          "decl_doc"
+        ],
+        [
+          628,
+          false,
+          "decl_doc"
+        ],
+        [
+          639,
+          false,
+          "decl_doc"
+        ],
+        [
+          645,
+          false,
+          "decl_doc"
+        ],
+        [
+          648,
+          false,
+          "decl_doc"
+        ],
+        [
+          651,
+          false,
+          "decl_doc"
+        ],
+        [
+          657,
+          false,
+          "decl_doc"
+        ],
+        [
+          683,
+          false,
+          "decl_doc"
+        ],
+        [
+          702,
+          false,
+          "decl_doc"
+        ],
+        [
+          720,
+          false,
+          "decl_doc"
+        ],
+        [
+          745,
+          false,
+          "mod_doc"
+        ],
+        [
+          747,
+          false,
+          "decl_doc"
+        ],
+        [
+          759,
+          false,
+          "decl_doc"
+        ],
+        [
+          764,
+          false,
+          "decl_doc"
+        ],
+        [
+          777,
+          false,
+          "decl_doc"
+        ],
+        [
+          783,
+          false,
+          "decl_doc"
+        ],
+        [
+          797,
+          false,
+          "decl_doc"
+        ],
+        [
+          803,
+          false,
+          "decl_doc"
+        ],
+        [
+          817,
+          false,
+          "decl_doc"
+        ],
+        [
+          838,
+          false,
+          "decl_doc"
+        ],
+        [
+          839,
+          false,
+          "decl_doc"
+        ],
+        [
+          921,
+          false,
+          "decl_doc"
+        ],
+        [
+          929,
+          false,
+          "decl_doc"
+        ],
+        [
+          937,
+          false,
+          "decl_doc"
+        ],
+        [
+          946,
+          false,
+          "decl_doc"
+        ],
+        [
+          964,
+          false,
+          "decl_doc"
+        ],
+        [
+          970,
+          false,
+          "decl_doc"
+        ],
+        [
+          975,
+          false,
+          "decl_doc"
+        ],
+        [
+          989,
+          false,
+          "decl_doc"
+        ],
+        [
+          1015,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "MooreGraph57/BrauerAutomorphisms.lean": {
+      "code_sha256": "0282feee9fe53ca622198057e86636dac5a72c66bc962509d30b97411ce8f360",
+      "code_lines": 3760,
+      "doc_slots": [
+        [
+          53,
+          false,
+          "mod_doc"
+        ],
+        [
+          56,
+          false,
+          "mod_doc"
+        ],
+        [
+          162,
+          false,
+          "decl_doc"
+        ],
+        [
+          168,
+          false,
+          "decl_doc"
+        ],
+        [
+          175,
+          false,
+          "decl_doc"
+        ],
+        [
+          183,
+          false,
+          "mod_doc"
+        ],
+        [
+          184,
+          false,
+          "decl_doc"
+        ],
+        [
+          384,
+          false,
+          "decl_doc"
+        ],
+        [
+          470,
+          false,
+          "decl_doc"
+        ],
+        [
+          619,
+          false,
+          "decl_doc"
+        ],
+        [
+          655,
+          false,
+          "decl_doc"
+        ],
+        [
+          704,
+          false,
+          "decl_doc"
+        ],
+        [
+          922,
+          false,
+          "decl_doc"
+        ],
+        [
+          1035,
+          false,
+          "mod_doc"
+        ],
+        [
+          1036,
+          false,
+          "decl_doc"
+        ],
+        [
+          1070,
+          false,
+          "decl_doc"
+        ],
+        [
+          1076,
+          false,
+          "decl_doc"
+        ],
+        [
+          1096,
+          false,
+          "decl_doc"
+        ],
+        [
+          1190,
+          false,
+          "decl_doc"
+        ],
+        [
+          1209,
+          false,
+          "decl_doc"
+        ],
+        [
+          1259,
+          false,
+          "decl_doc"
+        ],
+        [
+          1303,
+          false,
+          "decl_doc"
+        ],
+        [
+          1362,
+          false,
+          "decl_doc"
+        ],
+        [
+          2085,
+          false,
+          "mod_doc"
+        ],
+        [
+          2087,
+          false,
+          "decl_doc"
+        ],
+        [
+          2090,
+          false,
+          "decl_doc"
+        ],
+        [
+          2099,
+          false,
+          "decl_doc"
+        ],
+        [
+          2107,
+          false,
+          "decl_doc"
+        ],
+        [
+          2228,
+          false,
+          "decl_doc"
+        ],
+        [
+          2310,
+          false,
+          "decl_doc"
+        ],
+        [
+          2351,
+          false,
+          "decl_doc"
+        ],
+        [
+          2554,
+          false,
+          "decl_doc"
+        ],
+        [
+          2620,
+          false,
+          "decl_doc"
+        ],
+        [
+          2688,
+          false,
+          "mod_doc"
+        ],
+        [
+          2690,
+          false,
+          "decl_doc"
+        ],
+        [
+          2782,
+          false,
+          "decl_doc"
+        ],
+        [
+          2867,
+          false,
+          "decl_doc"
+        ],
+        [
+          3070,
+          false,
+          "decl_doc"
+        ],
+        [
+          3289,
+          false,
+          "decl_doc"
+        ],
+        [
+          3368,
+          false,
+          "decl_doc"
+        ],
+        [
+          3376,
+          false,
+          "mod_doc"
+        ],
+        [
+          3378,
+          false,
+          "decl_doc"
+        ],
+        [
+          3419,
+          false,
+          "decl_doc"
+        ],
+        [
+          3447,
+          false,
+          "decl_doc"
+        ],
+        [
+          3631,
+          false,
+          "mod_doc"
+        ],
+        [
+          3633,
+          false,
+          "decl_doc"
+        ],
+        [
+          3717,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "MooreGraph57/BrauerTraceRank.lean": {
+      "code_sha256": "671b6e98797e0913230607fca1feb87dd57bd425a9b76162c86f89ee5fb1a3c8",
+      "code_lines": 16,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "MooreGraph57/Defs.lean": {
+      "code_sha256": "91ef37d7b4dbb6df857418db6db5888e2f57771547717da0bdda3c341cc9c104",
+      "code_lines": 385,
+      "doc_slots": [
+        [
+          26,
+          false,
+          "mod_doc"
+        ],
+        [
+          29,
+          false,
+          "mod_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          65,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          77,
+          false,
+          "decl_doc"
+        ],
+        [
+          80,
+          false,
+          "decl_doc"
+        ],
+        [
+          83,
+          false,
+          "decl_doc"
+        ],
+        [
+          92,
+          false,
+          "decl_doc"
+        ],
+        [
+          94,
+          false,
+          "decl_doc"
+        ],
+        [
+          96,
+          false,
+          "decl_doc"
+        ],
+        [
+          99,
+          false,
+          "decl_doc"
+        ],
+        [
+          101,
+          false,
+          "decl_doc"
+        ],
+        [
+          103,
+          false,
+          "decl_doc"
+        ],
+        [
+          107,
+          false,
+          "decl_doc"
+        ],
+        [
+          111,
+          false,
+          "decl_doc"
+        ],
+        [
+          136,
+          false,
+          "decl_doc"
+        ],
+        [
+          141,
+          false,
+          "decl_doc"
+        ],
+        [
+          146,
+          false,
+          "decl_doc"
+        ],
+        [
+          155,
+          false,
+          "decl_doc"
+        ],
+        [
+          172,
+          false,
+          "decl_doc"
+        ],
+        [
+          178,
+          false,
+          "decl_doc"
+        ],
+        [
+          184,
+          false,
+          "decl_doc"
+        ],
+        [
+          195,
+          false,
+          "decl_doc"
+        ],
+        [
+          220,
+          false,
+          "decl_doc"
+        ],
+        [
+          225,
+          false,
+          "decl_doc"
+        ],
+        [
+          241,
+          false,
+          "decl_doc"
+        ],
+        [
+          245,
+          false,
+          "decl_doc"
+        ],
+        [
+          285,
+          false,
+          "decl_doc"
+        ],
+        [
+          298,
+          false,
+          "decl_doc"
+        ],
+        [
+          326,
+          false,
+          "decl_doc"
+        ],
+        [
+          334,
+          false,
+          "decl_doc"
+        ],
+        [
+          340,
+          false,
+          "decl_doc"
+        ],
+        [
+          371,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "MooreGraph57/Extensions.lean": {
+      "code_sha256": "356abe5b7d20a37dacc339d1eb5b5c190e4b4738c8c8ce80b0ef857964d25107",
+      "code_lines": 2157,
+      "doc_slots": [
+        [
+          24,
+          false,
+          "mod_doc"
+        ],
+        [
+          27,
+          false,
+          "mod_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          94,
+          false,
+          "decl_doc"
+        ],
+        [
+          165,
+          false,
+          "decl_doc"
+        ],
+        [
+          174,
+          false,
+          "decl_doc"
+        ],
+        [
+          183,
+          false,
+          "decl_doc"
+        ],
+        [
+          191,
+          false,
+          "decl_doc"
+        ],
+        [
+          198,
+          false,
+          "decl_doc"
+        ],
+        [
+          257,
+          false,
+          "decl_doc"
+        ],
+        [
+          295,
+          false,
+          "decl_doc"
+        ],
+        [
+          434,
+          false,
+          "mod_doc"
+        ],
+        [
+          469,
+          false,
+          "decl_doc"
+        ],
+        [
+          539,
+          false,
+          "decl_doc"
+        ],
+        [
+          575,
+          false,
+          "decl_doc"
+        ],
+        [
+          620,
+          false,
+          "decl_doc"
+        ],
+        [
+          701,
+          false,
+          "decl_doc"
+        ],
+        [
+          721,
+          false,
+          "decl_doc"
+        ],
+        [
+          941,
+          false,
+          "decl_doc"
+        ],
+        [
+          1044,
+          false,
+          "decl_doc"
+        ],
+        [
+          1208,
+          false,
+          "decl_doc"
+        ],
+        [
+          1271,
+          false,
+          "mod_doc"
+        ],
+        [
+          1299,
+          false,
+          "decl_doc"
+        ],
+        [
+          1378,
+          false,
+          "decl_doc"
+        ],
+        [
+          1699,
+          false,
+          "decl_doc"
+        ],
+        [
+          1934,
+          false,
+          "mod_doc"
+        ],
+        [
+          1935,
+          false,
+          "decl_doc"
+        ],
+        [
+          1945,
+          false,
+          "decl_doc"
+        ],
+        [
+          1952,
+          false,
+          "decl_doc"
+        ],
+        [
+          1958,
+          false,
+          "decl_doc"
+        ],
+        [
+          1964,
+          false,
+          "decl_doc"
+        ],
+        [
+          1976,
+          false,
+          "decl_doc"
+        ],
+        [
+          2001,
+          false,
+          "decl_doc"
+        ],
+        [
+          2025,
+          false,
+          "decl_doc"
+        ],
+        [
+          2042,
+          false,
+          "decl_doc"
+        ],
+        [
+          2060,
+          false,
+          "decl_doc"
+        ],
+        [
+          2078,
+          false,
+          "decl_doc"
+        ],
+        [
+          2098,
+          false,
+          "decl_doc"
+        ],
+        [
+          2127,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "MooreGraph57/FourCell.lean": {
+      "code_sha256": "0217c9926cf6521d856ec75785af7d164d94688a5b829be94ec6dadc7f2fabb7",
+      "code_lines": 529,
+      "doc_slots": [
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          118,
+          false,
+          "mod_doc"
+        ],
+        [
+          168,
+          false,
+          "mod_doc"
+        ],
+        [
+          218,
+          false,
+          "mod_doc"
+        ],
+        [
+          423,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "MooreGraph57/PetersenWitness.lean": {
+      "code_sha256": "0bea01403755f09ac64604177b02bd9e7db7a260967f005a7fa9513a59b7811a",
+      "code_lines": 147,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ],
+        [
+          122,
+          false,
+          "decl_doc"
+        ],
+        [
+          126,
+          false,
+          "decl_doc"
+        ],
+        [
+          131,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "MooreGraph57/Sanity.lean": {
+      "code_sha256": "5822050028ad836acb6a97fd4a1af9e6a4aad6c03590a1586aaf0b966080b9c2",
+      "code_lines": 583,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          138,
+          false,
+          "mod_doc"
+        ],
+        [
+          256,
+          false,
+          "mod_doc"
+        ],
+        [
+          580,
+          false,
+          "decl_doc"
+        ],
+        [
+          581,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "MooreGraph57/SemiprimeCensus.lean": {
+      "code_sha256": "183e547f85d1dbe181fca4edda76bd5dcef8b64d531549aba1c6338a0565fade",
+      "code_lines": 1130,
+      "doc_slots": [
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "mod_doc"
+        ],
+        [
+          56,
+          false,
+          "mod_doc"
+        ],
+        [
+          157,
+          false,
+          "mod_doc"
+        ],
+        [
+          395,
+          false,
+          "mod_doc"
+        ],
+        [
+          803,
+          false,
+          "mod_doc"
+        ],
+        [
+          1096,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "MooreGraph57/SemiprimeCert.lean": {
+      "code_sha256": "7568463ebabee20eaad0f497823d131e68c1cb91eb94104cddc333e601da5a2b",
+      "code_lines": 347,
+      "doc_slots": [
+        [
+          1,
+          false,
+          "mod_doc"
+        ],
+        [
+          3,
+          false,
+          "decl_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          117,
+          false,
+          "mod_doc"
+        ],
+        [
+          242,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "MooreGraph57/SubgraphRigidity.lean": {
+      "code_sha256": "f90444555a5d500fea9f57409368b9cc73e83bc8cbafbbd5ba6fac0ad64a669e",
+      "code_lines": 1084,
+      "doc_slots": [
+        [
+          24,
+          false,
+          "mod_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          77,
+          false,
+          "decl_doc"
+        ],
+        [
+          91,
+          false,
+          "decl_doc"
+        ],
+        [
+          121,
+          false,
+          "decl_doc"
+        ],
+        [
+          127,
+          false,
+          "decl_doc"
+        ],
+        [
+          145,
+          false,
+          "decl_doc"
+        ],
+        [
+          158,
+          false,
+          "decl_doc"
+        ],
+        [
+          203,
+          false,
+          "decl_doc"
+        ],
+        [
+          219,
+          false,
+          "decl_doc"
+        ],
+        [
+          271,
+          false,
+          "decl_doc"
+        ],
+        [
+          346,
+          false,
+          "decl_doc"
+        ],
+        [
+          542,
+          false,
+          "decl_doc"
+        ],
+        [
+          611,
+          false,
+          "decl_doc"
+        ],
+        [
+          648,
+          false,
+          "decl_doc"
+        ],
+        [
+          666,
+          false,
+          "decl_doc"
+        ],
+        [
+          800,
+          false,
+          "decl_doc"
+        ],
+        [
+          836,
+          false,
+          "decl_doc"
+        ],
+        [
+          956,
+          false,
+          "decl_doc"
+        ],
+        [
+          976,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "MooreGraph57/TableIdentities.lean": {
+      "code_sha256": "ec7457a57fcea5b15e25dafe8c50b98b210f0a3157c47f7852d59b8f68da2062",
+      "code_lines": 135,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ],
+        [
+          100,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "MooreGraph57/TableIdentitiesCore.lean": {
+      "code_sha256": "47b421142734bcd20a24041b27ba4d530347bc52b84305b29002b1279f61ef43",
+      "code_lines": 229,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "mod_doc"
+        ],
+        [
+          114,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "MooreGraph57/Verify.lean": {
+      "code_sha256": "c7f93ab09e06fd93da7b0515a2f015d60e1389d7d37d044ae51651e4277b9536",
+      "code_lines": 544,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "MooreGraph57/WreathImprimitivity.lean": {
+      "code_sha256": "15baf06c9d04a988d87a6337f900bfcdcb6a59317d90eaa9f7bd364863b444ac",
+      "code_lines": 1066,
+      "doc_slots": [
+        [
+          28,
+          false,
+          "mod_doc"
+        ],
+        [
+          31,
+          false,
+          "mod_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          252,
+          false,
+          "mod_doc"
+        ],
+        [
+          253,
+          false,
+          "decl_doc"
+        ],
+        [
+          463,
+          false,
+          "decl_doc"
+        ],
+        [
+          486,
+          false,
+          "decl_doc"
+        ],
+        [
+          499,
+          false,
+          "decl_doc"
+        ],
+        [
+          513,
+          false,
+          "mod_doc"
+        ],
+        [
+          514,
+          false,
+          "decl_doc"
+        ],
+        [
+          523,
+          false,
+          "decl_doc"
+        ],
+        [
+          532,
+          false,
+          "decl_doc"
+        ],
+        [
+          574,
+          false,
+          "decl_doc"
+        ],
+        [
+          605,
+          false,
+          "decl_doc"
+        ],
+        [
+          636,
+          false,
+          "decl_doc"
+        ],
+        [
+          777,
+          false,
+          "decl_doc"
+        ],
+        [
+          794,
+          false,
+          "decl_doc"
+        ],
+        [
+          805,
+          false,
+          "decl_doc"
+        ],
+        [
+          811,
+          false,
+          "decl_doc"
+        ],
+        [
+          847,
+          false,
+          "decl_doc"
+        ],
+        [
+          943,
+          false,
+          "mod_doc"
+        ],
+        [
+          944,
+          false,
+          "decl_doc"
+        ],
+        [
+          955,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "18ae600641d9ba1a92f4359baef1193cb41db8d2d89b78d17f91cb449ef46eab",
+    "lakefile.toml": "ff03ce61b42deb99ec8ed3c0ab54ae9b91cd550f7d7344f6adab74593be7063d"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "MooreGraph57.Sanity.sanity_vertexSchemeP_pos",
+      "MooreGraph57.Sanity.sanity_vertexSchemeP_neg",
+      "MooreGraph57.Sanity.sanity_a0_pos",
+      "MooreGraph57.Sanity.sanity_moore57PrimeProfile_neg",
+      "MooreGraph57.Sanity.sanity_vertexSchemePijk_pos",
+      "MooreGraph57.Sanity.nonvac_moore57_no_wreath_exists_dvd_56",
+      "MooreGraph57.Sanity.cond_moore57_automorphism_order7_49_343",
+      "MooreGraph57.Sanity.cond_moore57_regular_and_coloring_rigidity",
+      "MooreGraph57.Sanity.nonvac_edge_subconstituent_delsarte_farkas",
+      "MooreGraph57.Sanity.sanity_IsCoclique_pos",
+      "MooreGraph57.Sanity.sanity_N7_pos",
+      "MooreGraph57.Sanity.sanity_fourCellEdges_pos",
+      "MooreGraph57.Sanity.sanity_fourCellGram_pos",
+      "MooreGraph57.Sanity.sanity_edgeSchemeP_pos",
+      "MooreGraph57.Sanity.sanity_cyclicSchurMultsOk_neg",
+      "MooreGraph57.Sanity.sanity_frobeniusSemiprimeAdmissible_pos",
+      "MooreGraph57.Sanity.sanity_fourCellSize_neg",
+      "MooreGraph57.Sanity.cond_moore57_c15_c65_automorphism_obstructions",
+      "MooreGraph57.Sanity.sanity_IsBalancedPartition_pos",
+      "MooreGraph57.Sanity.sanity_E57_neg",
+      "MooreGraph57.Sanity.nonvac_hoffman_singleton_degree",
+      "MooreGraph57.Sanity.sanity_IsBalancedPartition_neg",
+      "MooreGraph57.Sanity.sanity_IsSymmDerangementFamily_pos",
+      "MooreGraph57.Sanity.nonvac_gauge_action_stabilizer_exact",
+      "MooreGraph57.Sanity.sanity_edgeSchemePijk_neg",
+      "MooreGraph57.Sanity.sanity_cyclicSchurMultsOk_pos",
+      "MooreGraph57.Sanity.sanity_nPSD_pos",
+      "MooreGraph57.Sanity.sanity_dispSet_pos",
+      "MooreGraph57.Sanity.sanity_Depth2MatchingSystem_pos",
+      "MooreGraph57.Sanity.nonvac_prime_order_brauer_trace_rank",
+      "MooreGraph57.Sanity.sanity_fourCellPrincipalMinor_neg",
+      "MooreGraph57.Sanity.sanity_IsSymmDerangementFamily_neg",
+      "MooreGraph57.Sanity.sanity_nPSD_neg",
+      "MooreGraph57.Sanity.nonvac_exists_depth2MatchingSystem_of_isMooreGraph",
+      "MooreGraph57.Sanity.sanity_c15SchurAdmissible_neg",
+      "MooreGraph57.Sanity.sanity_InWreathProduct_neg",
+      "MooreGraph57.Sanity.sanity_cyclicSemiprimeAdmissible_pos",
+      "MooreGraph57.Sanity.cond_coclique_edge_subconstituent_le_398",
+      "MooreGraph57.Sanity.sanity_fourCellSize_pos",
+      "MooreGraph57.Sanity.sanity_Nm8_neg",
+      "MooreGraph57.Sanity.sanity_Em8_neg",
+      "MooreGraph57.Sanity.cond_terwilliger_bordered_psd_trace_le_400",
+      "MooreGraph57.Sanity.sanity_edgesBetween_neg",
+      "MooreGraph57.Sanity.sanity_allOnes_neg",
+      "MooreGraph57.Sanity.sanity_Nm8_pos",
+      "MooreGraph57.Sanity.sanity_vertexSchemeVal_neg",
+      "MooreGraph57.Sanity.cond_moore57_odd_order_and_p5_equitability",
+      "MooreGraph57.Sanity.sanity_InWreathProduct_pos",
+      "MooreGraph57.Sanity.sanity_Fix_pos",
+      "MooreGraph57.Sanity.sanity_gaugeAct_neg",
+      "MooreGraph57.Sanity.cond_moore57_edge_disjoint_400_coclique_rigidity",
+      "MooreGraph57.Sanity.sanity_Em8_pos",
+      "MooreGraph57.Sanity.sanity_permMat_neg",
+      "MooreGraph57.Sanity.sanity_a0_neg",
+      "MooreGraph57.Sanity.sanity_IsMooreGraph_neg",
+      "MooreGraph57.Sanity.sanity_permMat_pos",
+      "MooreGraph57.Sanity.sanity_IsMoore57_pos",
+      "MooreGraph57.Sanity.sanity_vertexSchemeMult_pos",
+      "MooreGraph57.Sanity.nonvac_no_half_fiber_bipartition_exists",
+      "MooreGraph57.Sanity.sanity_vertexSchemePijk_neg",
+      "MooreGraph57.Sanity.sanity_edgeSchemeMult_pos",
+      "MooreGraph57.Sanity.sanity_edgeSchemeP_neg",
+      "MooreGraph57.Sanity.sanity_fourCellPrincipalMinor_pos",
+      "MooreGraph57.Sanity.sanity_vertexSchemeMult_neg",
+      "MooreGraph57.Sanity.sanity_edgeSchemeVal_neg",
+      "MooreGraph57.Sanity.sanity_edgeSubconstituent_pos",
+      "MooreGraph57.Sanity.cond_moore57_coclique_343_rigidity",
+      "MooreGraph57.Sanity.sanity_frobeniusSemiprimeAdmissible_neg",
+      "MooreGraph57.Sanity.sanity_E7_neg",
+      "MooreGraph57.Sanity.sanity_allOnes_pos",
+      "MooreGraph57.Sanity.sanity_adjQ_neg",
+      "MooreGraph57.Sanity.sanity_edgesBetween_pos",
+      "MooreGraph57.Sanity.sanity_a1_neg",
+      "MooreGraph57.Sanity.sanity_petersenGraph_neg",
+      "MooreGraph57.Sanity.sanity_a1_pos",
+      "MooreGraph57.Sanity.sanity_fixedSubgraphCompat_neg",
+      "MooreGraph57.Sanity.sanity_E57_pos",
+      "MooreGraph57.Sanity.sanity_edgeSchemeVal_pos",
+      "MooreGraph57.Sanity.sanity_fourCellEdges_neg",
+      "MooreGraph57.Sanity.sanity_permMatrix_pos",
+      "MooreGraph57.Sanity.nonvac_frobenius_all_four_disjoint",
+      "MooreGraph57.Sanity.sanity_vertexSchemeVal_pos",
+      "MooreGraph57.Sanity.sanity_frobeniusSchurMultsOk_neg",
+      "MooreGraph57.Sanity.sanity_N7_neg",
+      "MooreGraph57.Sanity.sanity_fixedSubgraphCompat_pos",
+      "MooreGraph57.Sanity.sanity_edgeSchemeMult_neg",
+      "MooreGraph57.Sanity.sanity_dispSet_neg",
+      "MooreGraph57.Sanity.sanity_IsCoclique_neg",
+      "MooreGraph57.Sanity.sanity_fourCellGram_neg",
+      "MooreGraph57.Sanity.sanity_gaugeAct_pos",
+      "MooreGraph57.Sanity.sanity_petersenGraph_pos",
+      "MooreGraph57.Sanity.sanity_IsZpIntegralMat_pos",
+      "MooreGraph57.Sanity.cond_moore57_no_per_fiber_half_bipartition_exists",
+      "MooreGraph57.Sanity.sanity_c15SchurAdmissible_pos",
+      "MooreGraph57.Sanity.sanity_permMatrix_neg",
+      "MooreGraph57.Sanity.cond_coclique_secondNeighborhood_le_399",
+      "MooreGraph57.Sanity.sanity_frobeniusSchurMultsOk_pos",
+      "MooreGraph57.Sanity.sanity_adjQ_pos",
+      "MooreGraph57.Sanity.nonvac_dispSet_two_regular",
+      "MooreGraph57.Sanity.sanity_Fix_neg",
+      "MooreGraph57.Sanity.nonvac_no_wreath_matching_exists_of_not_isPerfect",
+      "MooreGraph57.Sanity.nonvac_not_isPerfect_of_dvd_56",
+      "MooreGraph57.Sanity.sanity_IsMooreGraph_pos",
+      "MooreGraph57.Sanity.sanity_Depth2MatchingSystem_neg",
+      "MooreGraph57.Sanity.cond_moore57_subgraph_and_packing_bounds",
+      "MooreGraph57.Sanity.sanity_edgeSubconstituent_neg",
+      "MooreGraph57.Sanity.sanity_cyclicSemiprimeAdmissible_neg",
+      "MooreGraph57.Sanity.sanity_E7_pos",
+      "MooreGraph57.Sanity.sanity_moore57PrimeProfile_pos",
+      "MooreGraph57.Sanity.sanity_IsMoore57_neg",
+      "MooreGraph57.Sanity.sanity_IsZpIntegralMat_neg",
+      "MooreGraph57.Sanity.cond_moore57_spectral_and_hoffman_rigidity",
+      "MooreGraph57.Sanity.sanity_edgeSchemePijk_pos"
+    ],
+    "nonvacuous_witnesses": 10,
+    "positive_tests": 45,
+    "negative_tests": 45,
+    "errors": []
+  },
+  "conditional_on_open_problem": {
+    "class": "conditional-on-open-problem",
+    "claims": [
+      {
+        "claim_id": "C22",
+        "lean_theorem": "MooreGraph57.moore57_spectral_and_hoffman_rigidity",
+        "conditional_witness": "MooreGraph57.Sanity.cond_moore57_spectral_and_hoffman_rigidity",
+        "open_problem": "MooreGraph57.Moore57Nonexistence",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "C23",
+        "lean_theorem": "MooreGraph57.moore57_automorphism_order7_49_343",
+        "conditional_witness": "MooreGraph57.Sanity.cond_moore57_automorphism_order7_49_343",
+        "open_problem": "MooreGraph57.Moore57Nonexistence",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "C24",
+        "lean_theorem": "MooreGraph57.moore57_odd_order_and_p5_equitability",
+        "conditional_witness": "MooreGraph57.Sanity.cond_moore57_odd_order_and_p5_equitability",
+        "open_problem": "MooreGraph57.Moore57Nonexistence",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "C25",
+        "lean_theorem": "MooreGraph57.moore57_c15_c65_automorphism_obstructions",
+        "conditional_witness": "MooreGraph57.Sanity.cond_moore57_c15_c65_automorphism_obstructions",
+        "open_problem": "MooreGraph57.Moore57Nonexistence",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "C26",
+        "lean_theorem": "MooreGraph57.coclique_edge_subconstituent_le_398",
+        "conditional_witness": "MooreGraph57.Sanity.cond_coclique_edge_subconstituent_le_398",
+        "open_problem": "MooreGraph57.Moore57Nonexistence",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "C27",
+        "lean_theorem": "MooreGraph57.coclique_secondNeighborhood_le_399",
+        "conditional_witness": "MooreGraph57.Sanity.cond_coclique_secondNeighborhood_le_399",
+        "open_problem": "MooreGraph57.Moore57Nonexistence",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "C28",
+        "lean_theorem": "MooreGraph57.terwilliger_bordered_psd_trace_le_400",
+        "conditional_witness": "MooreGraph57.Sanity.cond_terwilliger_bordered_psd_trace_le_400",
+        "open_problem": "MooreGraph57.Moore57Nonexistence",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "C29",
+        "lean_theorem": "MooreGraph57.moore57_edge_disjoint_400_coclique_rigidity",
+        "conditional_witness": "MooreGraph57.Sanity.cond_moore57_edge_disjoint_400_coclique_rigidity",
+        "open_problem": "MooreGraph57.Moore57Nonexistence",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "C30",
+        "lean_theorem": "MooreGraph57.moore57_subgraph_and_packing_bounds",
+        "conditional_witness": "MooreGraph57.Sanity.cond_moore57_subgraph_and_packing_bounds",
+        "open_problem": "MooreGraph57.Moore57Nonexistence",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "C31",
+        "lean_theorem": "MooreGraph57.moore57_coclique_343_rigidity",
+        "conditional_witness": "MooreGraph57.Sanity.cond_moore57_coclique_343_rigidity",
+        "open_problem": "MooreGraph57.Moore57Nonexistence",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "C32",
+        "lean_theorem": "MooreGraph57.moore57_regular_and_coloring_rigidity",
+        "conditional_witness": "MooreGraph57.Sanity.cond_moore57_regular_and_coloring_rigidity",
+        "open_problem": "MooreGraph57.Moore57Nonexistence",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "C33",
+        "lean_theorem": "MooreGraph57.moore57_no_per_fiber_half_bipartition_exists",
+        "conditional_witness": "MooreGraph57.Sanity.cond_moore57_no_per_fiber_half_bipartition_exists",
+        "open_problem": "MooreGraph57.Moore57Nonexistence",
+        "kernel_bound": true
+      }
+    ],
+    "open_problems": [
+      {
+        "lean_def": "MooreGraph57.Moore57Nonexistence",
+        "statement": "¬∃ (W : Type) (hF : Fintype W) (H : SimpleGraph W) (hD : DecidableRel H.Adj), MooreGraph57.IsMoore57 H",
+        "statement_sha256": "4378766c6e02f17e1f65add1f0f52633449714356f626741343f7d7b487a5026"
+      }
+    ]
   }
 }

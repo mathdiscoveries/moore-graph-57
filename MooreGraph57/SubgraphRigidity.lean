@@ -18,8 +18,18 @@ public import Mathlib.Data.Fintype.Card
 public import MooreGraph57.Defs
 public import MooreGraph57.Basic
 
-import Mathlib.Tactic
-
+import Mathlib.Tactic.Bound
+import Mathlib.Tactic.Choose
+import Mathlib.Tactic.Common
+import Mathlib.Tactic.Convert
+import Mathlib.Tactic.FinCases
+import Mathlib.Tactic.IntervalCases
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.NthRewrite
+import Mathlib.Tactic.Push
+import Mathlib.Tactic.Ring
+import Mathlib.Tactic.Tauto
 /-!
 # Subgraph, Coclique-Intersection, Regular-Subgraph, & 9-Coloring Rigidity (`MooreGraph57.SubgraphRigidity`)
 
@@ -48,14 +58,16 @@ and chromatic/regular-subgraph theorems for any diameter-2 Moore graph of degree
      strict equitability of `(S, X, Y, W)` with quotient matrix
      `[[0, 0, 0, 57], [0, 0, 8, 49], [0, 8, 0, 49], [7, 1, 1, 48]]`, and an explicit bijection
      between `W` (`2793` vertices) and the anti-flags `{(x, y) ∈ X × Y | ¬G.Adj x y}`.
-5. **Induced `r`-Regular Profile, Exact `n_max(56) = 3192`, & Unique
+5. **Induced `r`-Regular Profile, Exact `n_max(56) = 3192`, & Conditional
    `(400^7, 225, 225)` `9`-Coloring Rigidity:**
    - Exact 2-cell degree-sum + parity upper bounds `n_PSD(r)` for all `0 ≤ r ≤ 56`
      (matching `400 + 50 r` for `r ≤ 49` and strictly tighter
      `(2894, 2940, 2987, 3036, 3087, 3138, 3193)` for `r = 50..56`),
    - Combinatorial sharpening `n_max(56) = 3192` with attainment by every second neighborhood
      `Γ₂(v₀)` and exact uniqueness (`|H| = 3192 ↔ ∃ v₀, H = Γ₂(v₀)`),
-   - Chromatic lower bound `χ(Γ) ≥ 9` and unique `(400^7, 225, 225)` `9`-coloring rigidity.
+   - Chromatic lower bound `χ(Γ) ≥ 9`, and for any proper `9`-coloring that already has seven
+     color classes of size `400`, the remaining two classes are forced to have sizes `225` and
+     `225` with `225` edges between them (`1`-regular matching exported in `Extensions.lean`).
 -/
 
 @[expose] public section
@@ -1112,10 +1124,10 @@ theorem chromatic_number_ge_nine (hG : IsMoore57 G) {k : ℕ}
       _ = k * 400 := by simp
   omega
 
-/-- **Unique `(400^7, 225, 225)` `9`-Coloring Rigidity:**
-In any proper `9`-coloring of `Γ` having `7` color classes of size `400`, the remaining two
-color classes `C_{j₁}, C_{j₂}` are uniquely forced to both have size `225` (forming `225`
-isolated edges between them). -/
+/-- **Conditional `(400^7, 225, 225)` `9`-Coloring Rigidity:**
+In any proper `9`-coloring of `Γ` that already has `7` color classes of size `400`, the remaining
+two color classes `C_{j₁}, C_{j₂}` are forced to both have size `225` with `225` edges between
+them (`1`-regular matching exported in `Extensions.lean`). -/
 theorem proper_9_coloring_seven_400_rigidity (hG : IsMoore57 G)
     (c : V → Fin 9) (hproper : ∀ u v, G.Adj u v → c u ≠ c v)
     (I : Finset (Fin 9)) (hI_card : I.card = 7)

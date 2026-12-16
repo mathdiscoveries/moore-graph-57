@@ -8,8 +8,14 @@ module
 
 public import MooreGraph57.Defs
 
-import Mathlib.Tactic
-
+import Mathlib.Tactic.Common
+import Mathlib.Tactic.FinCases
+import Mathlib.Tactic.IntervalCases
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Positivity
+import Mathlib.Tactic.Push
+import Mathlib.Tactic.Ring
 /-!
 # Four-Cell Rational PSD Scan (`0 ≤ t ≤ 343`, All `10,320` Principal Minors) (`MooreGraph57.FourCell`)
 

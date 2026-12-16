@@ -8,19 +8,20 @@ module
 
 public import MooreGraph57
 
-import Mathlib.Tactic
-
+import Mathlib.Tactic.Common
+import Mathlib.Tactic.FinCases
+import Mathlib.Tactic.NormNum
 /-!
 # Hypothesis-Satisfiability Witnesses, Conditional Open-Problem Receipts, and Definition Tests (`MooreGraph57.Sanity`)
 
 1. **Ordinary `∃ …, True` hypothesis-satisfiability witnesses** for every binder-bearing unconditional
-   compared theorem in `Challenge.lean` (`11` theorems; the remaining `9` unconditional
+   compared theorem in `Challenge.lean` (`11` theorems; the remaining `10` unconditional
    theorems are closed statements with `0` leading binders).
 2. **Conditional open-problem receipts `L ↔ ¬ Moore57Nonexistence`** for all `12` compared
    theorems hypothesized on `IsMoore57 G` (each holding for any degree-`57` Moore graph, if
    one exists — equivalently, conditional on the negation of the registered open problem
    `MooreGraph57.Moore57Nonexistence`, Hoffman & Singleton 1960).
-3. **Affirmative and negative kernel-checked tests** for all `44` non-exempt public
+3. **Affirmative and negative kernel-checked tests** for all `45` non-exempt public
    definitions and structures appearing in `Challenge.lean`.
 
 Generated and checked by AI systems.
@@ -308,7 +309,7 @@ theorem cond_moore57_no_per_fiber_half_bipartition_exists :
     obtain ⟨v₀⟩ := hG.nonempty
     exact ⟨W, hF, Classical.decEq W, H, hD, hG, v₀, trivial⟩
 
-/-! ## Section 3: Affirmative and Negative Tests for All 44 Non-Exempt Definitions in `Challenge.lean` -/
+/-! ## Section 3: Affirmative and Negative Tests for All 45 Non-Exempt Definitions in `Challenge.lean` -/
 
 -- 1. `IsMooreGraph`
 theorem sanity_IsMooreGraph_pos : IsMooreGraph Cycle5 2 :=
@@ -765,5 +766,12 @@ theorem sanity_frobeniusSemiprimeAdmissible_neg :
   rintro ⟨_, ⟨k, hk⟩, _⟩
   clear * - hk
   omega
+
+-- 45. `petersenGraph`
+/-- `petersenGraph` joins `0` and `1` (outer 5-cycle edge). -/
+theorem sanity_petersenGraph_pos : petersenGraph.Adj 0 1 := by decide
+
+/-- `petersenGraph` does not join `0` and `2`. -/
+theorem sanity_petersenGraph_neg : ¬ petersenGraph.Adj 0 2 := by decide
 
 end MooreGraph57.Sanity

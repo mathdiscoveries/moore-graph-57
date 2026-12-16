@@ -1522,3 +1522,30 @@ MooreGraph57.semiprime_19_displacement_census : (∀ (p q : ℕ) (px py pg : ℕ
                 ∀ (px py : ℕ × ℕ × ℕ),
                   MooreGraph57.frobeniusSemiprimeAdmissible 19 3 px py ↔ px = (1, 57, 0) ∧ py = (10, 0, 15)
 'MooreGraph57.semiprime_19_displacement_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+MooreGraph57.petersenGraph : SimpleGraph (Fin 10)
+'MooreGraph57.petersenGraph' depends on axioms: [propext, Quot.sound]
+MooreGraph57.PetersenBrauerFacts : (G : SimpleGraph (Fin 10)) → [DecidableRel G.Adj] → Prop
+'MooreGraph57.PetersenBrauerFacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+MooreGraph57.petersen_brauerFacts : MooreGraph57.PetersenBrauerFacts MooreGraph57.Petersen
+'MooreGraph57.petersen_brauerFacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+MooreGraph57.petersenGraph_eq_Petersen : MooreGraph57.petersenGraph = MooreGraph57.Petersen
+'MooreGraph57.petersenGraph_eq_Petersen' depends on axioms: [propext, Classical.choice, Quot.sound]
+MooreGraph57.petersenBrauerFacts_of_eq : ∀ (G : SimpleGraph (Fin 10)) [hD : DecidableRel G.Adj],
+  G = MooreGraph57.Petersen → MooreGraph57.PetersenBrauerFacts G
+'MooreGraph57.petersenBrauerFacts_of_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+MooreGraph57.petersenGraph_p3_p5_brauer_counterexamples : MooreGraph57.IsMooreGraph MooreGraph57.petersenGraph 3 ∧
+  (∃ g3,
+      have E1 := (1 / 6) • (4 • 1 + 2 • MooreGraph57.adjQ MooreGraph57.petersenGraph - MooreGraph57.allOnes (Fin 10));
+      orderOf g3 = 3 ∧
+        E1 * E1 = E1 ∧
+          ¬MooreGraph57.IsZpIntegralMat 3 E1 ∧
+            MooreGraph57.a0 g3 = 1 ∧
+              MooreGraph57.a1 MooreGraph57.petersenGraph g3 = 0 ∧ (MooreGraph57.permMatrix g3 * E1).trace = -1) ∧
+    ∃ g5,
+      have Em2 := (1 / 15) • (5 • 1 - 5 • MooreGraph57.adjQ MooreGraph57.petersenGraph + MooreGraph57.allOnes (Fin 10));
+      orderOf g5 = 5 ∧
+        Em2 * Em2 = Em2 ∧
+          ¬MooreGraph57.IsZpIntegralMat 5 Em2 ∧
+            MooreGraph57.a0 g5 = 0 ∧
+              MooreGraph57.a1 MooreGraph57.petersenGraph g5 = 5 ∧ (MooreGraph57.permMatrix g5 * Em2).trace = -1
+'MooreGraph57.petersenGraph_p3_p5_brauer_counterexamples' depends on axioms: [propext, Classical.choice, Quot.sound]

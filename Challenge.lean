@@ -30,7 +30,7 @@ public import Mathlib.GroupTheory.Sylow
 public import Mathlib.LinearAlgebra.Matrix.DotProduct
 public import Mathlib.LinearAlgebra.Matrix.Rank
 public import Mathlib.LinearAlgebra.Matrix.Trace
-/-! # Palomar Challenge: Structural, Spectral, Imprimitivity, and Automorphism Obstructions for a Moore Graph of Degree 57 Standalone specification of the public definitions and 32 compared theorems for the hypothetical diameter-2 Moore graph of degree `57` (`srg(3250, 57, 0, 1)`): - **20 unconditional theorems (`11` binder-bearing with separate non-vacuity witnesses and `9` closed):** Hoffman–Singleton degree theorem (`d ∈ {2, 3, 7, 57}`), depth-2 matching system extraction, spectral denominator factorizations, Petersen `p = 3, 5` Brauer counterexamples, prime-order pure-`ℤ` Brauer trace–rank theorem, strict `2`-regularity of displacement sets, non-abelian Frobenius `F_{21}, F_{39}, F_{55}, F_{57}` displacement–fixed disjointness, `R_{uv}` 4-class Delsarte Farkas certificate (`3584 / 9`) with dual-eigenmatrix Delsarte LP eigenvalue inequalities `Q a ≥ 0` (linear forms `P_{h, i}/v_i` on candidate inner distributions, not association-scheme Krein parameters `q_{ij}^k ≥ 0`), rational objective-`400` / block-PSD / scalar Delsarte LP eigenvalue checks (`Q a ≥ 0`, not Krein parameters) across both vertex- and edge-rooted branches (without assembling a full feasible rooted moment matrix), `C_15` `E_7 ⪰ 0` spectral cut (`24 → 17`), universal non-perfect wreath-product imprimitivity obstruction, non-perfectness of all groups of order dividing `56`, elimination of all `28` regular block groups dividing `56`, group-free half-fiber imprimitivity no-go, non-regular `S_3` sign ambiguity, exact post-`F_1`-normalization `S_q × S_q` gauge-action stabilizer (`2 * ((q - 2)!)^2`), full pure-kernel verification of all `64` vertex-subconstituent and `125` edge-subconstituent denominator-cleared structure-constant and eigenmatrix identities, the full `0..343` `4`-cell rational PSD scan certifying all `10,320` principal minors, full quadratic-form PSD, and sharp failure for `344 ≤ t ≤ 399`, and the complete `19`-semiprime predicate census over the supplied cyclic (`12` of `15` cases have `0` solutions to `cyclicSemiprimeAdmissible`, `C_15`: `24 → 17`, `C_35`: `1`, `C_55`: `1`) and Frobenius (`F_21: 6, F_39: 1, F_55: 19, F_57: 1`) arithmetic predicates over `{3, 5, 7, 11, 13, 19}` (deriving these predicates from `IsMoore57 G` remains open). - **12 theorems for any degree-57 Moore graph, if one exists (equivalently, conditional on the negation of `Moore57Nonexistence`):** spectral idempotent algebra, conditional `tr(P_g E_{-8}) = -1` for any automorphism with `a_0 = 0, a_1 = 65` (existence open), and Hoffman `400`-coclique rigidity; graph-level automorphism exclusions proved directly from `IsMoore57 G` (neighborhood faithfulness, order-`7` traces, computer-free `C_49` elimination, `343 ∤ |Aut(Γ)|`, order-`3`/`5`/`C_15` pinning, no commuting `C_3 × P_{25}`, and no `C_65`); odd-order `a_1 ≤ 500` and extremal `p = 5` strict equitability; edge-subconstituent bound `α(Γ[R_{uv}]) ≤ 398`; vertex-subconstituent bound `α(Γ₂(v₀)) ≤ 399`; bordered-PSD Terwilliger bound `tr X ≤ 400` for every `IsMoore57 G` (no assumption on `Aut(G)`); edge-disjoint `400`-coclique `48 × 48` `8`-regular subgrid rigidity; induced forest/bipartite/packing bounds; `343`-intersection gap and order-`7` projective-plane boundary rigidity; induced `r`-regular profile / `n_max(56) = 3192` uniqueness / `9`-coloring rigidity; and per-fiber `(28, 28)` half-fiber imprimitivity no-go. Generated and checked by AI systems. -/
+/-! # Palomar Challenge: Structural, Spectral, Imprimitivity, and Automorphism Obstructions for a Moore Graph of Degree 57 Standalone specification of the public definitions and 33 compared theorems for the hypothetical diameter-2 Moore graph of degree `57` (`srg(3250, 57, 0, 1)`): - **21 unconditional theorems (`11` binder-bearing with separate non-vacuity witnesses and `10` closed):** Hoffman–Singleton degree theorem (`d ∈ {2, 3, 7, 57}`), depth-2 matching system extraction, spectral denominator factorizations, Petersen `p = 3, 5` Brauer counterexamples, prime-order pure-`ℤ` Brauer trace–rank theorem, strict `2`-regularity of displacement sets, non-abelian Frobenius `F_{21}, F_{39}, F_{55}, F_{57}` displacement–fixed disjointness, `R_{uv}` 4-class Delsarte Farkas certificate (`3584 / 9`) with dual-eigenmatrix Delsarte LP eigenvalue inequalities `Q a ≥ 0` (linear forms `P_{h, i}/v_i` on candidate inner distributions, not association-scheme Krein parameters `q_{ij}^k ≥ 0`), rational objective-`400` / block-PSD / scalar Delsarte LP eigenvalue checks (`Q a ≥ 0`, not Krein parameters) across both vertex- and edge-rooted branches (without assembling a full feasible rooted moment matrix), `C_15` `E_7 ⪰ 0` spectral cut (`24 → 17`), universal non-perfect wreath-product imprimitivity obstruction, non-perfectness of all groups of order dividing `56`, elimination of all `28` regular block groups dividing `56`, group-free half-fiber imprimitivity no-go, non-regular `S_3` sign ambiguity, exact post-`F_1`-normalization `S_q × S_q` gauge-action stabilizer (`2 * ((q - 2)!)^2`), full pure-kernel verification of all `64` vertex-subconstituent and `125` edge-subconstituent denominator-cleared structure-constant and eigenmatrix identities, the full `0..343` `4`-cell rational PSD scan certifying all `10,320` principal minors, full quadratic-form PSD, and sharp failure for `344 ≤ t ≤ 399`, and the complete `19`-semiprime predicate census over the supplied cyclic (`12` of `15` cases have `0` solutions to `cyclicSemiprimeAdmissible`, `C_15`: `24 → 17`, `C_35`: `1`, `C_55`: `1`) and Frobenius (`F_21: 6, F_39: 1, F_55: 19, F_57: 1`) arithmetic predicates over `{3, 5, 7, 11, 13, 19}` (deriving these predicates from `IsMoore57 G` remains open). - **12 theorems for any degree-57 Moore graph, if one exists (equivalently, conditional on the negation of `Moore57Nonexistence`):** spectral idempotent algebra, conditional `tr(P_g E_{-8}) = -1` for any automorphism with `a_0 = 0, a_1 = 65` (existence open), and Hoffman `400`-coclique rigidity; graph-level automorphism exclusions proved directly from `IsMoore57 G` (neighborhood faithfulness, order-`7` traces, computer-free `C_49` elimination, `343 ∤ |Aut(Γ)|`, order-`3`/`5`/`C_15` pinning, no commuting `C_3 × P_{25}`, and no `C_65`); odd-order `a_1 ≤ 500` and extremal `p = 5` strict equitability; edge-subconstituent bound `α(Γ[R_{uv}]) ≤ 398`; vertex-subconstituent bound `α(Γ₂(v₀)) ≤ 399`; bordered-PSD Terwilliger bound `tr X ≤ 400` for every `IsMoore57 G` (no assumption on `Aut(G)`); edge-disjoint `400`-coclique `48 × 48` `8`-regular subgrid rigidity; induced forest/bipartite/packing bounds; `343`-intersection gap and order-`7` projective-plane boundary rigidity; induced `r`-regular profile / `n_max(56) = 3192` uniqueness / `9`-coloring rigidity; and per-fiber `(28, 28)` half-fiber imprimitivity no-go. Generated and checked by AI systems. -/
 @[expose] public section
 namespace MooreGraph57
 open Finset Matrix SimpleGraph
@@ -435,7 +435,25 @@ def frobeniusSemiprimeAdmissible (p q : ℕ) (px py : ℕ × ℕ × ℕ) : Prop 
     frobeniusSchurMultsOk p q 92625 px.2.2 py.2.2 ∧
     frobeniusSchurMultsOk p q 1729 c7x c7y ∧
     frobeniusSchurMultsOk p q 1520 cm8x cm8y
-/-! ## Section 2: Unconditional Theorems (20) -/
+/-- The Petersen graph on `Fin 10`: the outer 5-cycle `0 - 1 - 2 - 3 - 4 - 0`, the inner
+pentagram `5 - 7 - 9 - 6 - 8 - 5`, and the spokes `i - (i + 5)` for `i < 5`. Row `v` lists the
+three neighbours of `v` in increasing order; `SimpleGraph.fromRel` symmetrizes the relation and
+drops loops. Reducible so that Mathlib's `DecidableRel (SimpleGraph.fromRel r).Adj` instance
+applies to it. -/
+abbrev petersenGraph : SimpleGraph (Fin 10) :=
+  SimpleGraph.fromRel fun v w => w ∈ (match v.val with
+    | 0 => [1, 4, 5]
+    | 1 => [0, 2, 6]
+    | 2 => [1, 3, 7]
+    | 3 => [2, 4, 8]
+    | 4 => [0, 3, 9]
+    | 5 => [0, 7, 8]
+    | 6 => [1, 8, 9]
+    | 7 => [2, 5, 9]
+    | 8 => [3, 5, 6]
+    | 9 => [4, 6, 7]
+    | _ => [] : List (Fin 10))
+/-! ## Section 2: Unconditional Theorems (21) -/
 section HoffmanSingletonSection
 variable {V : Type*} [Fintype V]
 /-- **Hoffman–Singleton Degree Theorem (Hoffman & Singleton, 1960):** Every diameter-2 Moore graph of degree `d ≥ 2` has `d ∈ {2, 3, 7, 57}`. -/
@@ -460,7 +478,7 @@ theorem denom_factorizations :
     750 = 2 * 3 * 5 ^ 3 ∧ 975 = 3 * 5 ^ 2 * 13 ∧ 3250 = 2 * 5 ^ 3 * 13 ∧
       Nat.gcd 750 975 = 75 := by
   sorry
-/-- **Petersen Graph `p = 3, 5` Brauer Trace–Rank Failure Counterexamples:** There exists a degree-3 Moore graph `G` on `Fin 10` (the Petersen graph) admitting automorphisms `g3` of order `3` (on non-`ℤ_3`-integral `E_1`) and `g5` of order `5` (on non-`ℤ_5`-integral `E_{-2}`) both yielding negative spectral trace `-1`. -/
+/-- **Petersen Graph `p = 3, 5` Brauer Trace–Rank Failure Counterexamples:** There exists a degree-3 Moore graph `G` on `Fin 10` (the Petersen graph) admitting automorphisms `g3` of order `3` (on non-`ℤ_3`-integral `E_1`) and `g5` of order `5` (on non-`ℤ_5`-integral `E_{-2}`) both yielding negative spectral trace `-1`. This compared existential statement asserts only existence; the named witness is pinned by `petersenGraph_p3_p5_brauer_counterexamples` below, which states the same facts about the explicit adjacency `petersenGraph`. -/
 theorem exists_petersen_p3_p5_brauer_counterexamples :
     ∃ (G : SimpleGraph (Fin 10)) (hD : DecidableRel G.Adj),
       @IsMooreGraph (Fin 10) _ G hD 3 ∧
@@ -476,6 +494,27 @@ theorem exists_petersen_p3_p5_brauer_counterexamples :
             (5 : ℚ) • @adjQ (Fin 10) G hD + allOnes (Fin 10))
         orderOf g5 = 5 ∧ Em2 * Em2 = Em2 ∧ ¬IsZpIntegralMat 5 Em2 ∧
         a0 g5 = 0 ∧ @a1 (Fin 10) _ G hD g5 = 5 ∧ (permMatrix g5 * Em2).trace = -1) := by
+  sorry
+/-- **Petersen Graph `p = 3, 5` Brauer Trace–Rank Failure Counterexamples (named graph):** the
+Petersen graph `petersenGraph` is a degree-3 Moore graph and admits (1) an automorphism `g3` of
+exact order `3` whose spectral idempotent `E_1` (`E_1^2 = E_1`, not `ℤ_3`-integral) has
+`a_0(g3) = 1`, `a_1(g3) = 0` and `tr(P_{g3} E_1) = -1`, and (2) an automorphism `g5` of exact
+order `5` whose spectral idempotent `E_{-2}` (`E_{-2}^2 = E_{-2}`, not `ℤ_5`-integral) has
+`a_0(g5) = 0`, `a_1(g5) = 5` and `tr(P_{g5} E_{-2}) = -1`. -/
+theorem petersenGraph_p3_p5_brauer_counterexamples :
+    IsMooreGraph petersenGraph 3 ∧
+      (∃ g3 : petersenGraph ≃g petersenGraph,
+        let E1 : Matrix (Fin 10) (Fin 10) ℚ :=
+          (1 / 6 : ℚ) • ((4 : ℚ) • (1 : Matrix (Fin 10) (Fin 10) ℚ) +
+            (2 : ℚ) • adjQ petersenGraph - allOnes (Fin 10))
+        orderOf g3 = 3 ∧ E1 * E1 = E1 ∧ ¬IsZpIntegralMat 3 E1 ∧
+        a0 g3 = 1 ∧ a1 petersenGraph g3 = 0 ∧ (permMatrix g3 * E1).trace = -1) ∧
+      (∃ g5 : petersenGraph ≃g petersenGraph,
+        let Em2 : Matrix (Fin 10) (Fin 10) ℚ :=
+          (1 / 15 : ℚ) • ((5 : ℚ) • (1 : Matrix (Fin 10) (Fin 10) ℚ) -
+            (5 : ℚ) • adjQ petersenGraph + allOnes (Fin 10))
+        orderOf g5 = 5 ∧ Em2 * Em2 = Em2 ∧ ¬IsZpIntegralMat 5 Em2 ∧
+        a0 g5 = 0 ∧ a1 petersenGraph g5 = 5 ∧ (permMatrix g5 * Em2).trace = -1) := by
   sorry
 /-- **Prime-Order Brauer Trace–Rank Theorem (Ishida, 2026):** For any prime `p`, permutation `σ` with `σ ^ p = 1`, and rational idempotent `E` commuting with `σ` such that `D • E = N ∈ M_V(ℤ)` with `¬ p ∣ D`, `tr(P_σ E)` equals the `𝔽_p`-rank of `N` restricted to `Fix(σ)`. -/
 theorem prime_order_brauer_trace_rank {V : Type*} [Fintype V] [DecidableEq V]

@@ -16,3 +16,4 @@ public import MooreGraph57.Extensions
 public import MooreGraph57.TableIdentities
 public import MooreGraph57.FourCell
 public import MooreGraph57.SemiprimeCensus
+public import MooreGraph57.PetersenWitness

@@ -27,8 +27,16 @@ public import Mathlib.LinearAlgebra.Matrix.Symmetric
 public import Mathlib.LinearAlgebra.Matrix.Trace
 public import MooreGraph57.Defs
 
-import Mathlib.Tactic
-
+import Mathlib.Tactic.Abel
+import Mathlib.Tactic.Bound
+import Mathlib.Tactic.Common
+import Mathlib.Tactic.FinCases
+import Mathlib.Tactic.IntervalCases
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Positivity
+import Mathlib.Tactic.Push
+import Mathlib.Tactic.Ring
 /-!
 # Diameter-2 Moore Graphs, Spectral Idempotents, $\mathbb{Z}_p$-Integrality Scope, & Rational PSD Bounds (`MooreGraph57.Basic`)
 

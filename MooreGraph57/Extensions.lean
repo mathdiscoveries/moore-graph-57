@@ -13,8 +13,23 @@ public import MooreGraph57.SubgraphRigidity
 public import MooreGraph57.BrauerAutomorphisms
 public import MooreGraph57.BrauerTraceRank
 
-import Mathlib.Tactic
-
+import Mathlib.Tactic.Bound
+import Mathlib.Tactic.Choose
+import Mathlib.Tactic.Common
+import Mathlib.Tactic.FieldSimp
+import Mathlib.Tactic.FinCases
+import Mathlib.Tactic.GCongr
+import Mathlib.Tactic.Group
+import Mathlib.Tactic.IntervalCases
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Positivity
+import Mathlib.Tactic.Push
+import Mathlib.Tactic.Qify
+import Mathlib.Tactic.Ring
+import Mathlib.Tactic.Tauto
+import Mathlib.Tactic.WLOG
+import Mathlib.Tactic.Zify
 /-!
 # Edge-Subconstituent & Terwilliger Bounds, `C_15` / `C_65` Automorphism Obstructions, Exact Gauge Stabilizer, & Unified Theorem Surface (`MooreGraph57.Extensions`)
 
@@ -1538,10 +1553,10 @@ theorem exists_petersen_p3_p5_brauer_counterexamples :
   · simpa [a1, dispSet] using h3_a1
   · simpa [a1, dispSet] using h5_a1
 
-/-- **Unique `(400^7, 225, 225)` `9`-Coloring Full Rigidity (with `1`-Regularity Exported):**
-In any proper `9`-coloring of `IsMoore57 G` with `7` color classes of size `400`, the remaining
-two color classes `C_{j₁}, C_{j₂}` both have size `225`, have `225` edges between them, and form
-a `1`-regular perfect matching (`225` isolated edges). -/
+/-- **Conditional `(400^7, 225, 225)` `9`-Coloring Rigidity (with `1`-Regularity Exported):**
+In any proper `9`-coloring of `IsMoore57 G` that already has `7` color classes of size `400`, the
+remaining two color classes `C_{j₁}, C_{j₂}` both have size `225`, have `225` edges between them,
+and form a `1`-regular perfect matching (`225` isolated edges). -/
 theorem proper_9_coloring_seven_400_full_rigidity {V : Type*} [Fintype V] [DecidableEq V]
     {G : SimpleGraph V} [DecidableRel G.Adj]
     (hG : IsMoore57 G) (c : V → Fin 9) (hproper : ∀ u v, G.Adj u v → c u ≠ c v)
@@ -2373,9 +2388,12 @@ theorem moore57_coclique_343_rigidity {V : Type*} [Fintype V] [DecidableEq V]
   have hbij := coclique_343_antiflag_bijection hG h1 h2 hc1 hc2 hi
   exact ⟨hX, hY, hW, hprojX, hprojY, hS, hXr, hYr, hWr, hbij⟩
 
-/-- **Induced `r`-Regular Profile, Exact `n_max(56) = 3192` Uniqueness, Bipartite Average Degree `≤ 8`, & `9`-Coloring Rigidity:**
+/-- **Induced `r`-Regular Profile, Exact `n_max(56) = 3192` Uniqueness, Bipartite Average Degree `≤ 8`, & Conditional `9`-Coloring Rigidity:**
 Combines `|H| ≤ nPSD r` (`r ≤ 56`), exact `n_max(56) = 3192` uniquely at `Γ₂(v₀)`, bipartite
-average degree `≤ 8`, `χ(Γ) ≥ 9`, and full `(400^7, 225, 225)` `1`-regular `9`-coloring rigidity. -/
+average degree `≤ 8`, `χ(Γ) ≥ 9`, and `(400^7, 225, 225)` `1`-regular `9`-coloring rigidity for
+any proper `9`-coloring that already has seven color classes of size `400` (forcing the two
+remaining classes to have sizes `225` and `225` with a `1`-regular perfect matching between
+them). -/
 theorem moore57_regular_and_coloring_rigidity {V : Type*} [Fintype V] [DecidableEq V]
     {G : SimpleGraph V} [DecidableRel G.Adj] (hG : IsMoore57 G) :
     (∀ (H : Finset V) (r : ℕ), r ≤ 56 →

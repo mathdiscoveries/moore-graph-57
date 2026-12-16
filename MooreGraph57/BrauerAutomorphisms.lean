@@ -41,8 +41,24 @@ public import MooreGraph57.Defs
 public import MooreGraph57.Basic
 public import MooreGraph57.SubgraphRigidity
 
-import Mathlib.Tactic
-
+import Mathlib.Tactic.Abel
+import Mathlib.Tactic.Choose
+import Mathlib.Tactic.Common
+import Mathlib.Tactic.FieldSimp
+import Mathlib.Tactic.FinCases
+import Mathlib.Tactic.GCongr
+import Mathlib.Tactic.Group
+import Mathlib.Tactic.IntervalCases
+import Mathlib.Tactic.Lift
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Positivity
+import Mathlib.Tactic.Push
+import Mathlib.Tactic.Qify
+import Mathlib.Tactic.Ring
+import Mathlib.Tactic.Tauto
+import Mathlib.Tactic.WLOG
+import Mathlib.Tactic.Zify
 /-!
 # Automorphism Spectral Traces, Prime-Order Brauer Trace–Rank, $p = 5$ Equitability, & $343 \nmid |\operatorname{Aut}(\Gamma)|$ (`MooreGraph57.BrauerAutomorphisms`)
 

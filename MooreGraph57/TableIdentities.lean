@@ -8,7 +8,10 @@ module
 
 public import MooreGraph57.Defs
 
-import Mathlib.Tactic
+import Mathlib.Tactic.Common
+import Mathlib.Tactic.FinCases
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Ring
 import MooreGraph57.TableIdentitiesCore
 
 /-!

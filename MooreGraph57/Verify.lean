@@ -11,11 +11,12 @@ public import MooreGraph57
 /-!
 # Pure-Kernel Axiom & Type Verification for `MooreGraph57`
 
-Checks `#check @...` and `#print axioms ...` on the 265 declarations explicitly listed in
+Checks `#check @...` and `#print axioms ...` on the 271 declarations explicitly listed in
 `MooreGraph57/Verify.lean` across `MooreGraph57.Defs`, `MooreGraph57.Basic`,
 `MooreGraph57.WreathImprimitivity`, `MooreGraph57.SubgraphRigidity`,
 `MooreGraph57.BrauerAutomorphisms`, `MooreGraph57.BrauerTraceRank`, `MooreGraph57.Extensions`,
-`MooreGraph57.TableIdentities`, `MooreGraph57.FourCell`, and `MooreGraph57.SemiprimeCensus`
+`MooreGraph57.TableIdentities`, `MooreGraph57.FourCell`, `MooreGraph57.SemiprimeCensus`, and
+`MooreGraph57.PetersenWitness`
 (additional public helper declarations live in `TableIdentitiesCore` and `SemiprimeCert`).
 -/
 
@@ -564,3 +565,17 @@ Checks `#check @...` and `#print axioms ...` on the 265 declarations explicitly 
 #print axioms MooreGraph57.frobeniusSemiprimeAdmissible
 #check @MooreGraph57.semiprime_19_displacement_census
 #print axioms MooreGraph57.semiprime_19_displacement_census
+
+-- === MooreGraph57.PetersenWitness (6 declarations) ===
+#check @MooreGraph57.petersenGraph
+#print axioms MooreGraph57.petersenGraph
+#check @MooreGraph57.PetersenBrauerFacts
+#print axioms MooreGraph57.PetersenBrauerFacts
+#check @MooreGraph57.petersen_brauerFacts
+#print axioms MooreGraph57.petersen_brauerFacts
+#check @MooreGraph57.petersenGraph_eq_Petersen
+#print axioms MooreGraph57.petersenGraph_eq_Petersen
+#check @MooreGraph57.petersenBrauerFacts_of_eq
+#print axioms MooreGraph57.petersenBrauerFacts_of_eq
+#check @MooreGraph57.petersenGraph_p3_p5_brauer_counterexamples
+#print axioms MooreGraph57.petersenGraph_p3_p5_brauer_counterexamples

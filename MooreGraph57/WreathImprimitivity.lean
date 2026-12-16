@@ -24,8 +24,16 @@ public import Mathlib.GroupTheory.Sylow
 public import MooreGraph57.Defs
 public import MooreGraph57.Basic
 
-import Mathlib.Tactic
-
+import Mathlib.Tactic.Choose
+import Mathlib.Tactic.Common
+import Mathlib.Tactic.FinCases
+import Mathlib.Tactic.Group
+import Mathlib.Tactic.IntervalCases
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Push
+import Mathlib.Tactic.Ring
+import Mathlib.Tactic.Tauto
 /-!
 # Universal Imprimitive Wreath-Product Obstruction & Half-Fiber Imprimitivity No-Go (`MooreGraph57.WreathImprimitivity`)
 
