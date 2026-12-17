@@ -723,11 +723,6 @@
       "statement_sha256": "f07c5fad4596ac42761ab3b84077e7626eb2c2b8183fe4a79fe0e8c54269f328"
     },
     {
-      "name": "MooreGraph57.denom_factorizations",
-      "statement": "750 = 2 * 3 * 5 ^ 3 ∧ 975 = 3 * 5 ^ 2 * 13 ∧ 3250 = 2 * 5 ^ 3 * 13 ∧ Nat.gcd 750 975 = 75",
-      "statement_sha256": "65d8d758b539a36d3e04b064a93e071e8e0bbd9244fb00ff9c4422337504c34d"
-    },
-    {
       "name": "MooreGraph57.dispSet_two_regular",
       "statement": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj] {d : ℕ}, MooreGraph57.IsMooreGraph G d → ∀ (g : G ≃g G) (k : ℕ), (∀ u ∈ MooreGraph57.dispSet G g k, (g ^ (2 * k)) u ≠ u) → ∀ u ∈ MooreGraph57.dispSet G g k, (G.neighborFinset u ∩ MooreGraph57.dispSet G g k).card = 2",
       "statement_sha256": "3ba79684b003b264156c110ec6765a3c574ff7a2b427209ac0ecb4fe6d0c1dd0",

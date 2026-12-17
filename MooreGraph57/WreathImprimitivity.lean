@@ -63,7 +63,7 @@ half-fiber bipartition, and gauge-stabilizer theorems for depth-2 matching syste
      `moore57_no_per_fiber_half_bipartition`: no arbitrary per-fiber `(28, 28)` bipartitions
      across all `57` depth-2 fibers `F_1..F_57` of `Γ` are preserved simultaneously by all
      cross-fiber matchings.
-5. **Sharpness of Block Regularity & Residual Gauge Stabilizer:**
+5. **Non-Regular `S_3` Sign-Ambiguity Witness & Residual Gauge Stabilizer:**
    - Explicit `S_3` witness (`nonregular_S3_sign_ambiguity`) and exact stabilizer cardinality
      `2 * ((q - 2)!)^2` (`gauge_stabilizer_card`).
 -/
@@ -1088,14 +1088,16 @@ theorem moore57_no_per_fiber_half_bipartition {V : Type*} [Fintype V] [Decidable
 
 end Order56Elimination
 
-/-! ## Section 4: Sharpness Witness (`S_3` Dichotomy) & Residual Gauge Stabilizer -/
+/-! ## Section 4: Non-Regular `S_3` Sign-Ambiguity Witness & Residual Gauge Stabilizer -/
 
 section SharpnessAndGauge
 
-/-- **Sharpness of Block Regularity — Non-Regular `S_3` Witness:**
+/-- **Non-Regular `S_3` Sign-Ambiguity Witness:**
 On `Fin 3`, both the odd transposition `(0 1)` (`sign = -1`) and the even 3-cycle `(0 1 2)`
-(`sign = +1`) send `0 ↦ 1`, so block destination does not determine the abelianization coset
-when the block group `H ≤ S_m` is non-regular. -/
+(`sign = +1`) send `0 ↦ 1`, so in the natural action of `S_3` the image of `0` need not
+determine the sign; the regular-quotient projection argument does not automatically extend
+to arbitrary transitive actions (destination determines the abelianization coset iff the
+point stabilizer lies in `[H, H]`). -/
 theorem nonregular_S3_sign_ambiguity :
     ∃ σ₁ σ₂ : Equiv.Perm (Fin 3),
       σ₁ 0 = 1 ∧ σ₂ 0 = 1 ∧

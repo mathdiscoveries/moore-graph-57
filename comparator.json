@@ -4,7 +4,6 @@
   "theorem_names": [
     "MooreGraph57.hoffman_singleton_degree",
     "MooreGraph57.exists_depth2MatchingSystem_of_isMooreGraph",
-    "MooreGraph57.denom_factorizations",
     "MooreGraph57.exists_petersen_p3_p5_brauer_counterexamples",
     "MooreGraph57.petersenGraph_p3_p5_brauer_counterexamples",
     "MooreGraph57.prime_order_brauer_trace_rank",

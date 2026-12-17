@@ -172,7 +172,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 550,
+      "line": 545,
       "kind": "division_operator",
       "declaration": "MooreGraph57.edge_subconstituent_delsarte_farkas",
       "snippet": "1 + a₂ + a₃ = (3584 / 9 : ℚ) -",
@@ -201,7 +201,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 487,
+      "line": 482,
       "kind": "division_operator",
       "declaration": "MooreGraph57.exists_petersen_p3_p5_brauer_counterexamples",
       "snippet": "(1 / 6 : ℚ) • ((4 : ℚ) • (1 : Matrix (Fin 10) (Fin 10) ℚ) +",
@@ -216,7 +216,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 488,
+      "line": 483,
       "kind": "nat_truncating_sub",
       "declaration": "MooreGraph57.exists_petersen_p3_p5_brauer_counterexamples",
       "snippet": "(2 : ℚ) • @adjQ (Fin 10) G hD - allOnes (Fin 10))",
@@ -341,7 +341,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 635,
+      "line": 630,
       "kind": "nat_truncating_sub",
       "declaration": "MooreGraph57.gauge_action_stabilizer_exact",
       "snippet": "2 * ((q - 2).factorial) ^ 2",
@@ -383,7 +383,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 760,
+      "line": 755,
       "kind": "junk_value_api",
       "declaration": "MooreGraph57.moore57_automorphism_order7_49_343",
       "api": "Nat.card",
@@ -412,7 +412,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 757,
+      "line": 752,
       "kind": "nat_truncating_sub",
       "declaration": "MooreGraph57.moore57_automorphism_order7_49_343",
       "snippet": "(permMatrix x * E7 G).trace = (a0 x : ℚ) - 2 ∧",
@@ -423,7 +423,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 792,
+      "line": 787,
       "kind": "junk_value_api",
       "declaration": "MooreGraph57.moore57_c15_c65_automorphism_obstructions",
       "api": "Nat.card",
@@ -438,7 +438,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 608,
+      "line": 603,
       "kind": "division_operator",
       "declaration": "MooreGraph57.moore57_no_wreath_exists_dvd_56",
       "snippet": "(block : Fin 56 → G) (hbal : IsBalancedPartition block (56 / Fintype.card G)) :",
@@ -453,7 +453,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 613,
+      "line": 608,
       "kind": "division_operator",
       "declaration": "MooreGraph57.no_half_fiber_bipartition_exists",
       "snippet": "(B : Finset (Fin q)) (hB : B.card = q / 2) :",
@@ -468,7 +468,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 508,
+      "line": 503,
       "kind": "division_operator",
       "declaration": "MooreGraph57.petersenGraph_p3_p5_brauer_counterexamples",
       "snippet": "(1 / 6 : ℚ) • ((4 : ℚ) • (1 : Matrix (Fin 10) (Fin 10) ℚ) +",
@@ -483,7 +483,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 509,
+      "line": 504,
       "kind": "nat_truncating_sub",
       "declaration": "MooreGraph57.petersenGraph_p3_p5_brauer_counterexamples",
       "snippet": "(2 : ℚ) • adjQ petersenGraph - allOnes (Fin 10))",
@@ -494,7 +494,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 561,
+      "line": 556,
       "kind": "division_operator",
       "declaration": "MooreGraph57.terwilliger_400_primal_barrier_witnesses",
       "snippet": "(0 : ℚ) ≤ (399 / 3192) * (1 - 6 / 55 - 392 / 440) ∧",
@@ -509,7 +509,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 561,
+      "line": 556,
       "kind": "nat_truncating_sub",
       "declaration": "MooreGraph57.terwilliger_400_primal_barrier_witnesses",
       "snippet": "(0 : ℚ) ≤ (399 / 3192) * (1 - 6 / 55 - 392 / 440) ∧",
@@ -525,11 +525,11 @@
     "schema_version": 2,
     "strict": true,
     "kernel_bound": true,
-    "total_claims": 35,
-    "exact_lean_claims": 33,
-    "lean_coverage_pct": 94.3,
+    "total_claims": 34,
+    "exact_lean_claims": 32,
+    "lean_coverage_pct": 94.1,
     "counts_by_fidelity": {
-      "exact": 33,
+      "exact": 32,
       "weaker": 0,
       "different": 0,
       "unformalized": 2
@@ -540,20 +540,20 @@
         "claim_id": "E1",
         "fidelity": "unformalized",
         "outside_lean_class": "external_literature_not_in_mathlib",
-        "outside_lean_barrier": "Unformalized in this package. For general prime powers p^k with k ≥ 2 and general p-groups P, the Broué, Bouc and Thévenaz theory needs Krull–Schmidt decomposition for p-permutation ℤ_p P-lattices and the Brauer quotients M(P). The package records these developments as absent from Mathlib v4.35.0. C05 formalizes the prime-order trace–rank result."
+        "outside_lean_barrier": "Broué (1985) supplies the Brauer quotient M(P) theory for the general non-cyclic p-group case. The missing lattice argument needs Krull–Schmidt decomposition for p-permutation ℤ_p P-lattices and the corresponding quotient construction."
       },
       {
         "claim_id": "E2",
         "fidelity": "unformalized",
         "outside_lean_class": "external_literature_not_in_mathlib",
-        "outside_lean_barrier": "Unformalized in this package. Identifying the incidence plane (X, Y) at intersection 343 with PG(2, 7) requires classical uniqueness of finite projective planes of order 7 (Pierce 1953 and Hall 1953–1954). The package records this classification as absent from Mathlib v4.35.0. C31 formalizes the incidence axioms, Q_{343} equitability and the bijection with 2793 anti-flags."
+        "outside_lean_barrier": "Pierce (1953) and Hall (1953–1954) supply the order-seven uniqueness classification needed to identify the plane at intersection 343 with PG(2, 7). C31 supplies incidence axioms without that classification."
       }
     ],
     "nonvacuity_counts": {
       "witnessed": 10,
       "conditional-on-open-problem": 12,
       "unbound": 0,
-      "inapplicable": 11
+      "inapplicable": 10
     },
     "conditional_claims": [
       {
@@ -661,7 +661,7 @@
   "spec_file": "Challenge.lean",
   "sanity_file": "MooreGraph57/Sanity.lean",
   "source_files": 16,
-  "sources_sha256": "d405567b1282157acb20b42ba35c974be9097dacc02b421f462000869c9abc79",
+  "sources_sha256": "7ef9bc09360e1a39c98c5a56e56a1ab9ad8dbe89a3b75364ae9703acf62ebc07",
   "per_file_sha256": {
     "MooreGraph57.lean": "e80f31d30862e91855eaca48c8587c90f32376394fd66c3147731d165902abba",
     "MooreGraph57/Basic.lean": "915af0a6d11db2e13610e09e4a4d0abe2db8fe36df4186102ded01775a07629c",
@@ -671,14 +671,14 @@
     "MooreGraph57/Extensions.lean": "528b7e7a921e3b76545b6673fe77f9bb2104074a2f32164d0b9f30346208139d",
     "MooreGraph57/FourCell.lean": "2794a87adfeb5381448a26416368bc6fb3d8f11b57cc7663ad50f7ca309fbbb0",
     "MooreGraph57/PetersenWitness.lean": "ad01f8913d345dd87524bfc345daa2604cc2c4752558aa687aa2efb410d2ce17",
-    "MooreGraph57/Sanity.lean": "08ce7f0fb43235ab4089b9d133eb7344f61ea0b6f42df5f5a0aea5a5621757bb",
+    "MooreGraph57/Sanity.lean": "d523ec19362e6b2ecd46a38f87f8d0d34af30e6e3f6626e6055ad7f897223b95",
     "MooreGraph57/SemiprimeCensus.lean": "a48baff9fbee69588fd01d20fd9a7d16d3199341e21285b265d9e30eb218673c",
     "MooreGraph57/SemiprimeCert.lean": "b2700dbfa04b8c578a88f8fc07dbe81b6be5f286902545174db81d4870551b47",
     "MooreGraph57/SubgraphRigidity.lean": "634e2bed874dc12cf84e9413321299ad9e89478b0f8bd7022eea72a8b37bd85d",
     "MooreGraph57/TableIdentities.lean": "e7d3ad2f71455c29dc64897dfc163ce41649a7b2995e237e9d45848f0ebff895",
     "MooreGraph57/TableIdentitiesCore.lean": "4cfffb000433e46a782ceb699d7031de572b5be25222f27d087e854dc94811f9",
     "MooreGraph57/Verify.lean": "a852e88af4a9e34937692bbb1a377bcb87547c7b7d5df655736d7a4e87e4723a",
-    "MooreGraph57/WreathImprimitivity.lean": "1eb9609a3001fcb9744ea67466cefcbb8374cc19fc22045d916fcd09b242c5ca"
+    "MooreGraph57/WreathImprimitivity.lean": "9601aaf96d3d93906d4e7a72626bf9eaacae087cef217abc8b185f26742c0f4d"
   },
   "inputs_sha256": {
     "MooreGraph57/Verify.lean": "a852e88af4a9e34937692bbb1a377bcb87547c7b7d5df655736d7a4e87e4723a",
@@ -695,7 +695,7 @@
     "MooreGraph57/SubgraphRigidity.lean": "634e2bed874dc12cf84e9413321299ad9e89478b0f8bd7022eea72a8b37bd85d",
     "MooreGraph57/TableIdentities.lean": "e7d3ad2f71455c29dc64897dfc163ce41649a7b2995e237e9d45848f0ebff895",
     "MooreGraph57/TableIdentitiesCore.lean": "4cfffb000433e46a782ceb699d7031de572b5be25222f27d087e854dc94811f9",
-    "MooreGraph57/WreathImprimitivity.lean": "1eb9609a3001fcb9744ea67466cefcbb8374cc19fc22045d916fcd09b242c5ca",
+    "MooreGraph57/WreathImprimitivity.lean": "9601aaf96d3d93906d4e7a72626bf9eaacae087cef217abc8b185f26742c0f4d",
     "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
     "lake-manifest.json": "18ae600641d9ba1a92f4359baef1193cb41db8d2d89b78d17f91cb449ef46eab"
   },
@@ -2832,8 +2832,8 @@
       "MooreGraph57.trace_mul_idemp_eq_trace_restrict._proof_1 (MooreGraph57.BrauerAutomorphisms)"
     ],
     "custom_definition_count": 8,
-    "spec_comparator_checked": 83,
-    "spec_comparator_theorems_checked": 33,
+    "spec_comparator_checked": 82,
+    "spec_comparator_theorems_checked": 32,
     "spec_comparator_definitions_checked": 50,
     "spec_mismatches": []
   },
@@ -2844,7 +2844,6 @@
     "statements": {
       "MooreGraph57.hoffman_singleton_degree": "∀ {V : Type u_1} [inst : Fintype V] {H : SimpleGraph V} [inst_1 : DecidableRel H.Adj] {d : ℕ}, MooreGraph57.IsMooreGraph H d → 2 ≤ d → d = 2 ∨ d = 3 ∨ d = 7 ∨ d = 57",
       "MooreGraph57.exists_depth2MatchingSystem_of_isMooreGraph": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj] {k : ℕ}, MooreGraph57.IsMooreGraph G k → ∀ (v₀ v₁ : V), G.Adj v₀ v₁ → ∃ (eQ : Fin (k - 1) ≃ ↥((G.neighborFinset v₀).erase v₁)) (eF1 : Fin (k - 1) ≃ ↥((G.neighborFinset v₁).erase v₀)) (coord : Fin (k - 1) → Fin (k - 1) → V) (M : MooreGraph57.Depth2MatchingSystem (k - 1)), (∀ (x a : Fin (k - 1)), G.Adj (↑(eQ x)) (coord x a) ∧ G.Adj (coord x a) ↑(eF1 a)) ∧ ∀ (x y : Fin (k - 1)), x ≠ y → ∀ (a b : Fin (k - 1)), G.Adj (coord x a) (coord y b) ↔ (M.P x y) a = b",
-      "MooreGraph57.denom_factorizations": "750 = 2 * 3 * 5 ^ 3 ∧ 975 = 3 * 5 ^ 2 * 13 ∧ 3250 = 2 * 5 ^ 3 * 13 ∧ Nat.gcd 750 975 = 75",
       "MooreGraph57.exists_petersen_p3_p5_brauer_counterexamples": "∃ (G : SimpleGraph (Fin 10)) (hD : DecidableRel G.Adj),\n  MooreGraph57.IsMooreGraph G 3 ∧\n    (∃ (g3 : G ≃g G),\n        have E1 := (1 / 6) • (4 • 1 + 2 • MooreGraph57.adjQ G - MooreGraph57.allOnes (Fin 10));\n        orderOf g3 = 3 ∧ E1 * E1 = E1 ∧ ¬MooreGraph57.IsZpIntegralMat 3 E1 ∧ MooreGraph57.a0 g3 = 1 ∧ MooreGraph57.a1 G g3 = 0 ∧ (MooreGraph57.permMatrix g3 * E1).trace = -1) ∧\n      ∃ (g5 : G ≃g G),\n        have Em2 := (1 / 15) • (5 • 1 - 5 • MooreGraph57.adjQ G + MooreGraph57.allOnes (Fin 10));\n        orderOf g5 = 5 ∧ Em2 * Em2 = Em2 ∧ ¬MooreGraph57.IsZpIntegralMat 5 Em2 ∧ MooreGraph57.a0 g5 = 0 ∧ MooreGraph57.a1 G g5 = 5 ∧ (MooreGraph57.permMatrix g5 * Em2).trace = -1",
       "MooreGraph57.petersenGraph_p3_p5_brauer_counterexamples": "MooreGraph57.IsMooreGraph MooreGraph57.petersenGraph 3 ∧\n  (∃ (g3 : MooreGraph57.petersenGraph ≃g MooreGraph57.petersenGraph),\n      have E1 := (1 / 6) • (4 • 1 + 2 • MooreGraph57.adjQ MooreGraph57.petersenGraph - MooreGraph57.allOnes (Fin 10));\n      orderOf g3 = 3 ∧ E1 * E1 = E1 ∧ ¬MooreGraph57.IsZpIntegralMat 3 E1 ∧ MooreGraph57.a0 g3 = 1 ∧ MooreGraph57.a1 MooreGraph57.petersenGraph g3 = 0 ∧ (MooreGraph57.permMatrix g3 * E1).trace = -1) ∧\n    ∃ (g5 : MooreGraph57.petersenGraph ≃g MooreGraph57.petersenGraph),\n      have Em2 := (1 / 15) • (5 • 1 - 5 • MooreGraph57.adjQ MooreGraph57.petersenGraph + MooreGraph57.allOnes (Fin 10));\n      orderOf g5 = 5 ∧ Em2 * Em2 = Em2 ∧ ¬MooreGraph57.IsZpIntegralMat 5 Em2 ∧ MooreGraph57.a0 g5 = 0 ∧ MooreGraph57.a1 MooreGraph57.petersenGraph g5 = 5 ∧ (MooreGraph57.permMatrix g5 * Em2).trace = -1",
       "MooreGraph57.prime_order_brauer_trace_rank": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (σ : Equiv.Perm V) {p : ℕ} [hp : Fact (Nat.Prime p)], σ ^ p = 1 → ∀ (E : Matrix V V ℚ), E * E = E → (∀ (u v : V), E (σ u) (σ v) = E u v) → ∀ (D : ℕ), 0 < D → ¬p ∣ D → ∀ (N : Matrix V V ℤ), (∀ (u v : V), ↑D * E u v = ↑(N u v)) → (MooreGraph57.permMat σ * E).trace = ↑(Matrix.of fun (u v : { x : V // σ x = x }) => ↑(N ↑u ↑v)).rank",
@@ -2879,7 +2878,6 @@
     "statement_sha256": {
       "MooreGraph57.hoffman_singleton_degree": "3c0cbaad7d0f9ecc4fe81e6def13ca527fb9e8794450d7295c6a2945816e9d28",
       "MooreGraph57.exists_depth2MatchingSystem_of_isMooreGraph": "e1e2616dc0836235074e025119b5ce5d33e779aec90c04b08b987a632139c65a",
-      "MooreGraph57.denom_factorizations": "65d8d758b539a36d3e04b064a93e071e8e0bbd9244fb00ff9c4422337504c34d",
       "MooreGraph57.exists_petersen_p3_p5_brauer_counterexamples": "e7bb9a19bdb14f166193710bcb64f5f05ae73081501ff3d8e42405248f063dbc",
       "MooreGraph57.petersenGraph_p3_p5_brauer_counterexamples": "5220b86b5037ccc6fd0ea1d5ef198c5c15e1751378e7c279b156d020eff9e28b",
       "MooreGraph57.prime_order_brauer_trace_rank": "b8b614ebcee5e42d76d5189f1e246075995cc91eaac17f3a5570dd8d11938558",
@@ -2914,7 +2912,6 @@
     "binders": {
       "MooreGraph57.hoffman_singleton_degree": 7,
       "MooreGraph57.exists_depth2MatchingSystem_of_isMooreGraph": 10,
-      "MooreGraph57.denom_factorizations": 0,
       "MooreGraph57.exists_petersen_p3_p5_brauer_counterexamples": 0,
       "MooreGraph57.petersenGraph_p3_p5_brauer_counterexamples": 0,
       "MooreGraph57.prime_order_brauer_trace_rank": 15,
@@ -2949,7 +2946,6 @@
     "witness_coverage": {
       "MooreGraph57.hoffman_singleton_degree": "required",
       "MooreGraph57.exists_depth2MatchingSystem_of_isMooreGraph": "required",
-      "MooreGraph57.denom_factorizations": "inapplicable",
       "MooreGraph57.exists_petersen_p3_p5_brauer_counterexamples": "inapplicable",
       "MooreGraph57.petersenGraph_p3_p5_brauer_counterexamples": "inapplicable",
       "MooreGraph57.prime_order_brauer_trace_rank": "required",
@@ -2984,7 +2980,6 @@
     "nonvacuity": {
       "MooreGraph57.hoffman_singleton_degree": "∃ (V : Type u_1) (inst : Fintype V) (H : SimpleGraph V) (inst_1 : DecidableRel H.Adj) (d : ℕ) (_ : MooreGraph57.IsMooreGraph H d) (_ : 2 ≤ d), True",
       "MooreGraph57.exists_depth2MatchingSystem_of_isMooreGraph": "∃ (V : Type u_1) (inst : Fintype V) (inst_1 : DecidableEq V) (G : SimpleGraph V) (inst_2 : DecidableRel G.Adj) (k : ℕ) (_ : MooreGraph57.IsMooreGraph G k) (v₀ : V) (v₁ : V) (_ : G.Adj v₀ v₁), True",
-      "MooreGraph57.denom_factorizations": "True",
       "MooreGraph57.exists_petersen_p3_p5_brauer_counterexamples": "True",
       "MooreGraph57.petersenGraph_p3_p5_brauer_counterexamples": "True",
       "MooreGraph57.prime_order_brauer_trace_rank": "∃ (V : Type u_1) (inst : Fintype V) (inst_1 : DecidableEq V) (σ : Equiv.Perm V) (p : ℕ) (_ : Fact (Nat.Prime p)) (_ : σ ^ p = 1) (E : Matrix V V ℚ) (_ : E * E = E) (_ : ∀ (u v : V), E (σ u) (σ v) = E u v) (D : ℕ) (_ : 0 < D) (_ : ¬p ∣ D) (N : Matrix V V ℤ) (_ : ∀ (u v : V), ↑D * E u v = ↑(N u v)), True",
@@ -3020,7 +3015,6 @@
       "MooreGraph57.c15_e7_cut_24_to_17": [],
       "MooreGraph57.coclique_edge_subconstituent_le_398": [],
       "MooreGraph57.coclique_secondNeighborhood_le_399": [],
-      "MooreGraph57.denom_factorizations": [],
       "MooreGraph57.dispSet_two_regular": [
         "MooreGraph57.Sanity.nonvac_dispSet_two_regular"
       ],
