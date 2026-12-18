@@ -453,7 +453,7 @@ abbrev petersenGraph : SimpleGraph (Fin 10) :=
     | 8 => [3, 5, 6]
     | 9 => [4, 6, 7]
     | _ => [] : List (Fin 10))
-/-! ## Section 2: Unconditional Theorems (21) -/
+/-! ## Section 2: Unconditional Theorems (20) -/
 section HoffmanSingletonSection
 variable {V : Type*} [Fintype V]
 /-- **Hoffman–Singleton Degree Theorem (Hoffman & Singleton, 1960):** Every diameter-2 Moore graph of degree `d ≥ 2` has `d ∈ {2, 3, 7, 57}`. -/

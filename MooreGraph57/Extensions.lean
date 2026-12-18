@@ -2235,7 +2235,7 @@ theorem moore57_spectral_and_hoffman_rigidity {V : Type*} [Fintype V] [Decidable
 /-- **Neighborhood Faithfulness & Order-`7` / `49` / `343` Automorphism Obstructions on `IsMoore57 G`:**
 Combines neighborhood faithfulness, order-`7` star-fixing & Brauer spectral traces,
 computer-free elimination of order-`49` automorphisms (`C_49`), reduction of order-`49`
-subgroups to `|Fix(E)| = 2`, and elimination of `343 = 7^3 ∤ |Aut(G)|` for every `IsMoore57 G`
+subgroups to `|Fix(E)| = 2`, and proof that `343 = 7^3 ∤ |Aut(G)|` for every `IsMoore57 G`
 (no assumption on `Aut(G)`). -/
 theorem moore57_automorphism_order7_49_343 {V : Type*} [Fintype V] [DecidableEq V]
     {G : SimpleGraph V} [DecidableRel G.Adj] (hG : IsMoore57 G) :

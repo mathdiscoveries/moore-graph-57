@@ -12,9 +12,9 @@
     },
     {
       "path": "Challenge.lean",
-      "source_sha256": "0b4c50e42abdbbaa444e7f68b20364039daa77aa6c783bf6702294addcca8ff8",
+      "source_sha256": "e2f9d90fe203b0b7804ffebd8367564876d03b1ae7e39f16b239ef2a3708d193",
       "source_lines": 908,
-      "reader_sha256": "0b4c50e42abdbbaa444e7f68b20364039daa77aa6c783bf6702294addcca8ff8",
+      "reader_sha256": "e2f9d90fe203b0b7804ffebd8367564876d03b1ae7e39f16b239ef2a3708d193",
       "reader_lines": 908,
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
       "dossier_sha256": "9af929c442aff92c1fd690779c84340fcd7e73eef0a4193871907ee101ee624f",
@@ -680,18 +680,225 @@
       ]
     },
     {
+      "path": "MooreGraph57/Extensions.lean",
+      "source_sha256": "de82bff37eff2f80a6b9c4e1d06896df06fb42d1ce3f0dcfdc3a9a09ddd8460a",
+      "source_lines": 2428,
+      "reader_sha256": "de82bff37eff2f80a6b9c4e1d06896df06fb42d1ce3f0dcfdc3a9a09ddd8460a",
+      "reader_lines": 2428,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "528b7e7a921e3b76545b6673fe77f9bb2104074a2f32164d0b9f30346208139d",
+      "dossier_code_sha256": "356abe5b7d20a37dacc339d1eb5b5c190e4b4738c8c8ce80b0ef857964d25107",
+      "dossier_doc_slots": [
+        [
+          24,
+          false,
+          "mod_doc"
+        ],
+        [
+          27,
+          false,
+          "mod_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          94,
+          false,
+          "decl_doc"
+        ],
+        [
+          165,
+          false,
+          "decl_doc"
+        ],
+        [
+          174,
+          false,
+          "decl_doc"
+        ],
+        [
+          183,
+          false,
+          "decl_doc"
+        ],
+        [
+          191,
+          false,
+          "decl_doc"
+        ],
+        [
+          198,
+          false,
+          "decl_doc"
+        ],
+        [
+          257,
+          false,
+          "decl_doc"
+        ],
+        [
+          295,
+          false,
+          "decl_doc"
+        ],
+        [
+          434,
+          false,
+          "mod_doc"
+        ],
+        [
+          469,
+          false,
+          "decl_doc"
+        ],
+        [
+          539,
+          false,
+          "decl_doc"
+        ],
+        [
+          575,
+          false,
+          "decl_doc"
+        ],
+        [
+          620,
+          false,
+          "decl_doc"
+        ],
+        [
+          701,
+          false,
+          "decl_doc"
+        ],
+        [
+          721,
+          false,
+          "decl_doc"
+        ],
+        [
+          941,
+          false,
+          "decl_doc"
+        ],
+        [
+          1044,
+          false,
+          "decl_doc"
+        ],
+        [
+          1208,
+          false,
+          "decl_doc"
+        ],
+        [
+          1271,
+          false,
+          "mod_doc"
+        ],
+        [
+          1299,
+          false,
+          "decl_doc"
+        ],
+        [
+          1378,
+          false,
+          "decl_doc"
+        ],
+        [
+          1699,
+          false,
+          "decl_doc"
+        ],
+        [
+          1934,
+          false,
+          "mod_doc"
+        ],
+        [
+          1935,
+          false,
+          "decl_doc"
+        ],
+        [
+          1945,
+          false,
+          "decl_doc"
+        ],
+        [
+          1952,
+          false,
+          "decl_doc"
+        ],
+        [
+          1958,
+          false,
+          "decl_doc"
+        ],
+        [
+          1964,
+          false,
+          "decl_doc"
+        ],
+        [
+          1976,
+          false,
+          "decl_doc"
+        ],
+        [
+          2001,
+          false,
+          "decl_doc"
+        ],
+        [
+          2025,
+          false,
+          "decl_doc"
+        ],
+        [
+          2042,
+          false,
+          "decl_doc"
+        ],
+        [
+          2060,
+          false,
+          "decl_doc"
+        ],
+        [
+          2078,
+          false,
+          "decl_doc"
+        ],
+        [
+          2098,
+          false,
+          "decl_doc"
+        ],
+        [
+          2127,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
       "path": "MooreGraph57/fidelity.json",
       "source_sha256": "7595569c5b7d8574b4f45269db6cb4d9e552e227ed2ff80387211c31f03da690",
       "source_lines": 766,
-      "reader_sha256": "86fbba3f186209fbf103643bcf18809f8ddc2f7b5da2bc83de03ef2dab12ae20",
-      "reader_lines": 698,
-      "summary": "standalone reader metadata export"
+      "reader_sha256": "e297380412ce92227cf32e4c42c0b76384b15c422ac22778be6f846366e23b6a",
+      "reader_lines": 699,
+      "summary": "standalone reader metadata export; shipped source digests recomputed"
     },
     {
       "path": "MooreGraph57/receipt.json",
-      "source_sha256": "483c920d2680a977f4aa80a0bc679556d313105b6596b4d932c776bba0bfbb74",
+      "source_sha256": "f477272884e266a58374f00be9ac9de4e0ea5f8296ccc870815334daa71d1b7f",
       "source_lines": 5687,
-      "reader_sha256": "0c1716abebae7f3a5c7b4ed7f76ff4fe528fccd7d3f7203cc1ac3ef08ea346db",
+      "reader_sha256": "8ac81193012eca6f901be8380509a1f0a0ab20dd7435d10178b30a505a377673",
       "reader_lines": 5219,
       "summary": "standalone reader metadata export"
     },

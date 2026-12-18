@@ -3,7 +3,7 @@
   "discipline": "pure-math",
   "target": "MooreGraph57",
   "spec_module": "Challenge",
-  "sources_sha256": "7ef9bc09360e1a39c98c5a56e56a1ab9ad8dbe89a3b75364ae9703acf62ebc07",
+  "sources_sha256": "4d875a59dbc00a803d135a11a46e6facd75f5858be8db0d9a8b38a5c7d1dc5b5",
   "verdict": "PASS",
   "blocking_reds": 0,
   "claims": [
@@ -694,5 +694,6 @@
       "status": "safe",
       "justification": "The vector entries and scalar coefficients are rational. Differences such as z₀−8z₁ and the negative terms of the normalized eigenmatrix rows retain their signs before squaring or comparison."
     }
-  ]
+  ],
+  "shipped_source_files": 16
 }
