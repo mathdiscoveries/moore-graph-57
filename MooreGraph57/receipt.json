@@ -540,13 +540,13 @@
         "claim_id": "E1",
         "fidelity": "unformalized",
         "outside_lean_class": "external_literature_not_in_mathlib",
-        "outside_lean_barrier": "Broué (1985) supplies the Brauer quotient M(P) theory for the general non-cyclic p-group case. The missing lattice argument needs Krull–Schmidt decomposition for p-permutation ℤ_p P-lattices and the corresponding quotient construction."
+        "outside_lean_barrier": "The general non-cyclic p-group theorem needs Krull–Schmidt decomposition of p-permutation ℤ_p P-lattices and Brauer quotients M(P). C05 proves only the prime-order scalar identity."
       },
       {
         "claim_id": "E2",
         "fidelity": "unformalized",
         "outside_lean_class": "external_literature_not_in_mathlib",
-        "outside_lean_barrier": "Pierce (1953) and Hall (1953–1954) supply the order-seven uniqueness classification needed to identify the plane at intersection 343 with PG(2, 7). C31 supplies incidence axioms without that classification."
+        "outside_lean_barrier": "Identifying the plane in C31 with PG(2, 7) requires the Pierce–Hall order-seven classification. The incidence and anti-flag statements supply no such isomorphism."
       }
     ],
     "nonvacuity_counts": {
