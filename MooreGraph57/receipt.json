@@ -540,13 +540,13 @@
         "claim_id": "E1",
         "fidelity": "unformalized",
         "outside_lean_class": "external_literature_not_in_mathlib",
-        "outside_lean_barrier": "The general non-cyclic p-group theorem needs Krull–Schmidt decomposition of p-permutation ℤ_p P-lattices and Brauer quotients M(P). C05 proves only the prime-order scalar identity."
+        "outside_lean_barrier": "rests on Krull–Schmidt decomposition of `p`-permutation `ℤ_p P`-lattices and Brauer quotients `M(P)` (Broué 1985) not yet in Mathlib `v4.35.0`. Note that the prime-order `p` trace–rank identity IS proved unconditionally in pure-`ℤ` Lean 4 (`prime_order_brauer_trace_rank`), and the cyclic prime-power `σ^{p^k} = 1` scalar trace–rank extension admits an elementary modular Hensel-lifting proof via `E|_{Fix(σ)}^{p^n} mod p^{n+1}` without Krull–Schmidt and is simply outside the current scope of `prime_order_brauer_trace_rank` (not an irreducible literature barrier)."
       },
       {
         "claim_id": "E2",
         "fidelity": "unformalized",
         "outside_lean_class": "external_literature_not_in_mathlib",
-        "outside_lean_barrier": "Identifying the plane in C31 with PG(2, 7) requires the Pierce–Hall order-seven classification. The incidence and anti-flag statements supply no such isomorphism."
+        "outside_lean_barrier": "rests on classical uniqueness of order-7 projective planes (Pierce 1953; Hall 1953–1954), not yet in Mathlib `v4.35.0` (all combinatorial incidence axioms, `Q_{343}` equitability, and the `2793` anti-flag bijection are proved in Lean 4 via `moore57_coclique_343_rigidity`)."
       }
     ],
     "nonvacuity_counts": {
