@@ -1,0 +1,655 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "hs_degree_list",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "moore57_counts",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "spectral_trace_sum",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "spectral_adj_trace",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "denom_factorizations",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c15_cut_counts",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "subconstituent_counts",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delsarte_farkas_opt",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "gamma2_hoffman_opt",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "global_hoffman_opt",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delsarte_primal_krein",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "terwilliger_edge_krein",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "coclique_343_counts",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "npsd_values",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "nine_coloring_counts",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "div56_group_total",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "gauge_stab_small",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "vertex_scheme_identities",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "edge_scheme_identities",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "scheme_identity_counts",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "four_cell_psd_scan",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "semiprime_19_census",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lean_split",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "antiflag_card": {
+      "auxiliary": false,
+      "key": "antiflag_card",
+      "note": "Anti-flag remainder size |W| at intersection 343",
+      "ratio": null,
+      "raw": "2793",
+      "tex": "2793",
+      "word": "two thousand seven hundred ninety-three"
+    },
+    "bip_bound": {
+      "auxiliary": false,
+      "key": "bip_bound",
+      "note": "Upper bound on induced bipartite order",
+      "ratio": null,
+      "raw": "800",
+      "tex": "800",
+      "word": "eight hundred"
+    },
+    "bip_edges_799": {
+      "auxiliary": false,
+      "key": "bip_edges_799",
+      "note": "Exact edge count at bipartite order 799",
+      "ratio": null,
+      "raw": "3192",
+      "tex": "3192",
+      "word": "three thousand one hundred ninety-two"
+    },
+    "bip_edges_800": {
+      "auxiliary": false,
+      "key": "bip_edges_800",
+      "note": "Exact edge count at bipartite order 800",
+      "ratio": null,
+      "raw": "3200",
+      "tex": "3200",
+      "word": "three thousand two hundred"
+    },
+    "c15_e7_elim": {
+      "auxiliary": false,
+      "key": "c15_e7_elim",
+      "note": "C_15 pairs cut by a_1(15) <= 500",
+      "ratio": null,
+      "raw": "7",
+      "tex": "7",
+      "word": "seven"
+    },
+    "c15_e7_surv": {
+      "auxiliary": false,
+      "key": "c15_e7_surv",
+      "note": "Surviving C_15 pairs after E_7 cut",
+      "ratio": null,
+      "raw": "17",
+      "tex": "17",
+      "word": "seventeen"
+    },
+    "c15_schur_total": {
+      "auxiliary": false,
+      "key": "c15_schur_total",
+      "note": "Total C_15 Schur-admissible pairs",
+      "ratio": null,
+      "raw": "24",
+      "tex": "24",
+      "word": "twenty-four"
+    },
+    "col9_rem_class": {
+      "auxiliary": false,
+      "key": "col9_rem_class",
+      "note": "Size of each residual color class in 9-coloring",
+      "ratio": null,
+      "raw": "225",
+      "tex": "225",
+      "word": "two hundred twenty-five"
+    },
+    "delsarte_den": {
+      "auxiliary": false,
+      "key": "delsarte_den",
+      "note": "Denominator of 4-class Delsarte LP optimum",
+      "ratio": null,
+      "raw": "9",
+      "tex": "9",
+      "word": "nine"
+    },
+    "delsarte_num": {
+      "auxiliary": false,
+      "key": "delsarte_num",
+      "note": "Numerator of 4-class Delsarte LP optimum",
+      "ratio": null,
+      "raw": "3584",
+      "tex": "3584",
+      "word": "three thousand five hundred eighty-four"
+    },
+    "denom_7": {
+      "auxiliary": false,
+      "key": "denom_7",
+      "note": "Denominator of E_7",
+      "ratio": null,
+      "raw": "750",
+      "tex": "750",
+      "word": "seven hundred fifty"
+    },
+    "denom_gcd": {
+      "auxiliary": false,
+      "key": "denom_gcd",
+      "note": "gcd(denom_7, denom_m8)",
+      "ratio": null,
+      "raw": "75",
+      "tex": "75",
+      "word": "seventy-five"
+    },
+    "denom_m8": {
+      "auxiliary": false,
+      "key": "denom_m8",
+      "note": "Denominator of E_{-8}",
+      "ratio": null,
+      "raw": "975",
+      "tex": "975",
+      "word": "nine hundred seventy-five"
+    },
+    "div56_groups": {
+      "auxiliary": false,
+      "key": "div56_groups",
+      "note": "Total non-isomorphic finite groups of order dividing 56 (m >= 2)",
+      "ratio": null,
+      "raw": "28",
+      "tex": "28",
+      "word": "twenty-eight"
+    },
+    "fiber_size": {
+      "auxiliary": false,
+      "key": "fiber_size",
+      "note": "Depth-2 fiber size q = d - 1",
+      "ratio": null,
+      "raw": "56",
+      "tex": "56",
+      "word": "fifty-six"
+    },
+    "forest_bound": {
+      "auxiliary": false,
+      "key": "forest_bound",
+      "note": "Upper bound on induced forest order",
+      "ratio": null,
+      "raw": "499",
+      "tex": "499",
+      "word": "four hundred ninety-nine"
+    },
+    "four_cell_fail_hi": {
+      "auxiliary": false,
+      "key": "four_cell_fail_hi",
+      "note": "Last integer intersection size below 400 where 4-cell PSD fails",
+      "ratio": null,
+      "raw": "399",
+      "tex": "399",
+      "word": "three hundred ninety-nine"
+    },
+    "four_cell_fail_lo": {
+      "auxiliary": false,
+      "key": "four_cell_fail_lo",
+      "note": "First integer intersection size where 4-cell PSD fails",
+      "ratio": null,
+      "raw": "344",
+      "tex": "344",
+      "word": "three hundred forty-four"
+    },
+    "four_cell_minors": {
+      "auxiliary": false,
+      "key": "four_cell_minors",
+      "note": "Total nonempty principal minors certified on 0..343 (344 x 2 x 15)",
+      "ratio": null,
+      "raw": "10320",
+      "tex": "10{,}320",
+      "word": "ten thousand three hundred twenty"
+    },
+    "gamma2_card": {
+      "auxiliary": false,
+      "key": "gamma2_card",
+      "note": "Second neighborhood cardinality |Gamma_2(v_0)|",
+      "ratio": null,
+      "raw": "3192",
+      "tex": "3192",
+      "word": "three thousand one hundred ninety-two"
+    },
+    "gamma2_coclique": {
+      "auxiliary": false,
+      "key": "gamma2_coclique",
+      "note": "Coclique bound on Gamma_2(v_0)",
+      "ratio": null,
+      "raw": "399",
+      "tex": "399",
+      "word": "three hundred ninety-nine"
+    },
+    "half_fiber": {
+      "auxiliary": false,
+      "key": "half_fiber",
+      "note": "Half-fiber size q / 2",
+      "ratio": null,
+      "raw": "28",
+      "tex": "28",
+      "word": "twenty-eight"
+    },
+    "hoffman_bound": {
+      "auxiliary": false,
+      "key": "hoffman_bound",
+      "note": "Global Hoffman coclique bound",
+      "ratio": null,
+      "raw": "400",
+      "tex": "400",
+      "word": "four hundred"
+    },
+    "inter_343": {
+      "auxiliary": false,
+      "key": "inter_343",
+      "note": "Upper bound on intersection of distinct 400-cocliques",
+      "ratio": null,
+      "raw": "343",
+      "tex": "343",
+      "word": "three hundred forty-three"
+    },
+    "kdisj_2": {
+      "auxiliary": false,
+      "key": "kdisj_2",
+      "note": "Second/third Delsarte eigenvalue form on edge-disjoint branch (369, 7, 7)",
+      "ratio": null,
+      "raw": "64/55",
+      "tex": "\\frac{64}{55}",
+      "word": null
+    },
+    "kdisj_4": {
+      "auxiliary": false,
+      "key": "kdisj_4",
+      "note": "Fourth Delsarte eigenvalue form on edge-disjoint branch (369, 7, 7)",
+      "ratio": null,
+      "raw": "41/22",
+      "tex": "\\frac{41}{22}",
+      "word": null
+    },
+    "kinc_3": {
+      "auxiliary": false,
+      "key": "kinc_3",
+      "note": "Third Delsarte eigenvalue form on edge-incident branch (378, 6, 7)",
+      "ratio": null,
+      "raw": "56/55",
+      "tex": "\\frac{56}{55}",
+      "word": null
+    },
+    "kinc_4": {
+      "auxiliary": false,
+      "key": "kinc_4",
+      "note": "Fourth Delsarte eigenvalue form on edge-incident branch (378, 6, 7)",
+      "ratio": null,
+      "raw": "21/11",
+      "tex": "\\frac{21}{11}",
+      "word": null
+    },
+    "lean_compared": {
+      "auxiliary": false,
+      "key": "lean_compared",
+      "note": "Palomar-compared Lean 4 declarations",
+      "ratio": null,
+      "raw": "32",
+      "tex": "32",
+      "word": "thirty-two"
+    },
+    "lean_cond": {
+      "auxiliary": false,
+      "key": "lean_cond",
+      "note": "Conditional compared Lean 4 declarations on IsMoore57",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "lean_decls": {
+      "auxiliary": false,
+      "key": "lean_decls",
+      "note": "Verified public Lean 4 declarations",
+      "ratio": null,
+      "raw": "271",
+      "tex": "271",
+      "word": "two hundred seventy-one"
+    },
+    "lean_files": {
+      "auxiliary": false,
+      "key": "lean_files",
+      "note": "Lean 4 source files in MooreGraph57 package",
+      "ratio": null,
+      "raw": "18",
+      "tex": "18",
+      "word": "eighteen"
+    },
+    "lean_uncond": {
+      "auxiliary": false,
+      "key": "lean_uncond",
+      "note": "Unconditional compared Lean 4 declarations",
+      "ratio": null,
+      "raw": "20",
+      "tex": "20",
+      "word": "twenty"
+    },
+    "moore_deg": {
+      "auxiliary": false,
+      "key": "moore_deg",
+      "note": "Largest Hoffman-Singleton degree",
+      "ratio": null,
+      "raw": "57",
+      "tex": "57",
+      "word": "fifty-seven"
+    },
+    "mult_7": {
+      "auxiliary": false,
+      "key": "mult_7",
+      "note": "Multiplicity of eigenvalue 7",
+      "ratio": null,
+      "raw": "1729",
+      "tex": "1729",
+      "word": "one thousand seven hundred twenty-nine"
+    },
+    "mult_m8": {
+      "auxiliary": false,
+      "key": "mult_m8",
+      "note": "Multiplicity of eigenvalue -8",
+      "ratio": null,
+      "raw": "1520",
+      "tex": "1520",
+      "word": "one thousand five hundred twenty"
+    },
+    "n_edges": {
+      "auxiliary": false,
+      "key": "n_edges",
+      "note": "Edge count d * (d^2 + 1) / 2",
+      "ratio": null,
+      "raw": "92625",
+      "tex": "92{,}625",
+      "word": "ninety-two thousand six hundred twenty-five"
+    },
+    "n_verts": {
+      "auxiliary": false,
+      "key": "n_verts",
+      "note": "Vertex count d^2 + 1",
+      "ratio": null,
+      "raw": "3250",
+      "tex": "3250",
+      "word": "three thousand two hundred fifty"
+    },
+    "npsd_50": {
+      "auxiliary": false,
+      "key": "npsd_50",
+      "note": "n_PSD(50)",
+      "ratio": null,
+      "raw": "2894",
+      "tex": "2894",
+      "word": "two thousand eight hundred ninety-four"
+    },
+    "npsd_51": {
+      "auxiliary": false,
+      "key": "npsd_51",
+      "note": "n_PSD(51)",
+      "ratio": null,
+      "raw": "2940",
+      "tex": "2940",
+      "word": "two thousand nine hundred forty"
+    },
+    "npsd_52": {
+      "auxiliary": false,
+      "key": "npsd_52",
+      "note": "n_PSD(52)",
+      "ratio": null,
+      "raw": "2987",
+      "tex": "2987",
+      "word": "two thousand nine hundred eighty-seven"
+    },
+    "npsd_53": {
+      "auxiliary": false,
+      "key": "npsd_53",
+      "note": "n_PSD(53)",
+      "ratio": null,
+      "raw": "3036",
+      "tex": "3036",
+      "word": "three thousand thirty-six"
+    },
+    "npsd_54": {
+      "auxiliary": false,
+      "key": "npsd_54",
+      "note": "n_PSD(54)",
+      "ratio": null,
+      "raw": "3087",
+      "tex": "3087",
+      "word": "three thousand eighty-seven"
+    },
+    "npsd_55": {
+      "auxiliary": false,
+      "key": "npsd_55",
+      "note": "n_PSD(55)",
+      "ratio": null,
+      "raw": "3138",
+      "tex": "3138",
+      "word": "three thousand one hundred thirty-eight"
+    },
+    "npsd_56": {
+      "auxiliary": false,
+      "key": "npsd_56",
+      "note": "n_PSD(56)",
+      "ratio": null,
+      "raw": "3193",
+      "tex": "3193",
+      "word": "three thousand one hundred ninety-three"
+    },
+    "odd_a1_max": {
+      "auxiliary": false,
+      "key": "odd_a1_max",
+      "note": "Universal odd-order displacement bound",
+      "ratio": null,
+      "raw": "500",
+      "tex": "500",
+      "word": "five hundred"
+    },
+    "ord56_groups": {
+      "auxiliary": false,
+      "key": "ord56_groups",
+      "note": "Non-isomorphic finite groups of order 56",
+      "ratio": null,
+      "raw": "13",
+      "tex": "13",
+      "word": "thirteen"
+    },
+    "p5_cross_edges": {
+      "auxiliary": false,
+      "key": "p5_cross_edges",
+      "note": "Pinned e(S_1, S_2) at p=5, a_0=0, a_1=500",
+      "ratio": null,
+      "raw": "5000",
+      "tex": "5000",
+      "word": "five thousand"
+    },
+    "p5_rem_card": {
+      "auxiliary": false,
+      "key": "p5_rem_card",
+      "note": "Remainder cell size |R| at p=5, a_0=0, a_1=500",
+      "ratio": null,
+      "raw": "2250",
+      "tex": "2250",
+      "word": "two thousand two hundred fifty"
+    },
+    "packing_max": {
+      "auxiliary": false,
+      "key": "packing_max",
+      "note": "Upper bound on pairwise disjoint 400-cocliques",
+      "ratio": null,
+      "raw": "7",
+      "tex": "7",
+      "word": "seven"
+    },
+    "ruv_card": {
+      "auxiliary": false,
+      "key": "ruv_card",
+      "note": "Edge subconstituent cardinality |R_{uv}|",
+      "ratio": null,
+      "raw": "3136",
+      "tex": "3136",
+      "word": "three thousand one hundred thirty-six"
+    },
+    "ruv_coclique": {
+      "auxiliary": false,
+      "key": "ruv_coclique",
+      "note": "Edge-subconstituent coclique bound",
+      "ratio": null,
+      "raw": "398",
+      "tex": "398",
+      "word": "three hundred ninety-eight"
+    },
+    "ruv_deg": {
+      "auxiliary": false,
+      "key": "ruv_deg",
+      "note": "Induced regularity of R_{uv}",
+      "ratio": null,
+      "raw": "55",
+      "tex": "55",
+      "word": "fifty-five"
+    },
+    "scheme_total_eqs": {
+      "auxiliary": false,
+      "key": "scheme_total_eqs",
+      "note": "Total certified subconstituent structure-constant identities (64 vertex + 125 edge)",
+      "ratio": null,
+      "raw": "189",
+      "tex": "189",
+      "word": "one hundred eighty-nine"
+    },
+    "stab_q4": {
+      "auxiliary": false,
+      "key": "stab_q4",
+      "note": "Gauge stabilizer order at q = 4",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "stab_q5": {
+      "auxiliary": false,
+      "key": "stab_q5",
+      "note": "Gauge stabilizer order at q = 5",
+      "ratio": null,
+      "raw": "72",
+      "tex": "72",
+      "word": "seventy-two"
+    },
+    "stab_q6": {
+      "auxiliary": false,
+      "key": "stab_q6",
+      "note": "Gauge stabilizer order at q = 6",
+      "ratio": null,
+      "raw": "1152",
+      "tex": "1152",
+      "word": "one thousand one hundred fifty-two"
+    },
+    "subgrid_dim": {
+      "auxiliary": false,
+      "key": "subgrid_dim",
+      "note": "Edge-disjoint 400-coclique subgrid dimension",
+      "ratio": null,
+      "raw": "48",
+      "tex": "48",
+      "word": "forty-eight"
+    },
+    "subgrid_rem": {
+      "auxiliary": false,
+      "key": "subgrid_rem",
+      "note": "Vertices of edge-disjoint 400-coclique in R_{uv}",
+      "ratio": null,
+      "raw": "384",
+      "tex": "384",
+      "word": "three hundred eighty-four"
+    }
+  }
+}
