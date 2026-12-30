@@ -1,699 +1,648 @@
 {
   "schema_version": 2,
   "discipline": "pure-math",
-  "target": "MooreGraph57",
-  "spec_module": "Challenge",
-  "sources_sha256": "4d875a59dbc00a803d135a11a46e6facd75f5858be8db0d9a8b38a5c7d1dc5b5",
-  "verdict": "PASS",
-  "blocking_reds": 0,
+  "sources_sha256": "42b51d7d7744e0e55b1ca8de852cb6aad10c6d125cab706d25ae0a3547e27d47",
+  "scope": {
+    "axiom_reports": 271,
+    "compared_theorems": 32,
+    "supporting": 239,
+    "note": "MooreGraph57/Verify.lean runs #print axioms on 271 declarations: the 32 library theorems that prove the statements compared in Challenge.lean and 239 other declarations. Verify.lean queries no other declaration, and a program wrote these counts from Lean's own list after the audit."
+  },
   "claims": [
     {
       "claim_id": "C01",
-      "id": "C01",
-      "informal_statement": "Every finite diameter-2 Moore graph `H` of degree `d ≥ 2` satisfies `d ∈ {2, 3, 7, 57}`.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
       "is_main": true,
+      "informal_statement": "Every finite diameter-2 Moore graph `H` of degree `d ≥ 2` satisfies `d ∈ {2, 3, 7, 57}`.",
       "lean_theorem": "MooreGraph57.hoffman_singleton_degree",
       "lean_statement_sha256": "3c0cbaad7d0f9ecc4fe81e6def13ca527fb9e8794450d7295c6a2945816e9d28",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "required",
+      "justification": "MooreGraph57.hoffman_singleton_degree uses the nonempty regular graph and the two common-neighbor conditions in MooreGraph57.IsMooreGraph. With d ≥ 2 these give diameter two. The four alternatives restrict d without asserting existence.",
       "nonvacuous_witness": "MooreGraph57.Sanity.nonvac_hoffman_singleton_degree"
     },
     {
       "claim_id": "C02",
-      "id": "C02",
-      "informal_statement": "For every finite graph `G` satisfying `IsMooreGraph G k` (coinciding with diameter-2 Moore graphs for `k ≥ 2`, and also admitting `K₂` at `k = 1` with `Fin 0`) and every edge `v₀ ~ v₁`, the `k - 1` neighbors of `v₀` other than `v₁` and the `k - 1` neighbors of `v₁` other than `v₀` admit bijections `eQ`, `eF1` with `Fin (k - 1)`, together with a coordinate map `coord : Fin (k - 1) → Fin (k - 1) → V` (each `coord x a` adjacent to `eQ x` and `eF1 a`) and a `Depth2MatchingSystem (k - 1)` encoding all cross-fiber edges between distinct fibers `x ≠ y`.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
       "is_main": false,
+      "informal_statement": "For every finite graph `G` satisfying `IsMooreGraph G k` (coinciding with diameter-2 Moore graphs for `k ≥ 2`, and also admitting `K₂` at `k = 1` with `Fin 0`) and every edge `v₀ ~ v₁`, the `k - 1` neighbors of `v₀` other than `v₁` and the `k - 1` neighbors of `v₁` other than `v₀` admit bijections `eQ`, `eF1` with `Fin (k - 1)`, together with a coordinate map `coord : Fin (k - 1) → Fin (k - 1) → V` (each `coord x a` adjacent to `eQ x` and `eF1 a`) and a `Depth2MatchingSystem (k - 1)` encoding all cross-fiber edges between distinct fibers `x ≠ y`.",
       "lean_theorem": "MooreGraph57.exists_depth2MatchingSystem_of_isMooreGraph",
       "lean_statement_sha256": "e1e2616dc0836235074e025119b5ce5d33e779aec90c04b08b987a632139c65a",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "required",
+      "justification": "MooreGraph57.exists_depth2MatchingSystem_of_isMooreGraph gives both erased-neighborhood equivalences, both adjacencies of each coordinate and the cross-fiber adjacency biconditional for every distinct pair. The witness satisfies all fields of MooreGraph57.Depth2MatchingSystem. The edge allows k = 1 with empty indices.",
       "nonvacuous_witness": "MooreGraph57.Sanity.nonvac_exists_depth2MatchingSystem_of_isMooreGraph"
     },
     {
       "claim_id": "C04",
-      "id": "C04",
-      "informal_statement": "There exists a diameter-2 Moore graph `G` of degree `3` on `Fin 10` (the Petersen graph) admitting:\n   - an automorphism `g3` of exact order `3` whose rational spectral idempotent `E_1 = (1/6)(4 I + 2 A - J)` (`E_1^2 = E_1`) is not `ℤ_3`-integral, with `a_0(g3) = 1`, `a_1(g3) = 0`, and `tr(P_{g3} E_1) = -1`;\n   - an automorphism `g5` of exact order `5` whose rational spectral idempotent `E_{-2} = (1/15)(5 I - 5 A + J)` (`E_{-2}^2 = E_{-2}`) is not `ℤ_5`-integral, with `a_0(g5) = 0`, `a_1(g5) = 5`, and `tr(P_{g5} E_{-2}) = -1`.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
       "is_main": false,
+      "informal_statement": "There exists a diameter-2 Moore graph `G` of degree `3` on `Fin 10` (the Petersen graph) admitting:\n   - an automorphism `g3` of exact order `3` whose rational spectral idempotent `E_1 = (1/6)(4 I + 2 A - J)` (`E_1^2 = E_1`) is not `ℤ_3`-integral, with `a_0(g3) = 1`, `a_1(g3) = 0`, and `tr(P_{g3} E_1) = -1`;\n   - an automorphism `g5` of exact order `5` whose rational spectral idempotent `E_{-2} = (1/15)(5 I - 5 A + J)` (`E_{-2}^2 = E_{-2}`) is not `ℤ_5`-integral, with `a_0(g5) = 0`, `a_1(g5) = 5`, and `tr(P_{g5} E_{-2}) = -1`.",
       "lean_theorem": "MooreGraph57.exists_petersen_p3_p5_brauer_counterexamples",
       "lean_statement_sha256": "e7bb9a19bdb14f166193710bcb64f5f05ae73081501ff3d8e42405248f063dbc",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "nonvacuous_witness": null
+      "justification": "MooreGraph57.exists_petersen_p3_p5_brauer_counterexamples chooses a single graph on ten vertices for both exact orders. The rational formulas, idempotence, reduced denominator failures, count pairs (1,0) and (0,5), and traces −1 all occur. MooreGraph57.petersenGraph_p3_p5_brauer_counterexamples confirms the named realization separately."
     },
     {
       "claim_id": "C05",
-      "id": "C05",
-      "informal_statement": "For any prime `p`, permutation `σ` on a finite type `V` with `σ ^ p = 1`, rational idempotent `E : Matrix V V ℚ` (`E^2 = E`) commuting with `σ`, positive integer denominator `D` with `¬ p ∣ D`, and integer matrix `N : Matrix V V ℤ` satisfying `D · E = N`, the Brauer trace `tr(P_σ E)` equals the `𝔽_p`-rank of `N` restricted to `Fix(σ)`.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
       "is_main": true,
+      "informal_statement": "For any prime `p`, permutation `σ` on a finite type `V` with `σ ^ p = 1`, rational idempotent `E : Matrix V V ℚ` (`E^2 = E`) commuting with `σ`, positive integer denominator `D` with `¬ p ∣ D`, and integer matrix `N : Matrix V V ℤ` satisfying `D · E = N`, the Brauer trace `tr(P_σ E)` equals the `𝔽_p`-rank of `N` restricted to `Fix(σ)`.",
       "lean_theorem": "MooreGraph57.prime_order_brauer_trace_rank",
       "lean_statement_sha256": "b8b614ebcee5e42d76d5189f1e246075995cc91eaac17f3a5570dd8d11938558",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "required",
+      "justification": "MooreGraph57.prime_order_brauer_trace_rank allows the identity under σᵖ = 1. Simultaneous invariance of the two indices is commutation with MooreGraph57.permMat. Both rank indices are fixed points, the integer entries reduce modulo the prime and the rank is cast to ℚ. The equality is exact for positive D prime to p.",
       "nonvacuous_witness": "MooreGraph57.Sanity.nonvac_prime_order_brauer_trace_rank"
     },
     {
       "claim_id": "C06",
-      "id": "C06",
-      "informal_statement": "In any finite graph `G` satisfying `IsMooreGraph G d` (coinciding with diameter-2 Moore graphs for `d ≥ 2`, and also admitting `K₁` at `d = 0` and `K₂` at `d = 1`), for any automorphism `g` and step `k` such that `(g ^ (2 * k)) u ≠ u` on `dispSet G g k`, every vertex in `dispSet G g k` has exact degree `2` inside `dispSet G g k`.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
       "is_main": false,
+      "informal_statement": "In any finite graph `G` satisfying `IsMooreGraph G d` (coinciding with diameter-2 Moore graphs for `d ≥ 2`, and also admitting `K₁` at `d = 0` and `K₂` at `d = 1`), for any automorphism `g` and step `k` such that `(g ^ (2 * k)) u ≠ u` on `dispSet G g k`, every vertex in `dispSet G g k` has exact degree `2` inside `dispSet G g k`.",
       "lean_theorem": "MooreGraph57.dispSet_two_regular",
       "lean_statement_sha256": "3ba79684b003b264156c110ec6765a3c574ff7a2b427209ac0ecb4fe6d0c1dd0",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "required",
+      "justification": "MooreGraph57.dispSet_two_regular requires nonreturn at step 2k on MooreGraph57.dispSet and counts neighbors inside that same set for each member. No degree threshold is added. The ordinary example includes an actual member at step one.",
       "nonvacuous_witness": "MooreGraph57.Sanity.nonvac_dispSet_two_regular"
     },
     {
       "claim_id": "C07",
-      "id": "C07",
-      "informal_statement": "In any finite graph `G` satisfying `IsMooreGraph G d` (coinciding with diameter-2 Moore graphs for `d ≥ 2`, and also admitting `K₁` at `d = 0` and `K₂` at `d = 1`), for every Frobenius relation `x ^ p = 1` and `y * x * y⁻¹ = x ^ r` with `(p, q) ∈ {(7, 3), (13, 3), (19, 3), (11, 5)}` and nontrivial multiplier `r` of order `q` mod `p`, `Fix y` is disjoint from `dispSet G x k` for every `k : ℕ`.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
       "is_main": true,
+      "informal_statement": "In any finite graph `G` satisfying `IsMooreGraph G d` (coinciding with diameter-2 Moore graphs for `d ≥ 2`, and also admitting `K₁` at `d = 0` and `K₂` at `d = 1`), for every Frobenius relation `x ^ p = 1` and `y * x * y⁻¹ = x ^ r` with `(p, q) ∈ {(7, 3), (13, 3), (19, 3), (11, 5)}` and nontrivial multiplier `r` of order `q` mod `p`, `Fix y` is disjoint from `dispSet G x k` for every `k : ℕ`.",
       "lean_theorem": "MooreGraph57.frobenius_all_four_disjoint",
       "lean_statement_sha256": "74b8eb077f401f16226d8579853e76b389e0fcc80c4601eddaa7730f251588a5",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "required",
+      "justification": "MooreGraph57.frobenius_all_four_disjoint uses exactly the nonidentity residues of order q, namely {2,4}, {3,9}, {7,11} and {3,4,5,9} modulo 7, 13, 19 and 11 respectively. The power and conjugation equations suffice for every k. They allow identity automorphisms, as in the example.",
       "nonvacuous_witness": "MooreGraph57.Sanity.nonvac_frobenius_all_four_disjoint"
     },
     {
       "claim_id": "C08",
-      "id": "C08",
-      "informal_statement": "For all `a₂, a₃ : ℚ`, `1 + a₂ + a₃ = 3584 / 9 - 385 (1 - a₂ / 495 - a₃ / 55) - (110 / 9) (1 - a₂ / 55 + 27 a₃ / 55)`, and the primal vector `(1, 0, 385, 55/9, 55/9)` sums to `3584 / 9` and satisfies the three explicit rational dual-eigenmatrix Delsarte LP eigenvalue inequalities `Q a ≥ 0` (linear forms `P_{h, i}/v_i` on candidate inner distributions, not association-scheme Krein parameters `q_{ij}^k ≥ 0`).",
-      "fidelity": "exact",
-      "counts_as_lean": true,
       "is_main": false,
+      "informal_statement": "For all `a₂, a₃ : ℚ`, `1 + a₂ + a₃ = 3584 / 9 - 385 (1 - a₂ / 495 - a₃ / 55) - (110 / 9) (1 - a₂ / 55 + 27 a₃ / 55)`, and the primal vector `(1, 0, 385, 55/9, 55/9)` sums to `3584 / 9` and satisfies the three explicit rational dual-eigenmatrix Delsarte LP eigenvalue inequalities `Q a ≥ 0` (linear forms `P_{h, i}/v_i` on candidate inner distributions, not association-scheme Krein parameters `q_{ij}^k ≥ 0`).",
       "lean_theorem": "MooreGraph57.edge_subconstituent_delsarte_farkas",
       "lean_statement_sha256": "2faff88e907711bae3813244d276c09f48f7b0ab56f4ee95134cc3b823fdc9f8",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "nonvacuous_witness": null
+      "justification": "MooreGraph57.edge_subconstituent_delsarte_farkas quantifies over arbitrary rational inputs. The weights 385 and 110/9, objective 3584/9 and the three displayed nonnegative linear forms match. These are scalar eigenvalue tests. MooreGraph57.Sanity.nonvac_edge_subconstituent_delsarte_farkas supplies zeros although the receipt requires no witness."
     },
     {
       "claim_id": "C10",
-      "id": "C10",
-      "informal_statement": "Verifies the listed rational objective-`400` sums, selected block-PSD quadratic-form inequalities, and scalar dual-eigenmatrix Delsarte LP eigenvalue inequalities `Q a ≥ 0` (linear forms `P_{h, i}/v_i`, not association-scheme Krein parameters `q_{ij}^k ≥ 0`) across both vertex-rooted `T(v₀)` cases (`(1, 0, 399)` and `(0, 8, 392)`) and both edge-rooted `T(e)` branches (`(1, 0, 0, 7, 392)` and `(0, 0, 8, 8, 384)`). Does not assemble a full feasible rooted moment matrix or prove a reconstruction theorem.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
       "is_main": false,
+      "informal_statement": "Verifies the listed rational objective-`400` sums, selected block-PSD quadratic-form inequalities, and scalar dual-eigenmatrix Delsarte LP eigenvalue inequalities `Q a ≥ 0` (linear forms `P_{h, i}/v_i`, not association-scheme Krein parameters `q_{ij}^k ≥ 0`) across both vertex-rooted `T(v₀)` cases (`(1, 0, 399)` and `(0, 8, 392)`) and both edge-rooted `T(e)` branches (`(1, 0, 0, 7, 392)` and `(0, 0, 8, 8, 384)`). Does not assemble a full feasible rooted moment matrix or prove a reconstruction theorem.",
       "lean_theorem": "MooreGraph57.terwilliger_400_primal_barrier_witnesses",
       "lean_statement_sha256": "abd4e36687f34397a0faa09e0a12ea855703f989a2e8fbdad96d195e19befa4a",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "nonvacuous_witness": null
+      "justification": "MooreGraph57.terwilliger_400_primal_barrier_witnesses checks the four indicated sums, a square in each branch, the additional two-variable forms and the listed scalar inequalities. The mixed vertex form is 7/57 times the square of z₀ − 8z₁. No full moment matrix or reconstruction is asserted."
     },
     {
       "claim_id": "C11",
-      "id": "C11",
-      "informal_statement": "Exactly `24` displacement pairs `(a_1(5), a_1(15))` satisfy the `C_15` Schur character-integrality and abelian orbit-disjointness predicate `c15SchurAdmissible`, and intersecting with the proved odd-order `E_7 ⪰ 0` bound `a_1(15) ≤ 500` eliminates `7` pairs and leaves exactly `17`.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
       "is_main": false,
+      "informal_statement": "Exactly `24` displacement pairs `(a_1(5), a_1(15))` satisfy the `C_15` Schur character-integrality and abelian orbit-disjointness predicate `c15SchurAdmissible`, and intersecting with the proved odd-order `E_7 ⪰ 0` bound `a_1(15) ≤ 500` eliminates `7` pairs and leaves exactly `17`.",
       "lean_theorem": "MooreGraph57.c15_e7_cut_24_to_17",
       "lean_statement_sha256": "7480364c7bc78a74a6e166e461eda97b7385ec217819191a727e77032f0c1f14",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "nonvacuous_witness": null
+      "justification": "MooreGraph57.c15_e7_cut_24_to_17 characterizes membership in both finite sets in both directions. MooreGraph57.c15SchurAdmissible already bounds the first coordinate. Adding the second-coordinate limit of 500 reduces 24 to 17 and hence removes seven."
     },
     {
       "claim_id": "C12",
-      "id": "C12",
-      "informal_statement": "For every `q ≥ 3`, `r ≥ 1`, non-perfect finite group `G`, and balanced block partition `block : Fin q → G` of block size `r`, no `Depth2MatchingSystem q` lies in the imprimitive wreath product `S_r ≀ G`.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
       "is_main": true,
+      "informal_statement": "For every `q ≥ 3`, `r ≥ 1`, non-perfect finite group `G`, and balanced block partition `block : Fin q → G` of block size `r`, no `Depth2MatchingSystem q` lies in the imprimitive wreath product `S_r ≀ G`.",
       "lean_theorem": "MooreGraph57.no_wreath_matching_exists_of_not_isPerfect",
       "lean_statement_sha256": "8a22aa995cb67bb790fe4acab959edbf9d8c72ca707e45338936d523bebdff57",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "required",
+      "justification": "MooreGraph57.no_wreath_matching_exists_of_not_isPerfect ranges over every non-perfect finite group and balanced map at q ≥ 3 and r ≥ 1. MooreGraph57.InWreathProduct allows a right multiplier for each ordered pair that works for every coordinate. The negated existential excludes exactly such systems.",
       "nonvacuous_witness": "MooreGraph57.Sanity.nonvac_no_wreath_matching_exists_of_not_isPerfect"
     },
     {
       "claim_id": "C13",
-      "id": "C13",
-      "informal_statement": "Every finite group `G` of order dividing `56` with `|G| ≥ 2` is not perfect.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
       "is_main": false,
+      "informal_statement": "Every finite group `G` of order dividing `56` with `|G| ≥ 2` is not perfect.",
       "lean_theorem": "MooreGraph57.not_isPerfect_of_dvd_56",
       "lean_statement_sha256": "3283220c3fca8fcd348fb94b3d1059d837e42bec69c7cf15467b000caaddb3e9",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "required",
+      "justification": "MooreGraph57.not_isPerfect_of_dvd_56 assumes just the two size tests on a finite group and denies perfectness. The possible sizes are 2, 4, 7, 8, 14, 28 and 56.",
       "nonvacuous_witness": "MooreGraph57.Sanity.nonvac_not_isPerfect_of_dvd_56"
     },
     {
       "claim_id": "C14",
-      "id": "C14",
-      "informal_statement": "For every finite group `G` of order `m ∣ 56` (`m ≥ 2`) and balanced block partition `block : Fin 56 → G` of block size `56 / m`, no `Depth2MatchingSystem 56` lies in `S_{56/m} ≀ G`.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
       "is_main": true,
+      "informal_statement": "For every finite group `G` of order `m ∣ 56` (`m ≥ 2`) and balanced block partition `block : Fin 56 → G` of block size `56 / m`, no `Depth2MatchingSystem 56` lies in `S_{56/m} ≀ G`.",
       "lean_theorem": "MooreGraph57.moore57_no_wreath_exists_dvd_56",
       "lean_statement_sha256": "4fe463cd29d290190aaf50eec60a80b4bd5d9baf0356aa819f2ce263e5e68aa2",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "required",
+      "justification": "MooreGraph57.moore57_no_wreath_exists_dvd_56 covers every group of nontrivial order dividing 56 and every balanced map of the indicated size, including singleton blocks. The universal exclusion does not require a count of isomorphism types.",
       "nonvacuous_witness": "MooreGraph57.Sanity.nonvac_moore57_no_wreath_exists_dvd_56"
     },
     {
       "claim_id": "C15",
-      "id": "C15",
-      "informal_statement": "For every even `q ≥ 4` and half-size subset `B ⊆ Fin q` (`|B| = q / 2`), no `Depth2MatchingSystem q` preserves `{B, Bᶜ}` across all cross-fiber matchings.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
       "is_main": true,
+      "informal_statement": "For every even `q ≥ 4` and half-size subset `B ⊆ Fin q` (`|B| = q / 2`), no `Depth2MatchingSystem q` preserves `{B, Bᶜ}` across all cross-fiber matchings.",
       "lean_theorem": "MooreGraph57.no_half_fiber_bipartition_exists",
       "lean_statement_sha256": "1c0fc742a791f638938abd8eeb77c5aad58f6c82d9c2b72696c9608b3a291893",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "required",
+      "justification": "MooreGraph57.no_half_fiber_bipartition_exists places the preserve-or-swap choice inside the pair quantifier and outside the coordinate quantifier. This gives precisely setwise preservation of one fixed two-part partition for even q ≥ 4.",
       "nonvacuous_witness": "MooreGraph57.Sanity.nonvac_no_half_fiber_bipartition_exists"
     },
     {
       "claim_id": "C16",
-      "id": "C16",
-      "informal_statement": "There exist two permutations `σ₁, σ₂ ∈ Equiv.Perm (Fin 3)` both mapping `0 ↦ 1` with opposite signs `-1` and `+1`.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
       "is_main": false,
+      "informal_statement": "There exist two permutations `σ₁, σ₂ ∈ Equiv.Perm (Fin 3)` both mapping `0 ↦ 1` with opposite signs `-1` and `+1`.",
       "lean_theorem": "MooreGraph57.nonregular_S3_sign_ambiguity",
       "lean_statement_sha256": "1352ba0d0736b15c6654c619068e78d5dac8e377efd4dbf845cb55e0ca673056",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "nonvacuous_witness": null
+      "justification": "MooreGraph57.nonregular_S3_sign_ambiguity exhibits two permutations on three letters with the same image 1 of 0 and respective signs −1 and +1 in the integer units."
     },
     {
       "claim_id": "C17",
-      "id": "C17",
-      "informal_statement": "For every `q ≥ 4` and distinct `z0 ≠ z1 : Fin q`, the gauge action `gaugeAct` of `S_q × S_q` preserves `IsSymmDerangementFamily`, preserves the anchor `P z0 z1 z0 = z1` across all symmetric derangement families iff `(π, τ)` fixes or simultaneously swaps `(z0, z1)` in both factors, and that residual stabilizer has exact cardinality `2 * ((q - 2)!)^2`.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
       "is_main": true,
+      "informal_statement": "For every `q ≥ 4` and distinct `z0 ≠ z1 : Fin q`, the gauge action `gaugeAct` of `S_q × S_q` preserves `IsSymmDerangementFamily`, preserves the anchor `P z0 z1 z0 = z1` across all symmetric derangement families iff `(π, τ)` fixes or simultaneously swaps `(z0, z1)` in both factors, and that residual stabilizer has exact cardinality `2 * ((q - 2)!)^2`.",
       "lean_theorem": "MooreGraph57.gauge_action_stabilizer_exact",
       "lean_statement_sha256": "8374d5e0de0bdd9595cf228fc6f041bf65dd96116fba3d6a248c6e788bcc9b9d",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "required",
+      "justification": "MooreGraph57.gauge_action_stabilizer_exact proves preservation of MooreGraph57.IsSymmDerangementFamily, the universal implication for anchored families in both directions of the stabilizer test, and the cardinality 2((q−2)!)². Both permutations must act identically on the two anchors.",
       "nonvacuous_witness": "MooreGraph57.Sanity.nonvac_gauge_action_stabilizer_exact"
     },
     {
       "claim_id": "C18",
-      "id": "C18",
-      "informal_statement": "For the supplied `3`-class association-scheme arrays (`|V| = 3192`, valencies `vertexSchemeVal`, spectral multiplicities `vertexSchemeMult`, first eigenmatrix `vertexSchemeP`, and `64`-entry intersection-number table `vertexSchemePijk` on `Γ₂(v₀)`), valencies and multiplicities each sum to `3192`, every `p_{ij}^t` is nonnegative and symmetric (`p_{ij}^t = p_{ji}^t`), all `64` denominator-cleared structure-constant identities `∑_h m_h P_{hi} P_{hj} P_{ht} = 3192 · k_t · p_{ij}^t` hold in `ℤ`, all `64` eigenmatrix homomorphism identities `P_{hi} P_{hj} = ∑_t p_{ij}^t P_{ht}` hold, and all `16` valency-sum identities `∑_t p_{ij}^t k_t = k_i k_j` hold. (Certifies the supplied arrays; deriving them from graph incidence on a degree-`57` Moore graph is a separate claim.)",
-      "fidelity": "exact",
-      "counts_as_lean": true,
       "is_main": true,
+      "informal_statement": "For the supplied `3`-class association-scheme arrays (`|V| = 3192`, valencies `vertexSchemeVal`, spectral multiplicities `vertexSchemeMult`, first eigenmatrix `vertexSchemeP`, and `64`-entry intersection-number table `vertexSchemePijk` on `Γ₂(v₀)`), valencies and multiplicities each sum to `3192`, every `p_{ij}^t` is nonnegative and symmetric (`p_{ij}^t = p_{ji}^t`), all `64` denominator-cleared structure-constant identities `∑_h m_h P_{hi} P_{hj} P_{ht} = 3192 · k_t · p_{ij}^t` hold in `ℤ`, all `64` eigenmatrix homomorphism identities `P_{hi} P_{hj} = ∑_t p_{ij}^t P_{ht}` hold, and all `16` valency-sum identities `∑_t p_{ij}^t k_t = k_i k_j` hold. (Certifies the supplied arrays; deriving them from graph incidence on a degree-`57` Moore graph is a separate claim.)",
       "lean_theorem": "MooreGraph57.vertexSubconstituent_scheme_structure_identities",
       "lean_statement_sha256": "e5e22245937f543354af204054c93db3928ea05a47b393d3fd697736874cfd00",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "nonvacuous_witness": null
+      "justification": "MooreGraph57.vertexSubconstituent_scheme_structure_identities uses all four indices of the supplied integer arrays. The totals are 3192, and the symmetry, sign, cleared triple products, eigenmatrix products and valency sums range over every required tuple. No incidence realization is assumed."
     },
     {
       "claim_id": "C19",
-      "id": "C19",
-      "informal_statement": "For the supplied `4`-class association-scheme arrays (`|V| = 3136`, valencies `edgeSchemeVal`, spectral multiplicities `edgeSchemeMult`, first eigenmatrix `edgeSchemeP`, and `125`-entry intersection-number table `edgeSchemePijk` on `R_{uv}`), valencies and multiplicities each sum to `3136`, every `p_{ij}^t` is nonnegative and symmetric (`p_{ij}^t = p_{ji}^t`), all `125` denominator-cleared structure-constant identities `∑_h m_h P_{hi} P_{hj} P_{ht} = 3136 · k_t · p_{ij}^t` hold in `ℤ`, all `125` eigenmatrix homomorphism identities `P_{hi} P_{hj} = ∑_t p_{ij}^t P_{ht}` hold, and all `25` valency-sum identities `∑_t p_{ij}^t k_t = k_i k_j` hold. (Certifies the supplied arrays; deriving them from graph incidence on a degree-`57` Moore graph is a separate claim.)",
-      "fidelity": "exact",
-      "counts_as_lean": true,
       "is_main": true,
+      "informal_statement": "For the supplied `4`-class association-scheme arrays (`|V| = 3136`, valencies `edgeSchemeVal`, spectral multiplicities `edgeSchemeMult`, first eigenmatrix `edgeSchemeP`, and `125`-entry intersection-number table `edgeSchemePijk` on `R_{uv}`), valencies and multiplicities each sum to `3136`, every `p_{ij}^t` is nonnegative and symmetric (`p_{ij}^t = p_{ji}^t`), all `125` denominator-cleared structure-constant identities `∑_h m_h P_{hi} P_{hj} P_{ht} = 3136 · k_t · p_{ij}^t` hold in `ℤ`, all `125` eigenmatrix homomorphism identities `P_{hi} P_{hj} = ∑_t p_{ij}^t P_{ht}` hold, and all `25` valency-sum identities `∑_t p_{ij}^t k_t = k_i k_j` hold. (Certifies the supplied arrays; deriving them from graph incidence on a degree-`57` Moore graph is a separate claim.)",
       "lean_theorem": "MooreGraph57.edgeSubconstituent_scheme_structure_identities",
       "lean_statement_sha256": "b7bac1f5774b9751e3fada838b3df720e4d0988020afe3fff258d091397d2509",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "nonvacuous_witness": null
+      "justification": "MooreGraph57.edgeSubconstituent_scheme_structure_identities checks the totals 3136 and every sign, symmetry, triple-product, eigenmatrix and valency identity on five indices. The two equal-valency row and column relations have separate indices. This certifies the supplied data."
     },
     {
       "claim_id": "C20",
-      "id": "C20",
-      "informal_statement": "For the `4`-cell partition `(S, X, Y, W)` of sizes `(t, 400 - t, 400 - t, 2450 + t)` (`fourCellSize t`), directed edge-count matrix `fourCellEdges t`, and compressed `4 × 4` spectral numerator matrices `M_7(t) = fourCellGram t 400 50 (-1)` (`750 · Hᵀ E_7 H`) and `M_{-8}(t) = fourCellGram t 455 (-65) 1` (`975 · Hᵀ E_{-8} H`): (1) cell sizes sum to `3250`, `fourCellEdges t` is symmetric with row sums `57 · fourCellSize t i`, and both `M_7(t)` and `M_{-8}(t)` are symmetric with zero row sums; (2) all `344 × 2 × 15 = 10,320` nonempty principal minors (`fourCellPrincipalMinor`) across `t : Fin 344` (`0 ≤ t ≤ 343`) are nonnegative; (3) both `M_7(t)` and `M_{-8}(t)` are rationally positive semidefinite (`∀ x : Fin 4 → ℚ`) for every `t : Fin 344`; and (4) for every integer `344 ≤ t ≤ 399`, the `{0, 3}` minor of `M_{-8}(t)` is strictly negative and an explicit rational vector witnesses `xᵀ M_{-8}(t) x < 0`. (Certifies the compressed `4`-cell matrices directly; deriving those quotient entries from graph incidence on a degree-`57` Moore graph is a separate conditional step.)",
-      "fidelity": "exact",
-      "counts_as_lean": true,
       "is_main": true,
+      "informal_statement": "For the `4`-cell partition `(S, X, Y, W)` of sizes `(t, 400 - t, 400 - t, 2450 + t)` (`fourCellSize t`), directed edge-count matrix `fourCellEdges t`, and compressed `4 × 4` spectral numerator matrices `M_7(t) = fourCellGram t 400 50 (-1)` (`750 · Hᵀ E_7 H`) and `M_{-8}(t) = fourCellGram t 455 (-65) 1` (`975 · Hᵀ E_{-8} H`): (1) cell sizes sum to `3250`, `fourCellEdges t` is symmetric with row sums `57 · fourCellSize t i`, and both `M_7(t)` and `M_{-8}(t)` are symmetric with zero row sums; (2) all `344 × 2 × 15 = 10,320` nonempty principal minors (`fourCellPrincipalMinor`) across `t : Fin 344` (`0 ≤ t ≤ 343`) are nonnegative; (3) both `M_7(t)` and `M_{-8}(t)` are rationally positive semidefinite (`∀ x : Fin 4 → ℚ`) for every `t : Fin 344`; and (4) for every integer `344 ≤ t ≤ 399`, the `{0, 3}` minor of `M_{-8}(t)` is strictly negative and an explicit rational vector witnesses `xᵀ M_{-8}(t) x < 0`. (Certifies the compressed `4`-cell matrices directly; deriving those quotient entries from graph incidence on a degree-`57` Moore graph is a separate conditional step.)",
       "lean_theorem": "MooreGraph57.four_cell_rational_psd_scan_0_to_343",
       "lean_statement_sha256": "00ff28cc20de094aa2312f71d3894fcb5ae41ec34ac158e1075322ab55fa8a60",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "nonvacuous_witness": null
+      "justification": "MooreGraph57.four_cell_rational_psd_scan_0_to_343 proves the row identities for all integers, every nonempty principal minor and both rational quadratic inequalities for 0 through 343, then strict failure for 344 through 399 at index 6, the pair {0,3}. The proof in MooreGraph57/FourCell.lean constructs (1255−t,0,0,t+455). The type exports existence."
     },
     {
       "claim_id": "C21",
-      "id": "C21",
-      "informal_statement": "Certifies unconditionally the exact solution counts of two separate supplied arithmetic predicates over odd primes `{3, 5, 7, 11, 13, 19}`:\n    - **Cyclic branch (`cyclicSemiprimeAdmissible`):** Under the post-Ishida prime-order profile predicates (`moore57PrimeProfile`), geodesically closed fixed-subgraph compatibility (`fixedSubgraphCompat`), Ramanujan-sum Schur character-multiplicity conditions across `(π_V, π_E, V_7, V_{-8})` (`cyclicSchurMultsOk`), Galois displacement invariance, and Abelian Orbit Degree-2 Disjointness (with no built-in composite-generator `a_1(g) ≤ 500` cut): across all `15` cyclic semiprimes `C_{pq}` (`p > q ∈ {3, 5, 7, 11, 13, 19}`), the `12` cyclic pairs `C_21, C_33, C_39, C_57, C_65, C_95, C_77, C_91, C_133, C_143, C_209, C_247` — and every `(p, q) ∉ {(5, 3), (7, 5), (11, 5)}` — admit `0` solutions to `cyclicSemiprimeAdmissible` (only `C_65` among these `12` is excluded directly from `IsMoore57 G` in `C25`); `C_15` admits exactly `24` unfiltered solutions to `cyclicSemiprimeAdmissible` (the `24`-entry list contains a profile with `a_1(g) = 755`), and applying the odd-order `E_7 ⪰ 0` displacement bound `a_1(g) ≤ 500` filters those `24` `C_15` profiles down to exactly `17`; `C_35` collapses to the unique profile `((16, 147, 15), (50, 175, 175), (1, 42, 0))` (`1` survivor); and `C_55` collapses to the unique profile `((5, 55, 5), (5, 385, 5), (5, 55, 5))` (`1` survivor).\n    - **Non-abelian Frobenius branch (`frobeniusSemiprimeAdmissible`):** Under the separate Frobenius predicate imposing only `q < p`, `q ∣ p - 1`, post-Ishida prime-order profiles (`moore57PrimeProfile`), and Frobenius Schur character-multiplicity conditions across `(π_V, π_E, V_7, V_{-8})` (`frobeniusSchurMultsOk`), with no composite-generator displacement bound: across all `4` non-abelian Frobenius semiprimes `F_{pq} = C_p ⋊ C_q` (`q ∣ p - 1`), only `(7, 3), (13, 3), (11, 5), (19, 3)` admit any solution, with exact survivor counts `F_21: 6`, `F_39: 1` (unique `((0, 65, 0), (10, 0, 15))`), `F_55: 19`, and `F_57: 1` (unique `((1, 57, 0), (10, 0, 15))`).\n    (Certifies the complete `19`-group arithmetic-predicate census directly, retiring former barrier `E3`; deriving the `p ∈ {11, 13, 19}` prime profiles of Ishida (2026), the `p = 5` and `p = 7` orbit/edge-pairing conditions, the fixed-subgraph shape list, and general `C_{pq}`/`F_{pq}` character-orthogonality identities from `IsMoore57 G` is outside this Lean package and tracked in `MooreGraph57/BARRIERS.md`.)",
-      "fidelity": "exact",
-      "counts_as_lean": true,
       "is_main": true,
+      "informal_statement": "Certifies unconditionally the exact solution counts of two separate supplied arithmetic predicates over odd primes `{3, 5, 7, 11, 13, 19}`:\n    - **Cyclic branch (`cyclicSemiprimeAdmissible`):** Under the post-Ishida prime-order profile predicates (`moore57PrimeProfile`), geodesically closed fixed-subgraph compatibility (`fixedSubgraphCompat`), Ramanujan-sum Schur character-multiplicity conditions across `(π_V, π_E, V_7, V_{-8})` (`cyclicSchurMultsOk`), Galois displacement invariance, and Abelian Orbit Degree-2 Disjointness (with no built-in composite-generator `a_1(g) ≤ 500` cut): across all `15` cyclic semiprimes `C_{pq}` (`p > q ∈ {3, 5, 7, 11, 13, 19}`), the `12` cyclic pairs `C_21, C_33, C_39, C_57, C_65, C_95, C_77, C_91, C_133, C_143, C_209, C_247` — and every `(p, q) ∉ {(5, 3), (7, 5), (11, 5)}` — admit `0` solutions to `cyclicSemiprimeAdmissible` (only `C_65` among these `12` is excluded directly from `IsMoore57 G` in `C25`); `C_15` admits exactly `24` unfiltered solutions to `cyclicSemiprimeAdmissible` (the `24`-entry list contains a profile with `a_1(g) = 755`), and applying the odd-order `E_7 ⪰ 0` displacement bound `a_1(g) ≤ 500` filters those `24` `C_15` profiles down to exactly `17`; `C_35` collapses to the unique profile `((16, 147, 15), (50, 175, 175), (1, 42, 0))` (`1` survivor); and `C_55` collapses to the unique profile `((5, 55, 5), (5, 385, 5), (5, 55, 5))` (`1` survivor).\n    - **Non-abelian Frobenius branch (`frobeniusSemiprimeAdmissible`):** Under the separate Frobenius predicate imposing only `q < p`, `q ∣ p - 1`, post-Ishida prime-order profiles (`moore57PrimeProfile`), and Frobenius Schur character-multiplicity conditions across `(π_V, π_E, V_7, V_{-8})` (`frobeniusSchurMultsOk`), with no composite-generator displacement bound: across all `4` non-abelian Frobenius semiprimes `F_{pq} = C_p ⋊ C_q` (`q ∣ p - 1`), only `(7, 3), (13, 3), (11, 5), (19, 3)` admit any solution, with exact survivor counts `F_21: 6`, `F_39: 1` (unique `((0, 65, 0), (10, 0, 15))`), `F_55: 19`, and `F_57: 1` (unique `((1, 57, 0), (10, 0, 15))`).\n    (Certifies the complete `19`-group arithmetic-predicate census directly, retiring former barrier `E3`; deriving the `p ∈ {11, 13, 19}` prime profiles of Ishida (2026), the `p = 5` and `p = 7` orbit/edge-pairing conditions, the fixed-subgraph shape list, and general `C_{pq}`/`F_{pq}` character-orthogonality identities from `IsMoore57 G` is outside this Lean package and tracked in `MooreGraph57/BARRIERS.md`.)",
       "lean_theorem": "MooreGraph57.semiprime_19_displacement_census",
       "lean_statement_sha256": "a297e4d0c761c1d49b08832449594b958c33fbc1c07f2643847523f80e2d5f5e",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "nonvacuous_witness": null
+      "justification": "MooreGraph57.semiprime_19_displacement_census restricts the two predicates to the stated supports and proves the exact membership equivalences and counts. The cyclic counts are 24 before and 17 after the product cut at order 15, with the stated singletons at 35 and 55. MooreGraph57/SemiprimeCert.lean line 172 includes product displacement 755 and MooreGraph57/SemiprimeCensus.lean lines 823–841 establish admissibility from membership. The Frobenius counts at 21, 39, 55 and 57 are 6, 1, 19 and 1 with the stated singletons. Only arithmetic profiles are enumerated."
     },
     {
       "claim_id": "C34",
-      "id": "C34",
-      "informal_statement": "The explicit graph `petersenGraph` on `Fin 10` (in `Challenge.lean`, `SimpleGraph.fromRel` of the adjacency lists `0: [1, 4, 5]`, `1: [0, 2, 6]`, `2: [1, 3, 7]`, `3: [2, 4, 8]`, `4: [0, 3, 9]`, `5: [0, 7, 8]`, `6: [1, 8, 9]`, `7: [2, 5, 9]`, `8: [3, 5, 6]`, `9: [4, 6, 7]`: the outer 5-cycle, the inner pentagram and the spokes `i ~ i + 5`) satisfies `IsMooreGraph petersenGraph 3` and admits (1) an automorphism `g3` of exact order `3` with `E_1 = (1/6)(4 I + 2 A - J)`, `E_1^2 = E_1`, `E_1` not `ℤ_3`-integral, `a_0(g3) = 1`, `a_1(g3) = 0` and `tr(P_{g3} E_1) = -1`, and (2) an automorphism `g5` of exact order `5` with `E_{-2} = (1/15)(5 I - 5 A + J)`, `E_{-2}^2 = E_{-2}`, `E_{-2}` not `ℤ_5`-integral, `a_0(g5) = 0`, `a_1(g5) = 5` and `tr(P_{g5} E_{-2}) = -1` (the named-graph form of `C04`).",
-      "fidelity": "exact",
-      "counts_as_lean": true,
       "is_main": false,
+      "informal_statement": "The explicit graph `petersenGraph` on `Fin 10` (in `Challenge.lean`, `SimpleGraph.fromRel` of the adjacency lists `0: [1, 4, 5]`, `1: [0, 2, 6]`, `2: [1, 3, 7]`, `3: [2, 4, 8]`, `4: [0, 3, 9]`, `5: [0, 7, 8]`, `6: [1, 8, 9]`, `7: [2, 5, 9]`, `8: [3, 5, 6]`, `9: [4, 6, 7]`: the outer 5-cycle, the inner pentagram and the spokes `i ~ i + 5`) satisfies `IsMooreGraph petersenGraph 3` and admits (1) an automorphism `g3` of exact order `3` with `E_1 = (1/6)(4 I + 2 A - J)`, `E_1^2 = E_1`, `E_1` not `ℤ_3`-integral, `a_0(g3) = 1`, `a_1(g3) = 0` and `tr(P_{g3} E_1) = -1`, and (2) an automorphism `g5` of exact order `5` with `E_{-2} = (1/15)(5 I - 5 A + J)`, `E_{-2}^2 = E_{-2}`, `E_{-2}` not `ℤ_5`-integral, `a_0(g5) = 0`, `a_1(g5) = 5` and `tr(P_{g5} E_{-2}) = -1` (the named-graph form of `C04`).",
       "lean_theorem": "MooreGraph57.petersenGraph_p3_p5_brauer_counterexamples",
       "lean_statement_sha256": "5220b86b5037ccc6fd0ea1d5ef198c5c15e1751378e7c279b156d020eff9e28b",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "nonvacuous_witness": null
+      "justification": "MooreGraph57.petersenGraph_p3_p5_brauer_counterexamples fixes MooreGraph57.petersenGraph itself. Its ten rows give the specified outer cycle, inner pentagram and spokes. For this graph the same two exact orders, matrix equations, failed integrality, fixed and displaced counts and traces as in the existential version hold."
     },
     {
       "claim_id": "C22",
-      "id": "C22",
-      "informal_statement": "For any `IsMoore57 G`: `|V| = 3250`, `|E| = 92625`, `E57 + E7 + Em8 = 1` with traces `1, 1729, 1520`; exact `ℤ_p`-integrality scope across `p ∈ {2, 3, 5, 7, 11, 13, 19}`; every automorphism `g` with `a_0(g) = 0` and `a_1(g) = 65` satisfies `tr(P_g E_{-8}) = -1`; and every coclique satisfies `|C| ≤ 400`, with equality iff every external vertex has exact degree `8` into `C`.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
       "is_main": false,
+      "informal_statement": "For any `IsMoore57 G`: `|V| = 3250`, `|E| = 92625`, `E57 + E7 + Em8 = 1` with traces `1, 1729, 1520`; exact `ℤ_p`-integrality scope across `p ∈ {2, 3, 5, 7, 11, 13, 19}`; every automorphism `g` with `a_0(g) = 0` and `a_1(g) = 65` satisfies `tr(P_g E_{-8}) = -1`; and every coclique satisfies `|C| ≤ 400`, with equality iff every external vertex has exact degree `8` into `C`.",
       "lean_theorem": "MooreGraph57.moore57_spectral_and_hoffman_rigidity",
       "lean_statement_sha256": "77eb0e61c323b0a4da81ec5f7c88aa2b872a7a35f73f2e68e8e8910f4a06ceaf",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "required",
-      "nonvacuous_witness": null,
+      "justification": "MooreGraph57.moore57_spectral_and_hoffman_rigidity gives 3250 vertices, 92625 edges, the projector sum and traces 1, 1729, 1520. Both nonprincipal projectors are integral at 7, 11 and 19, only MooreGraph57.E7 at 13, only MooreGraph57.Em8 at 2 and neither at 3 or 5. The exceptional trace requires the statistics (0,65). Both directions of the degree-eight equality test accompany the 400 bound.",
+      "nonvacuous_witness": "",
       "nonvacuity_class": "conditional-on-open-problem",
       "conditional_witness": "MooreGraph57.Sanity.cond_moore57_spectral_and_hoffman_rigidity",
       "open_problem": "MooreGraph57.Moore57Nonexistence"
     },
     {
       "claim_id": "C23",
-      "id": "C23",
-      "informal_statement": "For any `IsMoore57 G`: neighborhood faithfulness holds; every order-`7` automorphism has `a_0 ≡ 2 [MOD 7]`, a star center `c ∈ Fix(x)` adjacent to every other fixed vertex with `2 ≤ a_0 ≤ 58`, `tr(P_x E_{-8}) = 1`, `tr(P_x E_7) = a_0 - 2`, and `a_1 = 7 a_0 + 35`; no automorphism has order `49`; every order-`49` subgroup fixes exactly `2` vertices; no subgroup has order `343`; and `343 ∤ |Aut(G)|`.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
       "is_main": true,
+      "informal_statement": "For any `IsMoore57 G`: neighborhood faithfulness holds; every order-`7` automorphism has `a_0 ≡ 2 [MOD 7]`, a star center `c ∈ Fix(x)` adjacent to every other fixed vertex with `2 ≤ a_0 ≤ 58`, `tr(P_x E_{-8}) = 1`, `tr(P_x E_7) = a_0 - 2`, and `a_1 = 7 a_0 + 35`; no automorphism has order `49`; every order-`49` subgroup fixes exactly `2` vertices; no subgroup has order `343`; and `343 ∤ |Aut(G)|`.",
       "lean_theorem": "MooreGraph57.moore57_automorphism_order7_49_343",
       "lean_statement_sha256": "73e6255ac654113294a373caa7ab2bc530c33c67245a40f580484c06ef468008",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "required",
-      "nonvacuous_witness": null,
+      "justification": "MooreGraph57.moore57_automorphism_order7_49_343 proves that fixing the root and each of its neighbors forces the identity. The order-seven clause includes the residue, fixed center, bounds 2 through 58, both traces and displacement formula. Order 49 is impossible for elements, while subgroups of that size have two common fixed vertices. Both assertions at 343 are present.",
+      "nonvacuous_witness": "",
       "nonvacuity_class": "conditional-on-open-problem",
       "conditional_witness": "MooreGraph57.Sanity.cond_moore57_automorphism_order7_49_343",
       "open_problem": "MooreGraph57.Moore57Nonexistence"
     },
     {
       "claim_id": "C24",
-      "id": "C24",
-      "informal_statement": "For any `IsMoore57 G`: every odd-order automorphism satisfies `a_1(g) ≤ 500`, and any order-`5` automorphism with `a_0 = 0, a_1 = 500` forces disjoint `S₁, S₂` of size `500`, `|R| = 2250`, `e(S₁, S₂) = 5000`, and strict equitability with quotient matrix `[[2,10,45],[10,2,45],[10,10,37]]`.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
       "is_main": true,
+      "informal_statement": "For any `IsMoore57 G`: every odd-order automorphism satisfies `a_1(g) ≤ 500`, and any order-`5` automorphism with `a_0 = 0, a_1 = 500` forces disjoint `S₁, S₂` of size `500`, `|R| = 2250`, `e(S₁, S₂) = 5000`, and strict equitability with quotient matrix `[[2,10,45],[10,2,45],[10,10,37]]`.",
       "lean_theorem": "MooreGraph57.moore57_odd_order_and_p5_equitability",
       "lean_statement_sha256": "83fda370123860b2ea2083a94904e433f108efe3f2baced15b2d6961d09aadb5",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "required",
-      "nonvacuous_witness": null,
+      "justification": "MooreGraph57.moore57_odd_order_and_p5_equitability bounds displacement for every odd order. Under exact order five and the statistics (0,500), the two displacement sets are disjoint with sizes 500 each and complement size 2250. The cross count is 5000 and the three rows (2,10,45), (10,2,45), (10,10,37) hold pointwise.",
+      "nonvacuous_witness": "",
       "nonvacuity_class": "conditional-on-open-problem",
       "conditional_witness": "MooreGraph57.Sanity.cond_moore57_odd_order_and_p5_equitability",
       "open_problem": "MooreGraph57.Moore57Nonexistence"
     },
     {
       "claim_id": "C25",
-      "id": "C25",
-      "informal_statement": "For any `IsMoore57 G`: every order-`3` automorphism satisfies `a_0 = 10, a_1 = 0`; every order-`5` automorphism satisfies `a_0 ∈ {0, 5, 50}`; commuting order-`5` and order-`3` automorphisms force `a_0(x) = 0, a_0(y) = 10, a_0(xy) = 0, orderOf(xy) = 15, a_1(x) ≤ 500, a_1(xy) ≤ 500`; no order-`3` automorphism centralizes an order-`25` subgroup (ruling out any commuting `C_3 × P_{25}` subgroup); and no order-`5` automorphism commutes with an order-`13` automorphism (ruling out any `C_65` subgroup).",
-      "fidelity": "exact",
-      "counts_as_lean": true,
       "is_main": true,
+      "informal_statement": "For any `IsMoore57 G`: every order-`3` automorphism satisfies `a_0 = 10, a_1 = 0`; every order-`5` automorphism satisfies `a_0 ∈ {0, 5, 50}`; commuting order-`5` and order-`3` automorphisms force `a_0(x) = 0, a_0(y) = 10, a_0(xy) = 0, orderOf(xy) = 15, a_1(x) ≤ 500, a_1(xy) ≤ 500`; no order-`3` automorphism centralizes an order-`25` subgroup (ruling out any commuting `C_3 × P_{25}` subgroup); and no order-`5` automorphism commutes with an order-`13` automorphism (ruling out any `C_65` subgroup).",
       "lean_theorem": "MooreGraph57.moore57_c15_c65_automorphism_obstructions",
       "lean_statement_sha256": "96bbbdef7c766daca9b5c21bf6673a57ece63910e21243c64251d6af65c056a5",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "required",
-      "nonvacuous_witness": null,
+      "justification": "MooreGraph57.moore57_c15_c65_automorphism_obstructions gives (10,0) at order three and the fixed counts 0, 5 or 50 at order five. The commuting case includes all three fixed counts, product order 15 and both displacement bounds. The exclusions quantify over arbitrary subgroups of order 25 and all commuting elements of orders five and thirteen.",
+      "nonvacuous_witness": "",
       "nonvacuity_class": "conditional-on-open-problem",
       "conditional_witness": "MooreGraph57.Sanity.cond_moore57_c15_c65_automorphism_obstructions",
       "open_problem": "MooreGraph57.Moore57Nonexistence"
     },
     {
       "claim_id": "C26",
-      "id": "C26",
-      "informal_statement": "For any edge `u ~ v` in `IsMoore57 G`, every coclique `C ⊆ R_{uv}` satisfies `|C| ≤ 398`.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
       "is_main": true,
+      "informal_statement": "For any edge `u ~ v` in `IsMoore57 G`, every coclique `C ⊆ R_{uv}` satisfies `|C| ≤ 398`.",
       "lean_theorem": "MooreGraph57.coclique_edge_subconstituent_le_398",
       "lean_statement_sha256": "bd504a4cd312f3a990afdec79d27f127aa7b562b2cc5b9794e9fd1cfe69a83ba",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "required",
-      "nonvacuous_witness": null,
+      "justification": "MooreGraph57.coclique_edge_subconstituent_le_398 assumes an edge and a coclique contained in MooreGraph57.edgeSubconstituent, which excludes both endpoints and both neighborhoods. The integer bound is 398.",
+      "nonvacuous_witness": "",
       "nonvacuity_class": "conditional-on-open-problem",
       "conditional_witness": "MooreGraph57.Sanity.cond_coclique_edge_subconstituent_le_398",
       "open_problem": "MooreGraph57.Moore57Nonexistence"
     },
     {
       "claim_id": "C27",
-      "id": "C27",
-      "informal_statement": "For any vertex `v₀` in `IsMoore57 G`, every coclique `C ⊆ Γ₂(v₀)` satisfies `|C| ≤ 399`.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
       "is_main": false,
+      "informal_statement": "For any vertex `v₀` in `IsMoore57 G`, every coclique `C ⊆ Γ₂(v₀)` satisfies `|C| ≤ 399`.",
       "lean_theorem": "MooreGraph57.coclique_secondNeighborhood_le_399",
       "lean_statement_sha256": "f07c5fad4596ac42761ab3b84077e7626eb2c2b8183fe4a79fe0e8c54269f328",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "required",
-      "nonvacuous_witness": null,
+      "justification": "MooreGraph57.coclique_secondNeighborhood_le_399 removes the entire closed neighborhood of the root to form the second layer and bounds every coclique contained there by 399.",
+      "nonvacuous_witness": "",
       "nonvacuity_class": "conditional-on-open-problem",
       "conditional_witness": "MooreGraph57.Sanity.cond_coclique_secondNeighborhood_le_399",
       "open_problem": "MooreGraph57.Moore57Nonexistence"
     },
     {
       "claim_id": "C28",
-      "id": "C28",
-      "informal_statement": "For any `IsMoore57 G` and any rational PSD matrix `X : Matrix V V ℚ` vanishing on all edges of `G` with `(tr X)^2 ≤ ∑_{u, v} X_{u v}`, we have `tr X ≤ 400`.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
       "is_main": true,
+      "informal_statement": "For any `IsMoore57 G` and any rational PSD matrix `X : Matrix V V ℚ` vanishing on all edges of `G` with `(tr X)^2 ≤ ∑_{u, v} X_{u v}`, we have `tr X ≤ 400`.",
       "lean_theorem": "MooreGraph57.terwilliger_bordered_psd_trace_le_400",
       "lean_statement_sha256": "647568794d3430c6bb9fb9dd8ffd38aa5e9f7a02908c816c420b055688da5389",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "required",
-      "nonvacuous_witness": null,
+      "justification": "MooreGraph57.terwilliger_bordered_psd_trace_le_400 tests every rational vector, requires zero on each ordered edge and compares the trace squared with the sum over all ordered pairs. It proves the trace bound 400 even without requiring symmetry separately.",
+      "nonvacuous_witness": "",
       "nonvacuity_class": "conditional-on-open-problem",
       "conditional_witness": "MooreGraph57.Sanity.cond_terwilliger_bordered_psd_trace_le_400",
       "open_problem": "MooreGraph57.Moore57Nonexistence"
     },
     {
       "claim_id": "C29",
-      "id": "C29",
-      "informal_statement": "For any edge `u ~ v` in `IsMoore57 G`, `R_{uv}` has `3136` vertices and is induced `55`-regular; and any `400`-coclique disjoint from `{u, v}` meets `(F_u, F_v, R_{uv})` in `(8, 8, 384)` vertices, leaves `|F_u \\ C| = |F_v \\ C| = 48`, and gives exact `8`-regular `48 × 48` subgrid incidence counts (every `x ∈ F_u \\ C` and `y ∈ F_v \\ C` has `8` neighbors in `C ∩ R_{uv}`, while every `x ∈ F_u ∩ C` and `y ∈ F_v ∩ C` has `0`).",
-      "fidelity": "exact",
-      "counts_as_lean": true,
       "is_main": true,
+      "informal_statement": "For any edge `u ~ v` in `IsMoore57 G`, `R_{uv}` has `3136` vertices and is induced `55`-regular; and any `400`-coclique disjoint from `{u, v}` meets `(F_u, F_v, R_{uv})` in `(8, 8, 384)` vertices, leaves `|F_u \\ C| = |F_v \\ C| = 48`, and gives exact `8`-regular `48 × 48` subgrid incidence counts (every `x ∈ F_u \\ C` and `y ∈ F_v \\ C` has `8` neighbors in `C ∩ R_{uv}`, while every `x ∈ F_u ∩ C` and `y ∈ F_v ∩ C` has `0`).",
       "lean_theorem": "MooreGraph57.moore57_edge_disjoint_400_coclique_rigidity",
       "lean_statement_sha256": "484e1fcdd12195b69b8471b0882c506e3e239a5067d7c308c46118bed106d1fd",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "required",
-      "nonvacuous_witness": null,
+      "justification": "MooreGraph57.moore57_edge_disjoint_400_coclique_rigidity gives order 3136 and induced degree 55 from the edge alone. For a 400-coclique avoiding both endpoints it gives the three counts 8, 8, 384, both remainders 48, and the asserted eight or zero neighbors into the selected subgrid on both sides.",
+      "nonvacuous_witness": "",
       "nonvacuity_class": "conditional-on-open-problem",
       "conditional_witness": "MooreGraph57.Sanity.cond_moore57_edge_disjoint_400_coclique_rigidity",
       "open_problem": "MooreGraph57.Moore57Nonexistence"
     },
     {
       "claim_id": "C30",
-      "id": "C30",
-      "informal_statement": "For any `IsMoore57 G`: every induced forest has `≤ 499` vertices; every pair of cocliques satisfies `|X| + |Y| ≤ 800`, with disjoint pairs pinned at `(400, 400)` and `8`-regular `3200` edges at `800` and `(399, 400)` with `3192` edges at `799`; and at most `7` pairwise disjoint `400`-cocliques exist.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
       "is_main": true,
+      "informal_statement": "For any `IsMoore57 G`: every induced forest has `≤ 499` vertices; every pair of cocliques satisfies `|X| + |Y| ≤ 800`, with disjoint pairs pinned at `(400, 400)` and `8`-regular `3200` edges at `800` and `(399, 400)` with `3192` edges at `799`; and at most `7` pairwise disjoint `400`-cocliques exist.",
       "lean_theorem": "MooreGraph57.moore57_subgraph_and_packing_bounds",
       "lean_statement_sha256": "1e1466220b074c6d50aba6f45a725e19fec22bd68d0d1d6c1235cce9c05903cf",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "required",
-      "nonvacuous_witness": null,
+      "justification": "MooreGraph57.moore57_subgraph_and_packing_bounds bounds induced forests by 499 and the sum for any pair by 800. At 800 the disjoint parts have size 400 and degree eight across with 3200 edges. At 799 the smaller part is listed first, giving 399 and 400 with 3192 edges. Exchanging the parts leaves the count unchanged by MooreGraph57.edgesBetween_comm. The family bound is seven.",
+      "nonvacuous_witness": "",
       "nonvacuity_class": "conditional-on-open-problem",
       "conditional_witness": "MooreGraph57.Sanity.cond_moore57_subgraph_and_packing_bounds",
       "open_problem": "MooreGraph57.Moore57Nonexistence"
     },
     {
       "claim_id": "C31",
-      "id": "C31",
-      "informal_statement": "For any `IsMoore57 G`: distinct `400`-cocliques satisfy `|C₁ ∩ C₂| ≤ 343 = 7^3`, and equality forces `|X| = |Y| = 57`, `|W| = 2793`, the order-`7` projective-plane incidence axioms on `(X, Y)`, strict equitability of `(S, X, Y, W)` with quotient matrix `Q_{343} = [[0,0,0,57],[0,0,8,49],[0,8,0,49],[7,1,1,48]]`, and a bijection between `W` and the `2793` anti-flags.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
       "is_main": true,
+      "informal_statement": "For any `IsMoore57 G`: distinct `400`-cocliques satisfy `|C₁ ∩ C₂| ≤ 343 = 7^3`, and equality forces `|X| = |Y| = 57`, `|W| = 2793`, the order-`7` projective-plane incidence axioms on `(X, Y)`, strict equitability of `(S, X, Y, W)` with quotient matrix `Q_{343} = [[0,0,0,57],[0,0,8,49],[0,8,0,49],[7,1,1,48]]`, and a bijection between `W` and the `2793` anti-flags.",
       "lean_theorem": "MooreGraph57.moore57_coclique_343_rigidity",
       "lean_statement_sha256": "8dcc7c67f6a18d6e2eed738d418e06f54a4f8a504337fd6c2f1a5a8040497da8",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "required",
-      "nonvacuous_witness": null,
+      "justification": "MooreGraph57.moore57_coclique_343_rigidity proves the gap for distinct cocliques. Equality gives sizes 57, 57 and 2793, unique incidence in both directions, the four specified pointwise rows and an equivalence with the nonincident pairs. Identification with a particular coordinate plane is separate.",
+      "nonvacuous_witness": "",
       "nonvacuity_class": "conditional-on-open-problem",
       "conditional_witness": "MooreGraph57.Sanity.cond_moore57_coclique_343_rigidity",
       "open_problem": "MooreGraph57.Moore57Nonexistence"
     },
     {
       "claim_id": "C32",
-      "id": "C32",
-      "informal_statement": "For any `IsMoore57 G`: every induced `r`-regular subgraph (`r ≤ 56`) has `|H| ≤ nPSD r`; every induced `56`-regular subgraph has `≤ 3192` vertices with equality iff `H = Γ₂(v₀)` for some `v₀`; every `Γ₂(v₀)` is `56`-regular on `3192` vertices; every disjoint coclique pair satisfies `e(X, Y) ≤ 4(|X| + |Y|)`; `χ(G) ≥ 9`; and any proper `9`-coloring with seven `400`-cocliques forces the remaining two color classes to have size `225` each with `225` edges forming a `1`-regular perfect matching.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
       "is_main": true,
+      "informal_statement": "For any `IsMoore57 G`: every induced `r`-regular subgraph (`r ≤ 56`) has `|H| ≤ nPSD r`; every induced `56`-regular subgraph has `≤ 3192` vertices with equality iff `H = Γ₂(v₀)` for some `v₀`; every `Γ₂(v₀)` is `56`-regular on `3192` vertices; every disjoint coclique pair satisfies `e(X, Y) ≤ 4(|X| + |Y|)`; `χ(G) ≥ 9`; and any proper `9`-coloring with seven `400`-cocliques forces the remaining two color classes to have size `225` each with `225` edges forming a `1`-regular perfect matching.",
       "lean_theorem": "MooreGraph57.moore57_regular_and_coloring_rigidity",
       "lean_statement_sha256": "9ccedc75b74590c951b0a2b43489e40df05144eafeb4427b5908aa93e851833e",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "required",
-      "nonvacuous_witness": null,
+      "justification": "MooreGraph57.moore57_regular_and_coloring_rigidity bounds induced degrees through 56 using MooreGraph57.nPSD, sharpens the last entry to 3192 and proves both the characterization and attainment. It includes the cross-edge inequality and lower bound on all proper colorings. With seven full classes in nine colors, each remaining class has size 225 and degree one across, with 225 edges.",
+      "nonvacuous_witness": "",
       "nonvacuity_class": "conditional-on-open-problem",
       "conditional_witness": "MooreGraph57.Sanity.cond_moore57_regular_and_coloring_rigidity",
       "open_problem": "MooreGraph57.Moore57Nonexistence"
     },
     {
       "claim_id": "C33",
-      "id": "C33",
-      "informal_statement": "Around any vertex `v₀` of `IsMoore57 G`, no collection of `(28, 28)` bipartitions of the `57` depth-2 fibers is preserved simultaneously by all cross-fiber adjacency matchings.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
       "is_main": true,
+      "informal_statement": "Around any vertex `v₀` of `IsMoore57 G`, no collection of `(28, 28)` bipartitions of the `57` depth-2 fibers is preserved simultaneously by all cross-fiber adjacency matchings.",
       "lean_theorem": "MooreGraph57.moore57_no_per_fiber_half_bipartition_exists",
       "lean_statement_sha256": "0f18d2bdc4319d597aa65d0286dad3570da8c48b7bbc11072ad70d2309acfd3d",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "required",
-      "nonvacuous_witness": null,
+      "justification": "MooreGraph57.moore57_no_per_fiber_half_bipartition_exists allows a different 28-subset for each neighbor of the root. The choice between agreement and reversal is uniform on the edges of each pair of distinct fibers. By MooreGraph57.IsMooreGraph.existsUnique_commonNeighbor each vertex has a unique partner in the other fiber, so this expresses preservation by the matchings.",
+      "nonvacuous_witness": "",
       "nonvacuity_class": "conditional-on-open-problem",
       "conditional_witness": "MooreGraph57.Sanity.cond_moore57_no_per_fiber_half_bipartition_exists",
       "open_problem": "MooreGraph57.Moore57Nonexistence"
     },
     {
       "claim_id": "E1",
-      "id": "E1",
+      "is_main": false,
       "informal_statement": "General non-cyclic `p`-group Broué–Bouc–Thévenaz Brauer-quotient lattice theorem",
+      "lean_theorem": null,
       "fidelity": "unformalized",
       "counts_as_lean": false,
-      "is_main": false,
-      "lean_theorem": null,
-      "lean_statement_sha256": null,
-      "witness_coverage": "inapplicable",
-      "nonvacuous_witness": null,
-      "outside_lean_class": "external_literature_not_in_mathlib",
-      "outside_lean_barrier": "rests on Krull–Schmidt decomposition of `p`-permutation `ℤ_p P`-lattices and Brauer quotients `M(P)` (Broué 1985) not yet in Mathlib `v4.35.0`. Note that the prime-order `p` trace–rank identity IS proved unconditionally in pure-`ℤ` Lean 4 (`prime_order_brauer_trace_rank`), and the cyclic prime-power `σ^{p^k} = 1` scalar trace–rank extension admits an elementary modular Hensel-lifting proof via `E|_{Fix(σ)}^{p^n} mod p^{n+1}` without Krull–Schmidt and is simply outside the current scope of `prime_order_brauer_trace_rank` (not an irreducible literature barrier)."
+      "justification": "MooreGraph57.prime_order_brauer_trace_rank proves the scalar identity under σᵖ = 1. It does not supply a decomposition theorem for arbitrary noncyclic p-groups.",
+      "outside_lean_barrier": "The general result needs Krull–Schmidt decomposition for p-permutation lattices over the p-adic integers and the Brauer quotient construction of Broué (1985). The ledger identifies these as missing from the target library. The integer lattice proof addresses the prime case.",
+      "outside_lean_class": "external_literature_not_in_mathlib"
     },
     {
       "claim_id": "E2",
-      "id": "E2",
+      "is_main": false,
       "informal_statement": "Isomorphism of the order-7 projective plane `(X, Y)` at `|C₁ ∩ C₂| = 343` to `PG(2, 7)`",
+      "lean_theorem": null,
       "fidelity": "unformalized",
       "counts_as_lean": false,
-      "is_main": false,
-      "lean_theorem": null,
-      "lean_statement_sha256": null,
-      "witness_coverage": "inapplicable",
-      "nonvacuous_witness": null,
-      "outside_lean_class": "external_literature_not_in_mathlib",
-      "outside_lean_barrier": "rests on classical uniqueness of order-7 projective planes (Pierce 1953; Hall 1953–1954), not yet in Mathlib `v4.35.0` (all combinatorial incidence axioms, `Q_{343}` equitability, and the `2793` anti-flag bijection are proved in Lean 4 via `moore57_coclique_343_rigidity`)."
+      "justification": "MooreGraph57.moore57_coclique_343_rigidity gives incidence, equitability and the anti-flag bijection. These provide the plane to be classified.",
+      "outside_lean_barrier": "A proof of isomorphism to PG(2,7) still requires uniqueness of the plane of order seven. The ledger cites Pierce (1953) and Hall (1953–1954) for that classification and reports no corresponding library theorem.",
+      "outside_lean_class": "external_literature_not_in_mathlib"
     }
   ],
-  "external_hypotheses": [],
   "open_problems": [
     {
       "lean_def": "MooreGraph57.Moore57Nonexistence",
       "source_quote": "Does there exist a diameter-2 Moore graph of degree $57$ (equivalently, a strongly regular graph $\\operatorname{srg}(3250, 57, 0, 1)$)?",
       "lean_statement_sha256": "4378766c6e02f17e1f65add1f0f52633449714356f626741343f7d7b487a5026",
-      "open_citation": "Hoffman & Singleton (1960), as cited in the informal claim ledger under Registered Open Problem."
+      "open_citation": "The informal claim ledger, Registered Open Problem, lines 6–11 (Hoffman & Singleton, 1960). The opening paragraph of sources/target.md, line 5, explicitly says that existence remains open."
     }
   ],
   "footgun_signoffs": [
     {
       "declaration": "MooreGraph57.Depth2MatchingSystem.mk",
       "kind": "division_operator",
-      "status": "safe",
-      "justification": "The reverse matching is the inverse of a bijection of Fin q. Every permutation has a two-sided inverse, including the unique permutation of the empty type."
+      "justification": "MooreGraph57.Depth2MatchingSystem.mk stores the inverse relation on permutations. Every permutation has a two-sided inverse."
     },
     {
       "declaration": "MooreGraph57.Depth2MatchingSystem.mk.inj",
       "kind": "division_operator",
-      "status": "safe",
-      "justification": "Constructor injectivity compares the supplied permutation arrays. The inverse law is a proposition about invertible permutations in each constructor argument, so equality recovery needs no partial inverse."
+      "justification": "MooreGraph57.Depth2MatchingSystem.mk.inj inherits the inverse relation from the constructor fields. Injectivity introduces no numerical division."
     },
     {
       "declaration": "MooreGraph57.Depth2MatchingSystem.mk.injEq",
       "kind": "division_operator",
-      "status": "safe",
-      "justification": "The equality reformulation of injectivity carries the same inverse-law fields. Inverting an element of the permutation group is total, and the proof fields do not introduce a scalar denominator."
+      "justification": "MooreGraph57.Depth2MatchingSystem.mk.injEq repeats permutation inversion in the constructor equality criterion. Inversion is total on bijections."
     },
     {
       "declaration": "MooreGraph57.Depth2MatchingSystem.rec",
       "kind": "division_operator",
-      "status": "safe",
-      "justification": "The eliminator unpacks a permutation family and its inverse law. Every inverse in its constructor case is a genuine bijection on the same Fin q, for every q."
+      "justification": "MooreGraph57.Depth2MatchingSystem.rec carries the inverse field into the elimination rule. This is the inverse in a permutation group."
     },
     {
       "declaration": "MooreGraph57.E57",
       "kind": "division_operator",
-      "status": "safe",
-      "justification": "The factor 1/3250 is rational with positive constant divisor, unrelated to the actual cardinality of the index type."
+      "justification": "MooreGraph57.E57 scales the all-ones matrix by the rational reciprocal of 3250, a nonzero integer."
     },
     {
       "declaration": "MooreGraph57.E7",
       "kind": "division_operator",
-      "status": "safe",
-      "justification": "The numerator 400I+50A−J is scaled in ℚ by the reciprocal of 750, which is strictly positive."
+      "justification": "MooreGraph57.E7 uses 1/750 in ℚ. The scalar denominator is a fixed positive numeral."
     },
     {
       "declaration": "MooreGraph57.Em8",
       "kind": "division_operator",
-      "status": "safe",
-      "justification": "The reciprocal of 975 exists in ℚ and scales every entry of 455I−65A+J without rounding."
+      "justification": "MooreGraph57.Em8 uses the rational reciprocal of 975, so the numerator is scaled without rounding."
     },
     {
       "declaration": "MooreGraph57.IsSymmDerangementFamily",
       "kind": "division_operator",
-      "status": "safe",
-      "justification": "Each reverse entry uses group inversion on permutations. Even the identity diagonal has an inverse and no coordinate is outside its domain."
+      "justification": "MooreGraph57.IsSymmDerangementFamily equates the reversed permutation with the group inverse. Every input permutation is invertible."
     },
     {
       "declaration": "MooreGraph57.c15SchurAdmissible",
       "kind": "nat_truncating_sub",
-      "status": "safe",
-      "justification": "The four character equations cast both displacements into ℤ before subtracting. The Schur numerators are also signed integers, so x=50 permits 15u=−15. The natural orbit constraints use only sums and products."
+      "justification": "MooreGraph57.c15SchurAdmissible subtracts 65 and the displacement values in signed integer trace equations. Negative traces remain possible."
     },
     {
       "declaration": "MooreGraph57.cyclicSchurMultsOk",
       "kind": "nat_truncating_sub",
-      "status": "safe",
-      "justification": "Both primes enter ℤ before subtracting one. The four character combinations are signed, so a negative numerator fails its sign test even if divisible by pq."
+      "justification": "MooreGraph57.cyclicSchurMultsOk casts p and q to integers before subtracting one. The multiplicity numerators retain negative terms."
     },
     {
       "declaration": "MooreGraph57.cyclicSemiprimeAdmissible",
       "kind": "division_operator",
-      "status": "safe",
-      "justification": "Both profile conditions force odd primes at least three. Each of p−1, q−1 and their product is even, making all three natural quotients by 2 exact before weighting the orbit counts."
+      "justification": "MooreGraph57.cyclicSemiprimeAdmissible halves p−1, q−1 and their product in the orbit inequality. The profile conditions force odd primes, making these divisions exact on admissible inputs."
     },
     {
       "declaration": "MooreGraph57.cyclicSemiprimeAdmissible",
       "kind": "nat_truncating_sub",
-      "status": "safe",
-      "justification": "The only natural decrements in the orbit weights are p−1 and q−1, with both inputs at least three by the profiles. The character differences are in ℤ."
+      "justification": "MooreGraph57.cyclicSemiprimeAdmissible uses natural predecessor differences in the capacity test with both indices at least three on every solution. Its trace equations use signed integers."
     },
     {
       "declaration": "MooreGraph57.edge_subconstituent_delsarte_farkas",
       "kind": "division_operator",
-      "status": "safe",
-      "justification": "All divisions are in ℚ by 9, 495, 55 or 2970. The two free variables occur only in numerators, including when either is zero."
+      "justification": "MooreGraph57.edge_subconstituent_delsarte_farkas divides rational quantities by 9, 55, 495 and 2970. None vanishes and the primal sum retains fractional terms."
     },
     {
       "declaration": "MooreGraph57.exists_depth2MatchingSystem_of_isMooreGraph",
       "kind": "nat_truncating_sub",
-      "status": "safe",
-      "justification": "An edge supplies a neighbor at each endpoint. Regularity gives k≥1, so erasing the other endpoint leaves exactly k−1 neighbors, including zero at k=1."
+      "justification": "MooreGraph57.exists_depth2MatchingSystem_of_isMooreGraph uses k−1 after an edge has been given. Regularity forces k ≥ 1 and at k = 1 both erased neighborhoods are empty."
     },
     {
       "declaration": "MooreGraph57.exists_petersen_p3_p5_brauer_counterexamples",
       "kind": "division_operator",
-      "status": "safe",
-      "justification": "The two rational matrix scalars have fixed positive denominators 6 and 15. Entrywise cancellation may reduce a denominator but cannot make it zero."
+      "justification": "MooreGraph57.exists_petersen_p3_p5_brauer_counterexamples uses rational coefficients 1/6 and 1/15. Both divisors are nonzero even though the reduced entries fail the respective integrality tests."
     },
     {
       "declaration": "MooreGraph57.exists_petersen_p3_p5_brauer_counterexamples",
       "kind": "nat_truncating_sub",
-      "status": "safe",
-      "justification": "Both 4I+2A−J and 5I−5A+J are rational matrix expressions. Negative entries and trace −1 remain signed, while the natural counts have no subtractions."
+      "justification": "MooreGraph57.exists_petersen_p3_p5_brauer_counterexamples subtracts rational matrices in both idempotent numerators. Their negative entries are preserved."
     },
     {
       "declaration": "MooreGraph57.fixedSubgraphCompat",
       "kind": "nat_truncating_sub",
-      "status": "safe",
-      "justification": "The componentwise comparisons guard both outer minus inner differences. Each star branch requires e≤2, 3, 7 or the outer edge count respectively before subtracting e. Equality yields zero as intended."
+      "justification": "MooreGraph57.fixedSubgraphCompat requires both inclusion inequalities before testing divisibility of differences. Each star branch bounds the subtracted edge count by the corresponding degree or host edge count."
     },
     {
       "declaration": "MooreGraph57.fourCellEdges",
       "kind": "nat_truncating_sub",
-      "status": "safe",
-      "justification": "The parameter t and the entire edge table are integer valued. Both 400−t and the final row balance retain negative values for arbitrary t."
+      "justification": "MooreGraph57.fourCellEdges forms the differences in ℤ, so the formula for the last diagonal entry and the factors 400−t keep their signs for every integer t."
     },
     {
       "declaration": "MooreGraph57.fourCellPrincipalMinor",
       "kind": "nat_truncating_sub",
-      "status": "safe",
-      "justification": "All cofactor products and alternating differences have type ℤ. Fin indices only select entries, so negative determinants such as minor 6 in the failure range remain negative."
+      "justification": "MooreGraph57.fourCellPrincipalMinor expands the minors with signed integer products and differences. In particular index 6 can take a strictly negative value."
     },
     {
       "declaration": "MooreGraph57.fourCellSize",
       "kind": "nat_truncating_sub",
-      "status": "safe",
-      "justification": "The parameter and values are integers. In particular 400−t is zero at 400 and negative beyond it."
+      "justification": "MooreGraph57.fourCellSize takes t in ℤ and returns integer entries. Even when t exceeds 400 the two differences are signed."
     },
     {
       "declaration": "MooreGraph57.frobeniusSchurMultsOk",
       "kind": "nat_truncating_sub",
-      "status": "safe",
-      "justification": "The factors p−1 and q−1 use integer casts before subtraction. Both the linear numerator and d−x retain their signs for the required nonnegativity tests."
+      "justification": "MooreGraph57.frobeniusSchurMultsOk computes the linear combinations in ℤ, casting the indices before subtraction. The sign conditions test the actual integer numerators."
     },
     {
       "declaration": "MooreGraph57.frobeniusSemiprimeAdmissible",
       "kind": "nat_truncating_sub",
-      "status": "safe",
-      "justification": "The comparison q<p on naturals gives p≥1 for the divisibility condition q∣p−1. Both profiles further force positive odd primes. The spectral equations use integer differences."
+      "justification": "MooreGraph57.frobeniusSemiprimeAdmissible tests divisibility of p−1 with q < p. Natural p is then positive and no predecessor term is clipped. The character equations are signed."
     },
     {
       "declaration": "MooreGraph57.frobenius_all_four_disjoint",
       "kind": "division_operator",
-      "status": "safe",
-      "justification": "The conjugating y is a graph automorphism. Its inverse is the inverse vertex bijection preserving adjacency, with no restriction on its order."
+      "justification": "MooreGraph57.frobenius_all_four_disjoint takes the inverse of an adjacency-preserving equivalence in the automorphism group. Conjugation uses a genuine inverse."
     },
     {
       "declaration": "MooreGraph57.frobenius_all_four_disjoint",
       "kind": "modulo_operator",
-      "status": "safe",
-      "justification": "All moduli are positive primes. The nonidentity powers of 2 mod 7, 3 mod 13 and 7 mod 19 in their order-three subgroups give the listed pairs. The powers 3,9,5,4 mod 11 give all elements of order five."
+      "justification": "MooreGraph57.frobenius_all_four_disjoint uses remainders modulo 7, 13, 19 and 11. These positive constants cover the specified nontrivial multipliers without restricting r to its least residue."
     },
     {
       "declaration": "MooreGraph57.gaugeAct",
       "kind": "division_operator",
-      "status": "safe",
-      "justification": "The reindexing by π⁻¹ and conjugation by τ use permutations of the entire finite type. Inverse images are unique even when q is one, and the empty type causes no lookup."
+      "justification": "MooreGraph57.gaugeAct uses inverses of permutations for reindexing and conjugation, both defined for every group element."
     },
     {
       "declaration": "MooreGraph57.gauge_action_stabilizer_exact",
       "kind": "nat_truncating_sub",
-      "status": "safe",
-      "justification": "The condition q≥4 ensures q−2≥2. Removing two distinct labels leaves exactly that many freely permutable labels in each factor."
+      "justification": "MooreGraph57.gauge_action_stabilizer_exact has q ≥ 4. Removing the two distinct anchors leaves precisely q−2 letters in each factorial."
     },
     {
       "declaration": "MooreGraph57.moore57PrimeProfile",
       "kind": "modulo_operator",
-      "status": "safe",
-      "justification": "The only remainder is f mod 7 in the seven branch. The fixed divisor 7 is positive and the residue 2 is in range."
+      "justification": "MooreGraph57.moore57PrimeProfile uses remainder modulo the positive constant 7 to select the fixed-count residue 2 in the order-seven branch."
     },
     {
       "declaration": "MooreGraph57.moore57PrimeProfile",
       "kind": "nat_truncating_sub",
-      "status": "safe",
-      "justification": "The seven branch requires f≥2, so e=f−1 is an exact natural difference. The five branch casts counts into ℤ before spectral subtraction and uses signed congruence numerators."
+      "justification": "MooreGraph57.moore57PrimeProfile requires a₀ ≥ 2 wherever the edge count is a₀−1. The order-five trace differences are over ℤ."
     },
     {
       "declaration": "MooreGraph57.moore57_automorphism_order7_49_343",
       "kind": "junk_value_api",
-      "status": "safe",
-      "justification": "The vertex action embeds the automorphism group into the permutations of a finite set. Every subgroup carrier is finite too, so Nat.card measures actual group sizes for 49, 343 and the divisibility assertion."
+      "justification": "MooreGraph57.moore57_automorphism_order7_49_343 counts automorphisms of a finite vertex set and their subgroups. They embed into the finite function space on vertices, so the infinite-type default cannot occur."
     },
     {
       "declaration": "MooreGraph57.moore57_automorphism_order7_49_343",
       "kind": "modulo_operator",
-      "status": "safe",
-      "justification": "The fixed count is a natural number and its remainder uses the constant modulus 7. Residue 2 means exactly congruence to 2 modulo 7."
+      "justification": "MooreGraph57.moore57_automorphism_order7_49_343 takes the natural fixed count modulo the constant 7. Remainder 2 is exactly the stated congruence."
     },
     {
       "declaration": "MooreGraph57.moore57_automorphism_order7_49_343",
       "kind": "nat_truncating_sub",
-      "status": "safe",
-      "justification": "The fixed count is cast to ℚ before the trace subtraction of 2. The fixed-center assertion additionally bounds the count below by 2."
+      "justification": "MooreGraph57.moore57_automorphism_order7_49_343 casts the fixed count to ℚ before subtracting two in the trace. The same clause also bounds that count below by two."
     },
     {
       "declaration": "MooreGraph57.moore57_c15_c65_automorphism_obstructions",
       "kind": "junk_value_api",
-      "status": "safe",
-      "justification": "A subgroup of automorphisms of finite V embeds into the finite permutation group on V. Its Nat.card therefore detects order 25 with no infinite-cardinality fallback."
+      "justification": "MooreGraph57.moore57_c15_c65_automorphism_obstructions counts the order-25 candidate inside an automorphism group on finitely many vertices. Every such subgroup is finite."
     },
     {
       "declaration": "MooreGraph57.moore57_no_wreath_exists_dvd_56",
       "kind": "division_operator",
-      "status": "safe",
-      "justification": "The group size m is at least two and divides 56. Consequently the natural quotient 56/m is a positive integer with zero remainder, including one when m=56."
+      "justification": "MooreGraph57.moore57_no_wreath_exists_dvd_56 uses a group size at least two dividing 56. The natural quotient is the exact positive block size."
     },
     {
       "declaration": "MooreGraph57.no_half_fiber_bipartition_exists",
       "kind": "division_operator",
-      "status": "safe",
-      "justification": "Evenness writes q=2n and q≥4 gives n≥2. Natural division by the nonzero constant 2 yields exactly n for either half."
+      "justification": "MooreGraph57.no_half_fiber_bipartition_exists requires even q ≥ 4. Natural division by two therefore returns exactly half the coordinates."
     },
     {
       "declaration": "MooreGraph57.petersenGraph_p3_p5_brauer_counterexamples",
       "kind": "division_operator",
-      "status": "safe",
-      "justification": "On the explicitly labeled ten vertices the two matrices are scaled by 1/6 and 1/15 in ℚ. Both denominators are fixed nonzero integers."
+      "justification": "MooreGraph57.petersenGraph_p3_p5_brauer_counterexamples uses the nonzero constants 6 and 15 as rational divisors in the two explicit matrices on the named graph."
     },
     {
       "declaration": "MooreGraph57.petersenGraph_p3_p5_brauer_counterexamples",
       "kind": "nat_truncating_sub",
-      "status": "safe",
-      "justification": "The adjacency, identity and all-ones matrices have rational entries. Their differences and both negative trace values therefore use signed arithmetic, with no decrement of a natural count."
+      "justification": "MooreGraph57.petersenGraph_p3_p5_brauer_counterexamples uses entrywise subtraction over ℚ for the two numerators on the named graph. There is no truncation at zero."
     },
     {
       "declaration": "MooreGraph57.terwilliger_400_primal_barrier_witnesses",
       "kind": "division_operator",
-      "status": "safe",
-      "justification": "The rational forms and scalar constraints use only the positive divisors 3192, 55, 440, 385, 57, 8, 7 and 2970. No divisor depends on a vector entry."
+      "justification": "MooreGraph57.terwilliger_400_primal_barrier_witnesses uses rational division by fixed positive denominators 3192, 55, 440, 385, 57, 8, 2970 and 7. All scalar and quadratic evaluations retain fractions."
     },
     {
       "declaration": "MooreGraph57.terwilliger_400_primal_barrier_witnesses",
       "kind": "nat_truncating_sub",
-      "status": "safe",
-      "justification": "The vector entries and scalar coefficients are rational. Differences such as z₀−8z₁ and the negative terms of the normalized eigenmatrix rows retain their signs before squaring or comparison."
+      "justification": "MooreGraph57.terwilliger_400_primal_barrier_witnesses forms signed rational differences in the scalar inequalities and squared linear forms, including the mixed term with coefficient −56/57 before doubling."
     }
   ],
-  "shipped_source_files": 16
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "external_hypotheses": []
 }

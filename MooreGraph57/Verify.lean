@@ -350,7 +350,7 @@ Checks `#check @...` and `#print axioms ...` on the 271 declarations explicitly 
 #check @MooreGraph57.proper_9_coloring_seven_400_rigidity
 #print axioms MooreGraph57.proper_9_coloring_seven_400_rigidity
 
--- === MooreGraph57.BrauerAutomorphisms (47 declarations) ===
+-- === MooreGraph57.BrauerAutomorphisms and MooreGraph57.BrauerTraceRank (48 declarations, including the wrapper) ===
 #check @MooreGraph57.Fix
 #print axioms MooreGraph57.Fix
 #check @MooreGraph57.a0

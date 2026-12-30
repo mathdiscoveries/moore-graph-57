@@ -48,6 +48,11 @@
       "resource_type": "publication-article"
     },
     {
+      "identifier": "https://doi.org/10.1134/S0081543809070141",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
       "identifier": "arXiv:2210.09577",
       "relation": "references",
       "resource_type": "publication-preprint"
@@ -119,11 +124,6 @@
     },
     {
       "identifier": "https://doi.org/10.1016/j.laa.2015.09.029",
-      "relation": "references",
-      "resource_type": "publication-article"
-    },
-    {
-      "identifier": "https://doi.org/10.1134/S0081543809070141",
       "relation": "references",
       "resource_type": "publication-article"
     }

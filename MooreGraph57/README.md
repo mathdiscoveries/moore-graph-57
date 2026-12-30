@@ -35,7 +35,7 @@ Hypothesis-satisfiability of `IsMooreGraph G k` is constructively witnessed in `
 | `MooreGraph57.lean` | 19 | — | Root umbrella module importing all `11` public `MooreGraph57.*` library modules |
 | `MooreGraph57/Defs.lean` | 551 | *(counted with `Basic`, `TableIdentities`, `FourCell`, & `SemiprimeCensus`)* | Shared pure specification definitions matching `Challenge.lean` |
 | `MooreGraph57/Basic.lean` | 1,288 | 119 | `Cycle5`/`Petersen` witnesses, rational spectral idempotents, `ℤ_p`-integrality scope, Hoffman coclique rigidity |
-| `MooreGraph57/WreathImprimitivity.lean` | 1,232 | 23 | Depth-2 matching systems, universal `S_r ≀ G` no-go (independently formalizing the `r = 1` regular group-of-derangements exclusion of Smith & Montemanni 2026, `doi:10.3390/math14234318`, and extending to `r ≥ 2` and general `q ≥ 3`), non-perfectness of every finite group of order `m ≥ 2` dividing `56`, half-fiber no-go, `S_3` ambiguity |
+| `MooreGraph57/WreathImprimitivity.lean` | 1,234 | 23 | Depth-2 matching systems, universal `S_r ≀ G` no-go (independently formalizing the `r = 1` regular group-of-derangements exclusion of Smith & Montemanni 2026, `doi:10.3390/math14234318`, and extending to `r ≥ 2` and general `q ≥ 3`), non-perfectness of every finite group of order `m ≥ 2` dividing `56`, half-fiber no-go, `S_3` ambiguity |
 | `MooreGraph57/SubgraphRigidity.lean` | 1,242 | 20 | Forest/bipartite/packing bounds, `343`-intersection projective-plane boundary, `nPSD`, `n_max(56) = 3192`, conditional `9`-coloring rigidity |
 | `MooreGraph57/BrauerAutomorphisms.lean` | 4,100 | *(counted with `BrauerTraceRank`)* | Rational cyclotomic linear algebra, Hoffman–Singleton degree theorem, `343 ∤ |Aut(Γ)|`, `p = 5` equitability, Frobenius disjointness |
 | `MooreGraph57/BrauerTraceRank.lean` | 43 | 48 | Pure-`ℤ` prime-order Brauer trace–rank theorem (`prime_order_brauer_trace_rank`) |
@@ -48,7 +48,7 @@ Hypothesis-satisfiability of `IsMooreGraph G k` is constructively witnessed in `
 | `MooreGraph57/PetersenWitness.lean` | 197 | 6 | Explicit `Fin 10` adjacency `petersenGraph` and named-witness proof of `petersenGraph_p3_p5_brauer_counterexamples` |
 | `MooreGraph57/Sanity.lean` | 777 | — | `11` ordinary hypothesis-satisfiability witnesses in source (`10` linked by `fidelity.json`/`receipt.json`; `C08` Farkas has two unrestricted rational parameters and no substantive hypotheses, with checked witness in `Sanity.lean` and ledger linkage status `inapplicable`), `12` `L ↔ ¬ Moore57Nonexistence` receipts, `90` pos/neg definition tests across `45` non-exempt definitions (`114` theorems total incl. `base_moore57_iff`) |
 | `MooreGraph57/Verify.lean` | 581 | — | `#check @...` and `#print axioms ...` on all `271` declarations explicitly listed in `Verify.lean` |
-| **Total** | **16,239** | **271** | **Palomar Comparator target (`32` compared = `21` main + `10` supporting + `1` named-witness Petersen strengthening; `31` substantive paper claims, all compared; `20` abstract claims; `2` pure constant-arithmetic helpers outside `comparator.json`; `271` verified declarations in `Verify.lean`)** |
+| **Total** | **16,241** | **271** | **Palomar Comparator target (`32` compared = `21` main + `10` supporting + `1` named-witness Petersen strengthening; `31` substantive paper claims, all compared; `20` abstract claims; `2` pure constant-arithmetic helpers outside `comparator.json`; `271` verified declarations in `Verify.lean`)** |
 
 ---
 

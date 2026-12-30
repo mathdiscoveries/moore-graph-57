@@ -43,12 +43,12 @@ import Mathlib.Tactic.Ring
 Foundational pure-kernel Lean 4 definitions and theorems for the degree-57 Moore graph
 library (`MooreGraph57`):
 
-1. **Diameter-2 Moore graphs** `IsMooreGraph G k` over Mathlib `SimpleGraph V` (nonempty,
+1. **Moore graph predicate** `IsMooreGraph G k` over Mathlib `SimpleGraph V` (nonempty,
    `k`-regular, `0` common neighbors for adjacent pairs, `1` common neighbor for distinct
-   non-adjacent pairs), deriving girth $\ge 5$ (`triangle_free`, `c4_free`), exact vertex
-   count `|V| = k^2 + 1`, edge count `2|E| = k(k^2 + 1)`, and `SimpleGraph.IsSRGWith`.
-   Specialized to `IsMoore57 G` (`|V| = 3250, k = 57, |E| = 92625`), with concrete
-   non-vacuity witnesses `Cycle5` (`k = 2`) and `Petersen` (`k = 3`).
+   non-adjacent pairs; diameter-2 Moore graphs for `k ≥ 2`, also admitting `K₁` at `k = 0` and `K₂` at `k = 1`),
+   deriving `triangle_free`, `c4_free`, exact vertex count `|V| = k^2 + 1`, edge count
+   `2|E| = k(k^2 + 1)`, and `SimpleGraph.IsSRGWith`. Specialized to `IsMoore57 G`
+   (`|V| = 3250, k = 57, |E| = 92625`), with concrete witnesses `Cycle5` (`k = 2`) and `Petersen` (`k = 3`).
 2. **Exact spectral idempotent algebra over `Matrix V V ℚ`:** derives
    `A^2 + A - 56 • I = J` directly from `IsMoore57 G`, defines
    `E57 = (1/3250) J`, `E7 = (1/750)(400 I + 50 A - J)`, `Em8 = (1/975)(455 I - 65 A + J)`,
@@ -63,8 +63,8 @@ library (`MooreGraph57`):
 4. **Pure-`ℚ` PSD quadratic forms & Hoffman–Delsarte spectral bounds:** proves
    `vᵀ E v = ‖E v‖² ≥ 0` with equality iff `E v = 0` directly over `ℚ` for every symmetric
    idempotent `E`, yielding exact subset inequalities for `E7` and `Em8`, Hoffman's coclique
-   bound `|C| ≤ 400` with equality iff `E7 *ᵥ 1_C = 0` iff every `v ∉ C` has `8` neighbors
-   in `C`, and the induced `r`-regular linear bound `|H| ≤ 400 + 50 r`.
+   bound `|C| ≤ 400` with equality iff every `v ∉ C` has `8` neighbors in `C` (whereas the spectral equation `E7 *ᵥ 1_C = 0` holds iff `C` is empty or has size `400`, hence for nonempty `C` iff `|C| = 400`),
+   and the induced `r`-regular linear bound `|H| ≤ 400 + 50 r`.
 -/
 
 @[expose] public section

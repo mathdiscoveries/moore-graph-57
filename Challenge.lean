@@ -35,7 +35,7 @@ public import Mathlib.LinearAlgebra.Matrix.Trace
 namespace MooreGraph57
 open Finset Matrix SimpleGraph
 /-! ## Section 1: Pure Public Definitions -/
-/-- A finite diameter-2 Moore graph of degree `k`: nonempty, `k`-regular, with `0` common neighbors for adjacent pairs (triangle-free) and `1` common neighbor for distinct non-adjacent pairs (diameter 2 and $C_4$-free). -/
+/-- The Moore predicate on a nonempty finite `k`-regular graph: `0` common neighbors for adjacent pairs (triangle-free) and `1` common neighbor for distinct non-adjacent pairs ($C_4$-free); this defines a finite diameter-2 Moore graph for `k ≥ 2` and also admits `K₁` (`k = 0`) and `K₂` (`k = 1`). -/
 structure IsMooreGraph {V : Type*} [Fintype V] (G : SimpleGraph V) [DecidableRel G.Adj]
     (k : ℕ) : Prop where
   nonempty : Nonempty V
