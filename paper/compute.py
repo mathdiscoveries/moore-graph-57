@@ -99,7 +99,7 @@ def main() -> None:
     all_c15 = [
         (a1x, a1g)
         for a1x in range(50, odd_a1_max + 1, 75)
-        for a1g in range(5, 900, 15)
+        for a1g in range(5, 816, 15)
         if c15_schur_admissible(a1x, a1g)
     ]
     surv_c15 = [(x, y) for (x, y) in all_c15 if y <= odd_a1_max]
@@ -107,6 +107,14 @@ def main() -> None:
     p5_cross_edges = odd_a1_max * (odd_a1_max // (d - eig_pos))
     p5_rem_card = n_verts - 2 * odd_a1_max
     e.check("c15_cut_counts", len(all_c15) == 24 and len(surv_c15) == 17 and len(elim_c15) == 7)
+    e.check("c15_excluded_pairs", elim_c15 == [
+        (50, 680), (125, 530), (125, 755), (200, 605),
+        (275, 680), (350, 530), (425, 605),
+    ])
+    for index, (x, y) in enumerate(elim_c15, start=1):
+        e.emit(f"c15_pair_{index}", f"({x}, {y})",
+               note="Excluded C_15 pair (a_1(5), a_1(15))")
+
 
     # 3. Subconstituent coclique bounds and 4-class Delsarte Farkas certificate
     r_uv_card = q * q

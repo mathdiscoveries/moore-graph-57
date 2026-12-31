@@ -32,6 +32,11 @@
     },
     {
       "detail": "",
+      "name": "c15_excluded_pairs",
+      "ok": true
+    },
+    {
+      "detail": "",
       "name": "subconstituent_counts",
       "ok": true
     },
@@ -173,6 +178,69 @@
       "raw": "17",
       "tex": "17",
       "word": "seventeen"
+    },
+    "c15_pair_1": {
+      "auxiliary": false,
+      "key": "c15_pair_1",
+      "note": "Excluded C_15 pair (a_1(5), a_1(15))",
+      "ratio": null,
+      "raw": "(50, 680)",
+      "tex": "(50, 680)",
+      "word": null
+    },
+    "c15_pair_2": {
+      "auxiliary": false,
+      "key": "c15_pair_2",
+      "note": "Excluded C_15 pair (a_1(5), a_1(15))",
+      "ratio": null,
+      "raw": "(125, 530)",
+      "tex": "(125, 530)",
+      "word": null
+    },
+    "c15_pair_3": {
+      "auxiliary": false,
+      "key": "c15_pair_3",
+      "note": "Excluded C_15 pair (a_1(5), a_1(15))",
+      "ratio": null,
+      "raw": "(125, 755)",
+      "tex": "(125, 755)",
+      "word": null
+    },
+    "c15_pair_4": {
+      "auxiliary": false,
+      "key": "c15_pair_4",
+      "note": "Excluded C_15 pair (a_1(5), a_1(15))",
+      "ratio": null,
+      "raw": "(200, 605)",
+      "tex": "(200, 605)",
+      "word": null
+    },
+    "c15_pair_5": {
+      "auxiliary": false,
+      "key": "c15_pair_5",
+      "note": "Excluded C_15 pair (a_1(5), a_1(15))",
+      "ratio": null,
+      "raw": "(275, 680)",
+      "tex": "(275, 680)",
+      "word": null
+    },
+    "c15_pair_6": {
+      "auxiliary": false,
+      "key": "c15_pair_6",
+      "note": "Excluded C_15 pair (a_1(5), a_1(15))",
+      "ratio": null,
+      "raw": "(350, 530)",
+      "tex": "(350, 530)",
+      "word": null
+    },
+    "c15_pair_7": {
+      "auxiliary": false,
+      "key": "c15_pair_7",
+      "note": "Excluded C_15 pair (a_1(5), a_1(15))",
+      "ratio": null,
+      "raw": "(425, 605)",
+      "tex": "(425, 605)",
+      "word": null
     },
     "c15_schur_total": {
       "auxiliary": false,
