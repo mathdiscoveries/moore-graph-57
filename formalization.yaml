@@ -2,7 +2,7 @@
 version: "v0.4"
 
 project:
-  name: "Structural, Spectral, Imprimitivity, and Automorphism Obstructions for a Moore Graph of Degree 57"
+  name: "Degree-57 Moore Graph: Block-Group Eliminations, Automorphism Obstructions & Coclique alpha(R_uv) <= 398"
   description: >-
     Let Gamma be a hypothetical degree-57 Moore graph, srg(3250, 57, 0, 1)
     (existence open; Hoffman-Singleton, 1960). This Lean 4 + Mathlib package
@@ -32,7 +32,7 @@ classification:
   msc2020: ["05E30", "05C35", "05C25"]
 
 sources:
-  - title: "Structural, Spectral, Imprimitivity, and Automorphism Obstructions for a Moore Graph of Degree 57"
+  - title: "Degree-57 Moore Graph: Block-Group Eliminations, Automorphism Obstructions & Coclique alpha(R_uv) <= 398"
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.24862891"
