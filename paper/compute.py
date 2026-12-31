@@ -134,7 +134,7 @@ def main() -> None:
             1 + 0 + a2_p + a3_p + a3_p == Fraction(3584, 9)
             and k1 == 0 and k2a == 0 and k2b == 0 and k3 == Fraction(35, 18))
 
-    # Edge-rooted Terwilliger 400 primal barrier Krein evaluations (Proposition 16)
+    # Edge-rooted Terwilliger 400 primal barrier Delsarte evaluations (Proposition 15)
     def edge_krein(a2: int, a3a: int, a3b: int) -> tuple[Fraction, Fraction, Fraction, Fraction]:
         return (
             1 + Fraction(-6, 2970) * a2 + Fraction(-1, 55) * a3a + Fraction(-1, 55) * a3b,
