@@ -1,4 +1,4 @@
-# Degree-57 Moore Graph: Block-Group Eliminations, Automorphism Obstructions & Coclique alpha(R_uv) <= 398
+# Automorphisms and cocliques in degree-57 Moore graphs
 
 **Companion page:** https://mathdiscoveries.org/results/moore-graph-57  
 **Author:** Tyler B. Hughes  
