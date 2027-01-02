@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
   "discipline": "pure-math",
-  "sources_sha256": "42b51d7d7744e0e55b1ca8de852cb6aad10c6d125cab706d25ae0a3547e27d47",
+  "sources_sha256": "a7fcefff756832bff2021cc3db248bab057df9ffbd9bac7466b455aaa000508b",
   "scope": {
     "axiom_reports": 271,
     "compared_theorems": 32,
     "supporting": 239,
-    "note": "MooreGraph57/Verify.lean runs #print axioms on 271 declarations: the 32 library theorems that prove the statements compared in Challenge.lean and 239 other declarations. Verify.lean queries no other declaration, and a program wrote these counts from Lean's own list after the audit."
+    "note": "MooreGraph57/Verify.lean runs #print axioms on 271 declarations: the 32 library theorems that prove the statements compared in Challenge.lean and 239 other declarations. Verify.lean queries no other declaration, and a program wrote these counts from Lean's own list after the audit. After the audit, AI systems corrected the wording of this record. Each new passage was then read by an AI system in a separate session that had not written it."
   },
   "claims": [
     {
@@ -89,7 +89,7 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "justification": "MooreGraph57.edge_subconstituent_delsarte_farkas quantifies over arbitrary rational inputs. The weights 385 and 110/9, objective 3584/9 and the three displayed nonnegative linear forms match. These are scalar eigenvalue tests. MooreGraph57.Sanity.nonvac_edge_subconstituent_delsarte_farkas supplies zeros although the receipt requires no witness."
+      "justification": "MooreGraph57.edge_subconstituent_delsarte_farkas quantifies over arbitrary rational inputs. The weights 385 and 110/9, objective 3584/9 and the three displayed nonnegative linear forms match. These are scalar eigenvalue tests. MooreGraph57.Sanity.nonvac_edge_subconstituent_delsarte_farkas supplies zeros although the receipt requires no witness. In the claim, `Q a` stands for the normalized linear forms `(L a)ₕ = (Qᵀ a)ₕ / mₕ` with `L_{h, i} = P_{h, i}/v_i`, where `Q` is the dual eigenmatrix, `v_i` are the valencies and `mₕ > 0` the multiplicities, so `Q a ≥ 0` there means `Qᵀ a ≥ 0`."
     },
     {
       "claim_id": "C10",
@@ -100,7 +100,7 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "justification": "MooreGraph57.terwilliger_400_primal_barrier_witnesses checks the four indicated sums, a square in each branch, the additional two-variable forms and the listed scalar inequalities. The mixed vertex form is 7/57 times the square of z₀ − 8z₁. No full moment matrix or reconstruction is asserted."
+      "justification": "MooreGraph57.terwilliger_400_primal_barrier_witnesses checks the four indicated sums, a square in each branch, the additional two-variable forms and the listed scalar inequalities. The mixed vertex form is 7/57 times the square of z₀ − 8z₁. No full moment matrix or reconstruction is asserted. In the claim, `Q a` stands for the normalized linear forms `(L a)ₕ = (Qᵀ a)ₕ / mₕ` with `L_{h, i} = P_{h, i}/v_i`, where `Q` is the dual eigenmatrix, `v_i` are the valencies and `mₕ > 0` the multiplicities, so `Q a ≥ 0` there means `Qᵀ a ≥ 0`. In the two vertex-rooted cases the checked forms are only those for the eigenvalues `7` and `-8`, each times the positive factor `399/3192` or `392/3192`."
     },
     {
       "claim_id": "C11",
@@ -644,5 +644,6 @@
   ],
   "verdict": "PASS",
   "blocking_reds": 0,
-  "external_hypotheses": []
+  "external_hypotheses": [],
+  "shipped_source_files": 16
 }

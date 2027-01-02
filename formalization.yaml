@@ -66,9 +66,18 @@ sources:
     id: "https://doi.org/10.1016/0024-3795(95)00199-2"
     type: paper
     location: "Linear Algebra Appl. 226-228 (1995), 593-616"
-    relationship: background
+    relationship: adapts
     author_endorsement: not-contacted
-    note: "Classical eigenvalue interlacing and Hoffman-Delsarte coclique bounds referenced in the spectral and subgraph rigidity analysis."
+    note: "Develops eigenvalue interlacing for a partitioned symmetric matrix, as quoted in Haemers (arXiv:2102.05529), Theorem 2; the 1995 text was not opened here. Interlacing gives Hoffman's coclique bound for regular graphs together with its equality case. Lean formalizes neither interlacing nor Hoffman's bound for general regular graphs. It adapts that result to degree 57: for a finite graph G with IsMoore57 G, moore57_spectral_and_hoffman_rigidity proves |C| <= 400 for every coclique C, with |C| = 400 if and only if every vertex outside C has exactly 8 neighbors in C, by evaluating the nonnegative quadratic form of the spectral idempotent E_7 instead of by interlacing. moore57_regular_and_coloring_rigidity counts with that bound to show that every proper coloring of G uses at least 9 colors."
+  - title: "Hoffman's ratio bound"
+    authors:
+      - "Willem H. Haemers"
+    id: "https://arxiv.org/abs/2102.05529"
+    type: paper
+    location: "arXiv:2102.05529v2 (2021)"
+    relationship: adapts
+    author_endorsement: not-contacted
+    note: "Read in full. Proves Hoffman's coclique bound for every regular graph from a positive semidefinite matrix (Theorem 1) and recounts the interlacing argument with its equality case (Theorem 2). Lean does not formalize the general bound. For a finite graph G with IsMoore57 G, where that matrix is a positive multiple of the spectral idempotent E_7, moore57_spectral_and_hoffman_rigidity adapts the semidefinite argument to prove |C| <= 400 for every coclique C, and proves that |C| = 400 if and only if every vertex outside C has exactly 8 neighbors in C. Published version: doi:10.1016/j.laa.2021.02.010."
   - title: "On the automorphism group of the Aschbacher graph"
     authors:
       - "Aleksandr A. Makhnev"
@@ -95,9 +104,9 @@ sources:
     id: "https://zbmath.org/7060500"
     type: paper
     location: "Linear Algebra Appl. 569 (2019), 1-14; zbMATH 7060500"
-    relationship: background
+    relationship: independently-proves
     author_endorsement: not-contacted
-    note: "Surveys distance-regularity, 400-cocliques, and structural properties of a degree-57 Moore graph."
+    note: "Survey of the known properties of a hypothetical degree-57 Moore graph, cited beside Haemers (1995) for its 400-cocliques; its text was not opened here. For a finite graph G with IsMoore57 G, moore57_spectral_and_hoffman_rigidity independently proves that every coclique C has |C| <= 400, with |C| = 400 if and only if every vertex outside C has exactly 8 neighbors in C, and moore57_regular_and_coloring_rigidity that every proper coloring of G uses at least 9 colors."
   - title: "Existence of a Moore graph of degree 57 is still open"
     authors:
       - "Vance Faber"
@@ -105,9 +114,9 @@ sources:
     id: "https://arxiv.org/abs/2210.09577"
     type: paper
     location: "arXiv:2210.09577v6 (2022)"
-    relationship: background
+    relationship: adapts
     author_endorsement: not-contacted
-    note: "Confirms that the existence of a degree-57 Moore graph remains open."
+    note: "Read in full. Confirms that the existence of a degree-57 Moore graph remains open, and characterizes that existence by systems of permutations with fixed-point-free products (Theorem 4, Corollary 5, Corollary 6). exists_depth2MatchingSystem_of_isMooreGraph adapts the direction from the graph to the permutations: for every finite graph G with IsMooreGraph G k and every edge v_0 v_1 it gives a Depth2MatchingSystem (k - 1) that encodes the adjacency between the depth-2 fibers. The converse direction is not formalized."
   - title: "The Moore Graph of Diameter 2 and Degree 57 via Cyclic Derangements"
     authors:
       - "Derek H. Smith"
@@ -115,9 +124,9 @@ sources:
     id: "doi:10.3390/axioms15050332"
     type: paper
     location: "Axioms 15(5) (2026), 332"
-    relationship: background
+    relationship: adapts
     author_endorsement: not-contacted
-    note: "Contextual background establishing the cyclic C_56 derangement obstruction for depth-2 cross-branch matchings; subsequently extended by the same authors to all 13 regular/semiregular groups of order 56 in Mathematics 14(23) (2026), 4318 (doi:10.3390/math14234318). Our Lean 4 formalization independently proves the r = 1 case and extends to imprimitive wreath products S_r wr G (r >= 2), general q >= 3 with non-perfect G, and group-free half-fiber partitions."
+    note: "Read in full. Proves (Theorem 1) that no diameter-2 Moore graph of degree 57 arises when the depth-2 cross-branch matchings are taken from a cyclic group of derangements; subsequently extended by the same authors to all 13 regular/semiregular groups of order 56 in Mathematics 14(23) (2026), 4318 (doi:10.3390/math14234318). This is the case G = C_56, r = 1 of moore57_no_wreath_exists_dvd_56, which extends it to every finite group G of order m >= 2 dividing 56 with block size r = 56/m. no_wreath_matching_exists_of_not_isPerfect extends it further to S_r wr G for all q >= 3, r >= 1 and non-perfect finite G with a balanced block partition. As in the cyclic proof, the Lean proof sums group elements over the intermediate branch, here in an abelian quotient of G."
   - title: "A Moore Graph of Diameter 2 and Degree 57 Cannot Be Constructed Using a Group of Derangements"
     authors:
       - "Derek H. Smith"
@@ -247,7 +256,7 @@ sources:
 related_formalizations: []
 
 status:
-  scope: "Lean 4 + Mathlib formalization (zero sorry in Solution.lean and library proofs, zero native_decide, standard axioms only) covering 21 main results (20 abstract claims) plus 10 compared supporting lemmas/propositions/certificates (moore57_spectral_and_hoffman_rigidity, exists_petersen_p3_p5_brauer_counterexamples, dispSet_two_regular, c15_e7_cut_24_to_17, coclique_secondNeighborhood_le_399, edge_subconstituent_delsarte_farkas, terwilliger_400_primal_barrier_witnesses, exists_depth2MatchingSystem_of_isMooreGraph, not_isPerfect_of_dvd_56, nonregular_S3_sign_ambiguity; not counted as main results) = 31 substantive paper claims (31/31 compared), plus 1 named-witness Petersen strengthening (petersenGraph_p3_p5_brauer_counterexamples) = 32 Palomar-compared declarations across 271 verified declarations explicitly listed in MooreGraph57/Verify.lean (pure closed constant-arithmetic helpers denom_factorizations and edge_subconstituent_krein_exact_values remain audited library helpers outside comparator.json). These 32 compared declarations split into 20 unconditional declarations (11 unconditional main results [7 binder-bearing theorems with separate witnesses + 4 closed pure-kernel certificates] + 8 unconditional supporting lemmas/certificates + 1 named-witness Petersen strengthening) and 12 conditional declarations about a hypothetical degree-57 Moore graph Gamma (10 main results + 2 supporting propositions, stating what any such graph would have to satisfy, without asserting or implying that Gamma exists; conditional on IsMoore57 G, equivalently on the negation of the registered open problem MooreGraph57.Moore57Nonexistence, Hoffman and Singleton, 1960, each carrying a kernel-checked L <-> not Moore57Nonexistence receipt in MooreGraph57/Sanity.lean). Unconditional certificates include the 3584/9 Delsarte Farkas certificate with dual-eigenmatrix Delsarte LP eigenvalue inequalities Q a >= 0 (linear forms P_{h, i}/v_i, not association-scheme Krein parameters q_{ij}^k >= 0), all 64 vertex- and 125 edge-subconstituent structure-constant identities, the 0..343 4-cell rational PSD scan covering all 10,320 principal minors, and the 19-semiprime predicate census over the supplied cyclic and Frobenius admissibility predicates on {3, 5, 7, 11, 13, 19}. Two genuine irreducible literature barriers (E1, E2; zero compute-scale barriers) and remaining auxiliary derivations outside Lean are documented in MooreGraph57/BARRIERS.md."
+  scope: "Lean 4 + Mathlib formalization (zero sorry in Solution.lean and library proofs, zero native_decide, standard axioms only) covering 21 main results (20 abstract claims) plus 10 compared supporting lemmas/propositions/certificates (moore57_spectral_and_hoffman_rigidity, exists_petersen_p3_p5_brauer_counterexamples, dispSet_two_regular, c15_e7_cut_24_to_17, coclique_secondNeighborhood_le_399, edge_subconstituent_delsarte_farkas, terwilliger_400_primal_barrier_witnesses, exists_depth2MatchingSystem_of_isMooreGraph, not_isPerfect_of_dvd_56, nonregular_S3_sign_ambiguity; not counted as main results) = 31 substantive paper claims (31/31 compared), plus 1 named-witness Petersen strengthening (petersenGraph_p3_p5_brauer_counterexamples) = 32 Palomar-compared declarations across 271 verified declarations explicitly listed in MooreGraph57/Verify.lean (pure closed constant-arithmetic helpers denom_factorizations and edge_subconstituent_krein_exact_values remain audited library helpers outside comparator.json). These 32 compared declarations split into 20 unconditional declarations (11 unconditional main results [7 binder-bearing theorems with separate witnesses + 4 closed pure-kernel certificates] + 8 unconditional supporting lemmas/certificates + 1 named-witness Petersen strengthening) and 12 conditional declarations about a hypothetical degree-57 Moore graph Gamma (10 main results + 2 supporting propositions, stating what any such graph would have to satisfy, without asserting or implying that Gamma exists; conditional on IsMoore57 G, equivalently on the negation of the registered open problem MooreGraph57.Moore57Nonexistence, Hoffman and Singleton, 1960, each carrying a kernel-checked L <-> not Moore57Nonexistence receipt in MooreGraph57/Sanity.lean). Unconditional certificates include the 3584/9 Delsarte Farkas certificate with dual-eigenmatrix Delsarte LP eigenvalue inequalities Q^T a >= 0 (checked as the normalized linear forms (L a)_h = (Q^T a)_h/m_h >= 0 with L_{h, i} = P_{h, i}/k_i, valencies k_i and multiplicities m_h > 0, not association-scheme Krein parameters q_{ij}^k >= 0), all 64 vertex- and 125 edge-subconstituent structure-constant identities, the 0..343 4-cell rational PSD scan covering all 10,320 principal minors, and the 19-semiprime predicate census over the supplied cyclic and Frobenius admissibility predicates on {3, 5, 7, 11, 13, 19}. Two genuine irreducible literature barriers (E1, E2; zero compute-scale barriers) and remaining auxiliary derivations outside Lean are documented in MooreGraph57/BARRIERS.md."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Quot.sound", "Classical.choice"]
@@ -293,9 +302,9 @@ alignment:
     - name: "frobenius_all_four_disjoint"
       informal: "In any finite graph satisfying IsMooreGraph G d (including K_1, K_2 for d < 2, and diameter-2 Moore graphs for d >= 2), for every Frobenius relation x^p = 1 and y x y^-1 = x^r with (p, q) in {(7, 3), (13, 3), (19, 3), (11, 5)} and r of order q mod p, Fix y is disjoint from every dispSet G x k."
     - name: "edge_subconstituent_delsarte_farkas"
-      informal: "Exact rational 3584/9 Farkas identity and dual-eigenmatrix Delsarte LP eigenvalue inequalities Q a >= 0 (linear forms P_{h, i}/v_i, not association-scheme Krein parameters q_{ij}^k >= 0) for the 4-class Delsarte LP on R_uv."
+      informal: "Exact rational 3584/9 Farkas identity and dual-eigenmatrix Delsarte LP eigenvalue inequalities Q^T a >= 0 (checked as the normalized linear forms (L a)_h = (Q^T a)_h/m_h >= 0 with L_{h, i} = P_{h, i}/k_i, valencies k_i and multiplicities m_h > 0, not association-scheme Krein parameters q_{ij}^k >= 0) for the 4-class Delsarte LP on R_uv."
     - name: "terwilliger_400_primal_barrier_witnesses"
-      informal: "Exact rational objective-400 sums, selected block-PSD quadratic-form inequalities, and scalar dual-eigenmatrix Delsarte LP eigenvalue inequalities Q a >= 0 (not association-scheme Krein parameters) across both vertex-rooted T(v_0) cases and both edge-rooted T(e) branches (without assembling a full feasible rooted moment matrix)."
+      informal: "Exact rational objective-400 sums, selected block-PSD quadratic-form inequalities, and scalar dual-eigenmatrix Delsarte LP eigenvalue inequalities Q^T a >= 0 (in the vertex-rooted cases only for the eigenvalues 7 and -8; not association-scheme Krein parameters) across both vertex-rooted T(v_0) cases and both edge-rooted T(e) branches (without assembling a full feasible rooted moment matrix)."
     - name: "c15_e7_cut_24_to_17"
       informal: "Exact C_15 E_7 spectral cut: 24 displacement pairs satisfy c15SchurAdmissible, and imposing a_1(15) <= 500 leaves exactly 17."
     - name: "no_wreath_matching_exists_of_not_isPerfect"

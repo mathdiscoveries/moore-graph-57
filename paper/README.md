@@ -20,9 +20,9 @@ These files belong to the edition 2026-12-31-v8 of the paper.
 
 ## Checksums
 
-`SHA256SUMS` covers the files in this folder and its subfolders except this `README.md` and `SHA256SUMS` itself. Check them here with `shasum -a 256 -c SHA256SUMS`. These files are copies that differ from the originals the paper was built with:
+`SHA256SUMS` covers the files that were laid into this folder and its subfolders for the paper, except this `README.md` and `SHA256SUMS` itself. A file here that it does not list comes with the Lean package. Check them here with `shasum -a 256 -c SHA256SUMS`. These files are copies that differ from the originals the paper was built with:
 
-- `inputs/lean/receipt.json`: the record as the Lean package here holds it. SHA-256 of the original: `b97b0ad353b18a6ff5a9d0f794c2721a40d2ca0d3ec40bbea1221ebe51a9b5c1`; of this copy: `4d632b352de456575803da3895b7685902755d541f75a84fd2c8291d928eaa15`.
+- `inputs/lean/receipt.json`: the record as the Lean package here holds it. SHA-256 of the original: `b97b0ad353b18a6ff5a9d0f794c2721a40d2ca0d3ec40bbea1221ebe51a9b5c1`; of this copy: `65c2cda424502882f43b6bd13b1ff84a5cf898d21fb13dfdc5fa940a219eae3d`.
 - `numbers.json`: the name of the file format is neutral and notes of the build are left out. SHA-256 of the original: `664186efe0b4b0be28e785adc932cedcbfc4adc1345f196c512db8f502956e0d`; of this copy: `0a95862e0c57a3ce59c5dad6b742824c09f858113d26e5af38e8d15bf07c66bb`.
-- `ouropen_emit.py`: internal names in comments and messages are neutral, and the output always goes beside the script. SHA-256 of the original: `5578a23615177f555320f150c94aa2c9e13c7e4a982bcbbb709a754b1b91abf1`; of this copy: `5ed4857b29129e76e61fdac0cadfffec920caf0bb12b533b98408cf656c1ee2f`.
-- `receipt.json`: the record as the Lean package here holds it. SHA-256 of the original: `5e8a2befffe5e9dd90f22748c7ee3bcda5cee0782302d12d277855ba817df942`; of this copy: `4d632b352de456575803da3895b7685902755d541f75a84fd2c8291d928eaa15`.
+- `ouropen_emit.py`: internal names in comments and messages are neutral, and where no path is given the output goes beside the script. SHA-256 of the original: `5578a23615177f555320f150c94aa2c9e13c7e4a982bcbbb709a754b1b91abf1`; of this copy: `5ed4857b29129e76e61fdac0cadfffec920caf0bb12b533b98408cf656c1ee2f`.
+- `receipt.json`: the record as the Lean package here holds it. SHA-256 of the original: `5e8a2befffe5e9dd90f22748c7ee3bcda5cee0782302d12d277855ba817df942`; of this copy: `65c2cda424502882f43b6bd13b1ff84a5cf898d21fb13dfdc5fa940a219eae3d`.
